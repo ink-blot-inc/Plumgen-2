@@ -6,7 +6,7 @@ Build and edit biome mods for **No Man's Sky** on Windows. Start with a preset, 
 
 **One-minute walkthrough** · [Download the video (MP4, 1080p, 9.6 MB)](docs/PLUMGEN-2-Walkthrough.mp4?raw=true)
 
-https://github.com/user-attachments/assets/db7e108a-0db9-4201-99a3-9552e6e7715f
+https://github.com/user-attachments/assets/0c7e6760-e372-453c-aac7-a5fdf6eab446
 
 ![Build Biomes with a cedar selected. MaxScale is set to 2 and the map highlights the trees in pink.](docs/biome-editor.png)
 
