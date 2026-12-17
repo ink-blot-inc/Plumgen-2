@@ -15,9 +15,9 @@ Downloads need your approval, including older libraries for importing mods.
 Select your game's GAMEDATA/PCBANKS folder when asked. PLUMGEN reads the files locally.
 Copy the folders inside Ready to Install to GAMEDATA/MODS. Keep Source Files for editing.
 
-Folders & About opens your workspace, vanilla biomes and models. By default your
-projects live in Documents/PLUMGEN. For portable storage create an empty portable.txt
-beside PLUMGEN.exe before the first launch. Keep the Workspace folder when updating.
+Folders & About opens your workspace, vanilla biomes and models.
+The portable ZIP includes portable.txt and stores projects in Workspace beside PLUMGEN.exe.
+Without portable.txt, PLUMGEN stores projects in Documents/PLUMGEN.
 
 Get new versions manually from Nexus Mods. Close PLUMGEN and extract the new version
 to a fresh folder. For portable storage, move Workspace and portable.txt there too.

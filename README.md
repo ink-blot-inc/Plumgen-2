@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/0c7e6760-e372-453c-aac7-a5fdf6eab446
 
 You need 64-bit Windows and a PC copy of No Man's Sky to export a mod. The Windows build includes .NET 10 and [libMBIN](https://github.com/monkeyman192/MBINCompiler), the library behind MBINCompiler.
 
-1. Extract `PLUMGEN-2.0-win-x64.zip` to a new folder.
+1. Extract the Windows ZIP to a new folder where you can save files. The portable release (`PLUMGEN-2.0-portable-win-x64.zip`) keeps your projects in `Workspace` beside the app.
 2. Open `PLUMGEN.exe`. Leave the `App` folder beside it.
 
 PLUMGEN runs without administrator access. If you downloaded the source ZIP or cloned this repository, follow the [build instructions](docs/building.md).

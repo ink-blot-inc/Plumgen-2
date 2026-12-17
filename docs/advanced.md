@@ -115,7 +115,7 @@ In **Spawner**, open the **Advanced** tab and select a planet type. Higher weigh
 
 By default, PLUMGEN keeps projects in `Documents/PLUMGEN` and local settings, logs and extracted game files in `%LOCALAPPDATA%/PLUMGEN Data`.
 
-For a portable copy, extract the program to a writable folder that only you control. Create an empty file named `portable.txt` beside `PLUMGEN.exe` before launching. Projects go in `Workspace` and local data in `Workspace/AppData`.
+For a portable copy, extract the program to a writable folder that only you control. The portable ZIP includes an empty `portable.txt` file beside `PLUMGEN.exe`. For a standard build, create that file before launching to enable portable mode. Projects go in `Workspace` and local data in `Workspace/AppData`.
 
 Optional library downloads stay on each PC in `%LOCALAPPDATA%/PLUMGEN/Compiler`, including in portable mode. A new PC starts with the bundled library.
 
