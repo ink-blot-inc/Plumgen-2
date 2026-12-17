@@ -295,8 +295,8 @@ public sealed class ModExport
             return false;
         }
 
-        string[] biomeFiles = Files(folders.MxmlBiomes);
-        string[] spawnerFiles = Files(folders.MxmlSpawner);
+        string[] biomeFiles = Files(folders.MxmlBiomes, ".mbin");
+        string[] spawnerFiles = Files(folders.MxmlSpawner, ".mxml");
         int total = biomeFiles.Length + spawnerFiles.Length, done = 0;
         void Report(string file)
         {
@@ -309,18 +309,10 @@ public sealed class ModExport
         {
             Report(file);
             string target = Path.Combine(folders.ModBiomes, Path.GetRelativePath(folders.MxmlBiomes, file));
-            if (file.EndsWith(".mbin", StringComparison.OrdinalIgnoreCase))
-            {
-                Directory.CreateDirectory(Path.GetDirectoryName(target)!);
-                File.Move(file, target, overwrite: true);
-            }
-            else if (file.EndsWith(".mxml", StringComparison.OrdinalIgnoreCase))
-            {
-                Directory.CreateDirectory(Path.GetDirectoryName(target)!);
-                File.Copy(file, target, overwrite: true);
-            }
+            Directory.CreateDirectory(Path.GetDirectoryName(target)!);
+            File.Move(file, target, overwrite: true);
         }
-        foreach (string file in spawnerFiles.Where(file => file.EndsWith(".mxml", StringComparison.OrdinalIgnoreCase)))
+        foreach (string file in spawnerFiles)
         {
             Report(file);
             string target = Path.ChangeExtension(Path.Combine(folders.ModSpawner, Path.GetRelativePath(folders.MxmlSpawner, file)), ".EXML");
@@ -330,8 +322,11 @@ public sealed class ModExport
         return true;
     }
 
-    private static string[] Files(string folder) =>
-        Directory.Exists(folder) ? Directory.EnumerateFiles(folder, "*", SearchOption.AllDirectories).ToArray() : [];
+    private static string[] Files(string folder, string extension) =>
+        Directory.Exists(folder)
+            ? Directory.EnumerateFiles(folder, "*", SearchOption.AllDirectories)
+                .Where(file => file.EndsWith(extension, StringComparison.OrdinalIgnoreCase)).ToArray()
+            : [];
 
     // passes a step's progress on, with the step's name
     private sealed class ForwardingProgress(string step, IProgress<ExportProgress>? progress) : IProgress<WorkProgress>

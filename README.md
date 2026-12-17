@@ -94,7 +94,7 @@ GAMEDATA/
     └── Spawner_MyBiomes/
 ```
 
-Keep **Source Files** if you want to [edit the mod again](docs/advanced.md#edit-an-existing-mod).
+**Ready to Install** contains the MBIN and EXML files for the game. Keep the editable MXMLs in **Source Files** if you want to [edit the mod again](docs/advanced.md#edit-an-existing-mod).
 
 ## Find your files
 

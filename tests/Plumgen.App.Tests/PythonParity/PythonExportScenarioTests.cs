@@ -21,7 +21,7 @@ public sealed class PythonExportScenarioTests
     [AvaloniaTheory]
     [InlineData(false)]
     [InlineData(true)]
-    public async Task Import_auto_place_and_export_write_the_same_files_as_the_Python_app(bool realCompiler)
+    public async Task Import_auto_place_and_export_preserve_the_original_source_and_spawner_files(bool realCompiler)
     {
         RepoFiles.RequireGameFiles();
         using var userFiles = new TemporaryFolder();
@@ -64,15 +64,22 @@ public sealed class PythonExportScenarioTests
 
         Dictionary<string, string> expected = ExpectedFiles();
         string root = app.Export.ResultFolder!;
+        // the old installation folder repeated each compiled model and biome as editable text.
+        string[] duplicates = expected.Keys.Where(path => path.StartsWith("Ready to Install/", StringComparison.Ordinal)
+            && path.EndsWith(".MXML", StringComparison.OrdinalIgnoreCase)).ToArray();
+        Assert.NotEmpty(duplicates);
+        foreach (string duplicate in duplicates)
+        {
+            string source = duplicate.Replace("Ready to Install/", "Source Files/", StringComparison.Ordinal);
+            Assert.Equal(expected[source], expected[duplicate]);
+            expected.Remove(duplicate);
+        }
         if (realCompiler)
         {
             string[] binaries = Directory.GetFiles(root, "*.MBIN", SearchOption.AllDirectories);
-            Assert.NotEmpty(binaries);
-            foreach (string binary in binaries)
-            {
-                Assert.True(File.Exists(Path.ChangeExtension(binary, ".MXML")));
-                Assert.True(new FileInfo(binary).Length > 32);
-            }
+            Assert.Equal(duplicates.Select(path => Path.ChangeExtension(path, ".MBIN")).Order(StringComparer.Ordinal),
+                binaries.Select(path => Path.GetRelativePath(root, path).Replace('\\', '/')).Order(StringComparer.Ordinal));
+            Assert.All(binaries, file => Assert.True(new FileInfo(file).Length > 32));
         }
         Dictionary<string, string> exported = Hashes(root, realCompiler);
         Assert.Equal(expected.Keys.Order(StringComparer.Ordinal), exported.Keys.Order(StringComparer.Ordinal));

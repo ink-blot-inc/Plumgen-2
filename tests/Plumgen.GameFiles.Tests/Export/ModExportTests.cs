@@ -71,10 +71,11 @@ public sealed class ModExportTests : IDisposable
         Assert.Equal(["Step 1/6: Copying & updating model scenes", "Step 2/6: Making space station parts solid", "Step 3/6: Writing sub-biome tile types",
             "Step 4/6: Writing biome object files", "Step 5/6: Writing biomefilenames", "Step 6/6: Compiling & organizing exported mod files"], steps);
 
-        // the biomes mod: compiled (moved) and as text (copied), with the updated models
+        // only compiled biomes and models belong in the installation folder.
         string biome = "metadata/simulation/solarsystem/BIOMES/MY_MOD/BIOME_1";
         Assert.True(File.Exists(Path.Combine(folders.ModBiomes, biome + ".MBIN")));
-        Assert.True(File.Exists(Path.Combine(folders.ModBiomes, biome + ".MXML")));
+        Assert.All(Directory.EnumerateFiles(folders.ModBiomes, "*", SearchOption.AllDirectories),
+            file => Assert.EndsWith(".MBIN", file, StringComparison.OrdinalIgnoreCase));
         Assert.False(File.Exists(Path.Combine(folders.MxmlBiomes, biome + ".MBIN")));
         Assert.True(File.Exists(Path.Combine(folders.ModBiomes, "models/common/robots/walker.scene.MBIN")));
         Assert.True(File.Exists(Path.Combine(folders.ModBiomes, "models/space/spacestation/modularparts/accs/podtower_acc.scene.MBIN")));
@@ -84,6 +85,29 @@ public sealed class ModExportTests : IDisposable
         Assert.All(spawner, file => Assert.EndsWith(".EXML", file, StringComparison.Ordinal));
         Assert.True(File.Exists(Path.Combine(folders.ModSpawner, "metadata/simulation/solarsystem/BIOMES/biomefilenames.EXML")));
         Assert.Contains("BIOME_1.MBIN", File.ReadAllText(Path.Combine(folders.ModSpawner, "metadata/simulation/solarsystem/BIOMES/lush/lushbiome.EXML")), StringComparison.Ordinal);
+    }
+
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public async Task Editable_files_stay_in_source_files_for_separate_and_combined_mods(bool combined)
+    {
+        using var folder = new TemporaryFolder();
+        var options = Options with { UpdatedModels = false, SpawnerName = combined ? Options.BiomesName : Options.SpawnerName };
+        var folders = new ExportedModFolders(folder.Path, DateTime.Now, options);
+
+        var result = await new ModExport(_folders, new CompilingMbinCompiler(), new PythonRandom(1))
+            .RunAsync(MakeProject(), options, folders, new Dictionary<SubBiome, string>(), null, cancellation: TestContext.Current.CancellationToken);
+
+        Assert.True(result.Compiled);
+        string biome = BiomeObjectsExport.FileOf("Biomes/My Mod/Biome 1");
+        string spawner = SpawnerExport.BiomeFileNamesFile;
+        Assert.True(File.Exists(Path.Combine(folders.MxmlBiomes, biome)));
+        Assert.True(File.Exists(Path.Combine(folders.MxmlSpawner, spawner)));
+        Assert.True(File.Exists(Path.Combine(folders.ModBiomes, Path.ChangeExtension(biome, ".MBIN"))));
+        Assert.True(File.Exists(Path.Combine(folders.ModSpawner, Path.ChangeExtension(spawner, ".EXML"))));
+        Assert.DoesNotContain(Directory.EnumerateFiles(folders.Mods, "*", SearchOption.AllDirectories),
+            file => file.EndsWith(".MXML", StringComparison.OrdinalIgnoreCase));
     }
 
     [Theory]
