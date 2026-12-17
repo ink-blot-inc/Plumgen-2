@@ -18,6 +18,8 @@ public sealed partial class OptionChoice : ViewModelBase
 
     public ValidationOption Option { get; }
 
+    public SettingRow? Multiplier { get; init; }
+
     public string Label => Option.Label + (Option.IsRequired ? "  (always on)" : "");
 
     /// <summary>required options can't be unticked.</summary>
@@ -48,8 +50,8 @@ public sealed partial class OptionGroup : ViewModelBase
 
     private IEnumerable<OptionChoice> Changeable => Options.Where(option => option.IsEnabled);
 
-    /// <summary>required options have no group toggle.</summary>
-    public bool HasToggle => Changeable.Any();
+    /// <summary>skip the group toggle for required fixes and the standalone multiplier.</summary>
+    public bool HasToggle => Changeable.Any(choice => choice.Multiplier is null);
 
     [ObservableProperty]
     public partial string ToggleText { get; private set; } = "";
@@ -82,15 +84,23 @@ public sealed partial class ValidateOptionsViewModel : ViewModelBase
     /// <param name="ticked">previously selected rules or the default selection.</param>
     /// <param name="advancedChanged">number of nondefault settings.</param>
     /// <param name="openAdvanced">opens advanced settings and returns the updated count.</param>
-    public ValidateOptionsViewModel(int biomeCount, IReadOnlySet<string> ticked, int advancedChanged, Func<Task<int>> openAdvanced)
+    /// <param name="vloMultiplier">last multiplier used in this session.</param>
+    public ValidateOptionsViewModel(int biomeCount, IReadOnlySet<string> ticked, int advancedChanged, Func<Task<int>> openAdvanced,
+        double vloMultiplier = ValidationOptions.DefaultVloMultiplier)
     {
         _openAdvanced = openAdvanced;
-        _choices = ValidationOptions.All.Select(option => new OptionChoice(option, ticked.Contains(option.Key), OnChanged)).ToList();
+        VloMultiplier = new SettingRow(ValidationOptions.VloSize, vloMultiplier);
+        VloMultiplier.PropertyChanged += (_, _) => OnPropertyChanged(nameof(CanValidate));
+        // require an explicit opt-in each time so repeated validation won't multiply sizes again.
+        _choices = ValidationOptions.All.Select(option => option.Key == ValidationOptions.Vlo
+            ? new OptionChoice(option, false, OnChanged) { Multiplier = VloMultiplier }
+            : new OptionChoice(option, ticked.Contains(option.Key), OnChanged)).ToList();
+        Vlo = _choices.Single(choice => choice.Option.Key == ValidationOptions.Vlo);
         string scope = biomeCount == 1 ? "this biome" : $"all {biomeCount} biomes";
         Intro = $"Choose fixes for {scope}. Press Ctrl+Z in the biome editor to undo all fixes together.";
         FixesColumns =
         [
-            Groups("Always (prevents crashes)", "Add props (runs first)", "Fixes (recommended)"),
+            Groups("Always (prevents crashes)", "Add props (runs first)", Vlo.Option.Group, "Fixes (recommended)"),
             Groups("Fixes (optional)", "Variety (random)", "Density", "If the game crashes", "Risky"),
         ];
         AdvancedText = AdvancedLabel(advancedChanged);
@@ -98,6 +108,12 @@ public sealed partial class ValidateOptionsViewModel : ViewModelBase
     }
 
     public string Intro { get; }
+
+    public OptionChoice Vlo { get; }
+
+    public SettingRow VloMultiplier { get; }
+
+    public bool CanValidate => !Vlo.IsChecked || VloMultiplier.Value.HasValue;
 
     /// <summary>two columns of validation options.</summary>
     public IReadOnlyList<IReadOnlyList<OptionGroup>> FixesColumns { get; }
@@ -119,6 +135,7 @@ public sealed partial class ValidateOptionsViewModel : ViewModelBase
     [RelayCommand]
     private void ResetToDefaults()
     {
+        VloMultiplier.Text = Plumgen.Core.Common.PythonText.FormatG(VloMultiplier.Parameter.Default);
         foreach (OptionChoice choice in _choices)
         {
             choice.IsChecked = choice.Option.IsRequired || ValidationOptions.DefaultKeys.Contains(choice.Option.Key);
@@ -133,6 +150,7 @@ public sealed partial class ValidateOptionsViewModel : ViewModelBase
 
     private void OnChanged()
     {
+        OnPropertyChanged(nameof(CanValidate));
         foreach (OptionGroup group in _groups)
         {
             group.Refresh();

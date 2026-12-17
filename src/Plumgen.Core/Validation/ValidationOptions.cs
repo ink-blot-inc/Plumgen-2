@@ -15,11 +15,17 @@ public static class ValidationOptions
     public const string AddGrass = "add_grass";
     public const string AddFlowers = "add_flowers";
 
+    public const string Vlo = "vlo";
+    public const double DefaultVloMultiplier = 2;
+
+    public static ValidationParameter VloSize { get; } = new("vlo.multiplier", Vlo, "Size multiplier", DefaultVloMultiplier, 1, 10, 0);
+
     /// <summary>the groups, in order.</summary>
     public static IReadOnlyList<string> Groups { get; } =
     [
         "Always (prevents crashes)",
         "Add props (runs first)",
+        "Large biomes (VLO)",
         "Fixes (recommended)",
         "Fixes (optional)",
         "Variety (random)",
@@ -41,6 +47,9 @@ public static class ValidationOptions
             false, false),
         new("add_flowers", "Add props (runs first)", "Add flowers",
             "Can add flowers to Detail Objects if the biome has grass with the GRASS placement.",
+            false, false),
+        new(Vlo, "Large biomes (VLO)", "Enlarge biome props",
+            "Enlarges trees, rocks and other props based on their measured size. Larger props spawn less often. Objects and Detail Objects grow up to 3×. Grass and unknown models keep their size.",
             false, false),
         new("improved_grass", "Fixes (recommended)", "Improved grass (better performance at far draw distances)",
             "For NEWCROSSGRASS, NEWLUSHGRASS and BUBBLELUSHGRASS with the GRASS placement, halves height and density, doubles width and sets full coverage. Skips grass that’s already flat and wide.",
@@ -75,8 +84,8 @@ public static class ValidationOptions
         new("thin_grass_placed", "Fixes (optional)", "Thin out non-grass props placed as grass",
             "Reduces density by a factor of 2 to 5 for non-grass props that use GRASS or GRASSCLUMP.",
             false, false),
-        new("tree_variety", "Variety (random)", "Swap some trees",
-            "Replaces some trees with other varieties. For example, by default, each distant HQ tree from the base game has a 15% chance of becoming an oak. Trees in dead or frozen biomes may lose their leaves.",
+        new("tree_variety", "Variety (random)", "Improve misc. planet variety",
+            "Can replace trees, cacti and distant arches with other models. Also adjusts size and tilt for certain props. Set the chance of each replacement in Advanced Settings.",
             false, false),
         new("grass_variety", "Variety (random)", "Swap some grass",
             "Replaces some grass with other varieties, including jungle grass and glowing grass.",

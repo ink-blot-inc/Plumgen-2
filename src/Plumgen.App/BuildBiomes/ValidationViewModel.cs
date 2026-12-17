@@ -7,6 +7,7 @@ using Plumgen.Core.Common;
 using Plumgen.Core.GameData;
 using Plumgen.Core.Validation;
 using Plumgen.GameFiles;
+using Plumgen.GameFiles.GameData;
 using Plumgen.GameFiles.Settings;
 
 namespace Plumgen.App.BuildBiomes;
@@ -28,6 +29,7 @@ public sealed partial class ValidationViewModel : ViewModelBase
 
     // repeated validation can compound changes such as halving density.
     private bool _validated;
+    private double _vloMultiplier = ValidationOptions.DefaultVloMultiplier;
 
     /// <param name="random">random generator shared with biome generation.</param>
     /// <param name="showAgain">refreshes the biome list after validation.</param>
@@ -95,12 +97,16 @@ public sealed partial class ValidationViewModel : ViewModelBase
         if (ValidateOnNext)
         {
             var options = new ValidateOptionsViewModel(_project.Biomes.Count, _lastChoices ?? ValidationOptions.DefaultKeys,
-                Settings.Changed.Count, EditSettingsAsync);
+                Settings.Changed.Count, EditSettingsAsync, _vloMultiplier);
             if (!await _dialogs.AskValidationOptionsAsync(options))
             {
                 _status.Show("Validation cancelled. To continue with only the required crash fixes, clear Validate all biomes and choose Next.");
                 NeedsAttention = true;
                 return false;
+            }
+            if (options.VloMultiplier.Value is { } multiplier)
+            {
+                _vloMultiplier = multiplier;
             }
             _lastChoices = ticked = options.Ticked();
             // prevent repeated adjustments from compounding on the next visit.
@@ -125,7 +131,9 @@ public sealed partial class ValidationViewModel : ViewModelBase
         }
         Func<PropCategory, IReadOnlyList<string>> modelsFor = _template.GenerateFromTemplate && template is not null ? template.ModelsIn : StandardLists.ModelsFor;
         UndoPoint before = _history.Before(_project.Biomes);
-        ValidationReport report = new BiomeValidator(_random, Settings).Validate(_project.Biomes, ticked, template, modelsFor);
+        ValidationReport report = new BiomeValidator(_random, Settings, _vloMultiplier,
+            ticked.Contains(ValidationOptions.Vlo) ? PreviewData.Reference : null)
+            .Validate(_project.Biomes, ticked, template, modelsFor);
         _validated = true;
         if (report.ChangedAnything)
         {

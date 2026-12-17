@@ -12,6 +12,14 @@
         </Style>
     </Window.Styles>
     <Window.DataTemplates>
+        <DataTemplate DataType="{x:Type build:SettingRow}" x:DataType="build:SettingRow">
+            <StackPanel Orientation="Horizontal" Spacing="8" Margin="28,0,0,4">
+                <TextBlock Text="{Binding Label}" VerticalAlignment="Center" />
+                <TextBox AutomationProperties.Name="{Binding Label}" Text="{Binding Text}" Width="70" MinHeight="26" Padding="6,2" />
+                <TextBlock Text="×  (1–10)" VerticalAlignment="Center" />
+            </StackPanel>
+        </DataTemplate>
+
         <!-- one group: its title, 'select all', and its checkboxes -->
         <DataTemplate x:DataType="build:OptionGroup">
             <StackPanel Margin="0,0,0,8">
@@ -25,6 +33,7 @@
                             <StackPanel Margin="12,0,0,0">
                                 <CheckBox Content="{Binding Label}" IsChecked="{Binding IsChecked}" IsEnabled="{Binding IsEnabled}"
                                           PointerEntered="OnOptionPointerEntered" MinHeight="27" Padding="6,0,0,0" />
+                                <ContentControl Content="{Binding Multiplier}" IsEnabled="{Binding IsChecked}" />
                                 <TextBlock Text="{Binding Option.Help}" IsVisible="{Binding ShowsHelp}" TextWrapping="Wrap" Opacity="0.7"
                                            Margin="28,0,0,4" MaxWidth="380" HorizontalAlignment="Left" />
                             </StackPanel>
@@ -46,12 +55,16 @@
 
         <!-- reserve a fixed height so changing the hover text cannot resize the dialog. -->
         <Border Grid.Row="2" Height="78" Padding="10,6" CornerRadius="4" Background="{StaticResource FieldBrush}">
-            <TextBlock x:Name="HelpText" Text="{Binding HelpText}" TextWrapping="Wrap" />
+            <Grid>
+                <TextBlock x:Name="HelpText" Text="{Binding HelpText}" TextWrapping="Wrap" IsVisible="{Binding CanValidate}" />
+                <TextBlock IsVisible="{Binding !CanValidate}" Foreground="{StaticResource ErrorBrush}"
+                           Text="Enter a size multiplier from 1 to 10, or clear Enlarge biome props." />
+            </Grid>
         </Border>
 
         <DockPanel Grid.Row="3" Margin="0,6,0,0">
             <Button DockPanel.Dock="Right" x:Name="CancelButton" Content="Cancel" IsCancel="True" />
-            <Button DockPanel.Dock="Right" x:Name="ValidateButton" Content="Validate All Biomes" Classes="accent" IsDefault="True" Margin="0,0,8,0" />
+            <Button DockPanel.Dock="Right" x:Name="ValidateButton" Content="Validate All Biomes" IsEnabled="{Binding CanValidate}" Classes="accent" IsDefault="True" Margin="0,0,8,0" />
             <StackPanel Orientation="Horizontal" Spacing="8">
                 <Button x:Name="ResetButton" Content="Reset to Defaults" Command="{Binding ResetToDefaultsCommand}" />
                 <Button x:Name="AdvancedButton" Content="Advanced Settings..." Command="{Binding AdvancedCommand}" />

@@ -2,6 +2,7 @@ using System.Globalization;
 using Plumgen.Core.Biomes;
 using Plumgen.Core.Common;
 using Plumgen.Core.Generation;
+using Plumgen.Core.Preview;
 
 namespace Plumgen.Core.Validation;
 
@@ -27,9 +28,19 @@ public sealed partial class BiomeValidator
     private readonly PythonRandom _random;
     private readonly ValidationSettings _settings;
     private readonly (string Key, Func<Prop, Context, Prop> Fix)[] _rules;
+    private readonly double _vloMultiplier;
 
-    public BiomeValidator(PythonRandom random, ValidationSettings settings)
+    private readonly PreviewReference _measurements;
+
+    public BiomeValidator(PythonRandom random, ValidationSettings settings,
+        double vloMultiplier = ValidationOptions.DefaultVloMultiplier, PreviewReference? measurements = null)
     {
+        if (!double.IsFinite(vloMultiplier) || vloMultiplier < ValidationOptions.VloSize.Low || vloMultiplier > ValidationOptions.VloSize.High)
+        {
+            throw new ArgumentOutOfRangeException(nameof(vloMultiplier));
+        }
+        _vloMultiplier = vloMultiplier;
+        _measurements = measurements ?? PreviewReference.Empty;
         _random = random;
         _settings = settings;
         _rules = Rules();
@@ -99,15 +110,26 @@ public sealed partial class BiomeValidator
 
         AddProps(biomes, enabled, template, modelsFor, counts);
 
-        var rules = _rules.Where(rule => enabled.Contains(rule.Key) ||
-            (rule.Key == Constrain && Enum.GetValues<PropCategory>().Any(list => enabled.Contains(ConstrainKey(list))))).ToList();
-        var last = rules.Where(rule => rule.Key == ValidationOptions.Required).ToList();
-        rules.RemoveAll(rule => rule.Key == ValidationOptions.Required);
+        // only split the pass for vlo. otherwise preserve the seeded per-prop rule order.
+        bool enlarge = enabled.Contains(ValidationOptions.Vlo) && _vloMultiplier > 1 && _measurements != PreviewReference.Empty;
+        int split = enlarge ? Array.FindIndex(_rules, rule => rule.Key == Constrain) : _rules.Length;
+        bool Enabled((string Key, Func<Prop, Context, Prop> Fix) rule) => rule.Key != ValidationOptions.Required &&
+            (enabled.Contains(rule.Key) || (rule.Key == Constrain &&
+                Enum.GetValues<PropCategory>().Any(list => enabled.Contains(ConstrainKey(list)))));
+        var rules = _rules.Take(split).Where(Enabled).ToArray();
+        var afterGrowth = _rules.Skip(split).Where(Enabled).ToArray();
+        var last = _rules.Where(rule => rule.Key == ValidationOptions.Required).ToArray();
 
         foreach (Biome biome in biomes)
         {
             var moving = RunRules(biome, rules, enabled, counts);
             MoveToDetailObjects(biome, moving);
+            if (enlarge)
+            {
+                var enlarged = ApplyVlo(biome);
+                counts.Add(ValidationOptions.Vlo, enlarged.Count);
+                RunRules(biome, afterGrowth, enabled, counts, enlarged);
+            }
             RunRules(biome, last, enabled, counts);
         }
         return counts.Report();
@@ -115,7 +137,7 @@ public sealed partial class BiomeValidator
 
     // every rule on every prop, counting the changes. returns the props 'move grass and flowers' changed
     private static List<(PropCategory From, int Index)> RunRules(Biome biome, IReadOnlyList<(string Key, Func<Prop, Context, Prop> Fix)> rules,
-        IReadOnlySet<string> enabled, Counts counts)
+        IReadOnlySet<string> enabled, Counts counts, HashSet<Prop>? grown = null)
     {
         var moving = new List<(PropCategory, int)>();
         foreach (PropCategory list in CategoryOrder)
@@ -125,9 +147,15 @@ public sealed partial class BiomeValidator
             for (int index = 0; index < props.Count; index++)
             {
                 Prop prop = props[index];
+                bool enlarged = grown?.Contains(prop) == true;
                 foreach ((string ruleKey, Func<Prop, Context, Prop> fix) in rules)
                 {
                     string key = ruleKey;
+                    // avoid stacking growth or undoing the density reduction.
+                    if (enlarged && key is "bigger_small_trees" or "giant_trees" or "increase_density")
+                    {
+                        continue;
+                    }
                     if (key == Constrain)
                     {
                         key = ConstrainKey(list);

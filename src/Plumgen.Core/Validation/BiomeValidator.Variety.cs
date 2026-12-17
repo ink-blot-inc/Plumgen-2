@@ -194,7 +194,7 @@ public sealed partial class BiomeValidator
         return p.MaxAngle < 10 ? p with { MinAngle = 0, MaxAngle = 10 } : p;
     }
 
-    // part of 'swap some trees', before the sizes are fixed
+    // replace models before size limits are applied to the new props.
     private Prop TreeVarietyEarly(Prop p, Context c)
     {
         string path = PathOf(p);

@@ -250,7 +250,76 @@ public class ValidationTests : IDisposable
         options.ResetToDefaultsCommand.Execute(null);
         Assert.Equal(ValidationOptions.DefaultKeys.Union(ValidationOptions.RequiredKeys).Order(), options.Ticked().Order());
         options.ShowHelp(variety.Options[0]);
-        Assert.StartsWith("Swap some trees: ", options.HelpText);
+        Assert.StartsWith("Improve misc. planet variety: ", options.HelpText);
+        var advanced = new ValidationSettingsViewModel(ValidationSettings.Defaults);
+        var trees = advanced.Columns.SelectMany(column => column).Single(section => section.Rows[0].Parameter.Option == "tree_variety");
+        Assert.Equal(variety.Options[0].Label, trees.Heading);
+    }
+
+    [AvaloniaFact]
+    public void Vlo_requires_a_valid_multiplier_only_while_checked()
+    {
+        var options = new ValidateOptionsViewModel(3, ValidationOptions.DefaultKeys, 0, () => Task.FromResult(0));
+        var window = new ValidateWindow { DataContext = options };
+        window.Show();
+        Dispatcher.UIThread.RunJobs();
+        var check = window.GetVisualDescendants().OfType<CheckBox>().Single(box => box.DataContext == options.Vlo);
+        var input = window.GetVisualDescendants().OfType<TextBox>().Single();
+        Assert.False(check.IsChecked);
+        Assert.False(input.IsEffectivelyEnabled);
+        Assert.Equal("2", input.Text);
+
+        check.IsChecked = true;
+        Assert.True(input.IsEffectivelyEnabled);
+        foreach (string invalid in new[] { "", "0", "12", "NaN", "trees" })
+        {
+            input.Text = invalid;
+            Assert.False(window.ValidateButton.IsEnabled);
+        }
+        check.IsChecked = false;
+        Assert.True(window.ValidateButton.IsEnabled);
+        check.IsChecked = true;
+        input.Text = "2.5";
+        Assert.True(window.ValidateButton.IsEnabled);
+        Assert.Equal(2.5, options.VloMultiplier.Value);
+        options.ResetToDefaultsCommand.Execute(null);
+        Assert.False(check.IsChecked);
+        Assert.Equal("2", input.Text);
+        window.Close();
+    }
+
+    [AvaloniaFact]
+    public async Task Vlo_is_undoable_and_remembers_only_the_multiplier()
+    {
+        var tab = NewTab();
+        Meadow.Landmarks.Add(new Prop
+        {
+            ModelPath = "MODELS/PLANETS/BIOMES/TOXIC/LARGE/FUNGALTREE.SCENE.MBIN", Placement = "FOREST",
+            MinScale = 1, MaxScale = 1.5, MinScaleY = 1, MaxScaleY = 1, Coverage = 0.2, FlatDensity = 0.01,
+        });
+        _dialogs.AnswerValidate(options =>
+        {
+            Assert.False(options.Vlo.IsChecked);
+            options.Vlo.IsChecked = true;
+            options.VloMultiplier.Text = "2.5";
+            return true;
+        });
+        Assert.True(await tab.Validation.BeforeStep2Async());
+        Assert.Equal(3.75, Meadow.Landmarks.Single().MaxScale);
+        Assert.Contains("Enlarge biome props (1)", _status.Message);
+
+        _dialogs.Answer(0);
+        tab.Validation.ValidateOnNext = true;
+        _dialogs.AnswerValidate(options =>
+        {
+            Assert.False(options.Vlo.IsChecked);
+            Assert.Equal(2.5, options.VloMultiplier.Value);
+            return false;
+        });
+        Assert.False(await tab.Validation.BeforeStep2Async());
+        Assert.Equal(3.75, Meadow.Landmarks.Single().MaxScale);
+        tab.UndoCommand.Execute(null);
+        Assert.Equal(1.5, Meadow.Landmarks.Single().MaxScale);
     }
 
     [AvaloniaFact]
@@ -260,7 +329,7 @@ public class ValidationTests : IDisposable
         var window = new ValidateWindow { DataContext = options };
         window.Show();
         Dispatcher.UIThread.RunJobs();
-        Assert.Equal(30, ValidationOptions.All.Count);
+        Assert.Equal(31, ValidationOptions.All.Count);
         Assert.Equal(54, ValidationSettings.Parameters.Count);
         Assert.Empty(window.GetVisualDescendants().OfType<TabControl>());
         Assert.Equal(ValidationOptions.All.Count, window.GetVisualDescendants().OfType<CheckBox>().Count());

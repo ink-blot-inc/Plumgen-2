@@ -63,9 +63,23 @@ Suppose a forest looks crowded. Select a tree and change one setting at a time.
 
 **Preview** simulates a sample of flat ground. Use the mouse wheel to zoom. A circle outlines a large object's footprint. The side view shows its height range against a 1.8 m figure. Click a bar to select that prop. **vs Vanilla** compares your biome's density with the game's own biomes. Check the result in game to see how the terrain affects it.
 
+### Enlarge biome props
+
+In **Validate All Biomes → Large biomes (VLO)**, check **Enlarge biome props**. Start with **2×** or try **4×** for taller forests and larger rock formations. The multiplier ranges from 1 to 10 and applies to every biome in the editor.
+
+PLUMGEN uses the model measurements from Preview, including the height of the tallest possible copy with vertical stretch. The multiplier sets an upper limit. A small tree may get the full increase while a towering mushroom in the same biome grows only slightly.
+
+- **Distant Objects and Landmarks** get the most room to grow. A prop that grows 4× spawns at half its previous density on flat ground and slopes.
+- **Objects and Detail Objects** grow up to 3× at the highest setting. PLUMGEN checks how crowded each patch is across both lists and limits growth on simple meshes. Detail Objects can grow up to 1.2 m tall. Short Objects stay below eye level. PLUMGEN reduces density as the footprint grows and aims to keep at least 75% of each list’s estimated spawns.
+- VLO skips grass, models without measurements and props with lights or particle effects. Other selected fixes, such as **Improved grass**, still run.
+
+VLO takes precedence over **Bigger small trees**, **A few giant trees** and **Increase density of sparse props** on props it enlarges. **Constrain** can still limit their size.
+
+Check **Preview** before exporting, then try the result in game to judge visibility and pop-in. Press **Ctrl+Z** in the editor to undo validation. The checkbox resets each time you open the window. Checking it again applies the multiplier to the current sizes.
+
 ### Set swap chances
 
-In **Validate all biomes → Advanced settings**, each swap has its own percentage. For example, under **Swap some trees**, the oak swap for eligible distant HQ trees and landmarks defaults to 15%. Over many matching props, expect about 15 swaps per 100. The exact number varies. Set that rule to 0% to skip it or 100% to apply it every time it matches. Other rules can still change the same prop.
+In **Validate all biomes → Advanced settings**, each swap has its own percentage. For example, under **Improve misc. planet variety**, the oak swap for eligible distant HQ trees and landmarks defaults to 15%. Over many matching props, expect about 15 swaps per 100. The exact number varies. Set that rule to 0% to skip it or 100% to apply it every time it matches. Other rules can still change the same prop.
 
 An **Otherwise** rule runs only when the preceding swap misses. PLUMGEN converts older saved multipliers automatically. For example, a saved tree multiplier of 150% changes a 15% chance to 22.5%.
 
