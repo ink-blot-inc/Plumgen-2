@@ -1,0 +1,167 @@
+{
+ "biomes": [
+  {
+   "name": "Biomes/Lush/Lushobjectsfull",
+   "DistantObjects": [],
+   "Landmarks": [
+    [
+     null,
+     "MODELS/PLANETS/BIOMES/LUSH/HQTREES/HQTREE.SCENE.MBIN",
+     "FOREST",
+     "-1",
+     "128",
+     "0",
+     "30",
+     "0.800000",
+     "1.600000",
+     "1",
+     "1",
+     "0",
+     "5",
+     "180",
+     "0",
+     "0",
+     "FALSE",
+     "TRUE",
+     "FALSE",
+     "FALSE",
+     "0.3",
+     "0.01",
+     "0.01",
+     "1",
+     "Landmarks"
+    ]
+   ],
+   "Objects": [
+    [
+     "Single",
+     "MODELS/PLANETS/BIOMES/COMMON/ROCKS/MEDIUMBOULDER.SCENE.MBIN",
+     "ROCKCLUMP",
+     "0",
+     "64",
+     "0",
+     "60",
+     "1",
+     "2",
+     "1",
+     "1",
+     "0",
+     "10",
+     "180",
+     "0",
+     "0",
+     "TRUE",
+     "TRUE",
+     "FALSE",
+     "TRUE",
+     "0.2",
+     "0.02",
+     "0.02",
+     "1",
+     "Objects"
+    ]
+   ],
+   "DetailObjects": [
+    [
+     null,
+     "MODELS/PLANETS/BIOMES/COMMON/GRASS/NEWCROSSGRASS.SCENE.MBIN",
+     "GRASS",
+     "-1",
+     "128",
+     "0",
+     "40",
+     "0.5",
+     "1",
+     "0.8",
+     "1.2",
+     "0.5",
+     "0",
+     "180",
+     "0",
+     "0",
+     "TRUE",
+     "TRUE",
+     "FALSE",
+     "TRUE",
+     "0.5",
+     "0.3",
+     "0.3",
+     "1",
+     "DetailObjects"
+    ]
+   ]
+  }
+ ],
+ "spawner": {
+  "bfn_all_biome_files_weights": [
+   {
+    "Lush": [
+     {
+      "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBIOME.MBIN": "1 Standard 1"
+     },
+     {
+      "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBIGPROPSBIOME.MBIN": "1 Standard 1"
+     }
+    ]
+   },
+   {
+    "Barren": [
+     {
+      "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENBIOME.MBIN": "1 Standard 1"
+     }
+    ]
+   }
+  ],
+  "bfn_all_tile_types": {
+   "Cave 1": [
+    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/CAVE/CAVEBIOMEFULL.MBIN"
+   ]
+  },
+  "bfn_all_valid_start_planets": [
+   "Lush",
+   "Barren"
+  ],
+  "bfn_valid_purple_moon_biomes_planets": [
+   "Lush",
+   "Toxic",
+   "Scorched",
+   "Radioactive",
+   "Frozen",
+   "Barren",
+   "Dead",
+   "Weird",
+   "Red",
+   "Green",
+   "Blue",
+   "Swamp",
+   "Lava"
+  ],
+  "bfn_valid_giant_planet_biomes": [
+   "Lush",
+   "Toxic",
+   "Scorched",
+   "Radioactive",
+   "Frozen",
+   "Barren",
+   "Dead",
+   "Weird",
+   "Red",
+   "Green",
+   "Blue",
+   "Swamp",
+   "Lava"
+  ],
+  "all_biome_tile_types": [
+   {
+    "Base 1": [
+     "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHOBJECTSFULL.MBIN"
+    ],
+    "Base2 0.5": [
+     "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+     "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+    ],
+    "Filename": "_BIOMES Xmls Folder Goes Here/BIOMES/LUSH/LUSHBIOME.EXML"
+   }
+  ]
+ }
+}

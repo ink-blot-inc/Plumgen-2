@@ -1,0 +1,13 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Plumgen.App.Dialogs.QuestionWindow"
+        SizeToContent="WidthAndHeight" CanResize="False" ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner" MinWidth="360">
+    <StackPanel Margin="20" Spacing="16" MaxWidth="560">
+        <ScrollViewer MaxHeight="410" HorizontalScrollBarVisibility="Disabled">
+            <TextBlock x:Name="MessageText" TextWrapping="Wrap" Margin="0,0,12,0" />
+        </ScrollViewer>
+        <CheckBox x:Name="Option" IsVisible="False" />
+        <StackPanel x:Name="Buttons" Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8" />
+    </StackPanel>
+</Window>

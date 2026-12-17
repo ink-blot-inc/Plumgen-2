@@ -1,0 +1,37 @@
+<Project DefaultTargets="Package">
+  <Import Project="Directory.Build.props" />
+  <PropertyGroup>
+    <PackageFolder>$(MSBuildThisFileDirectory)artifacts</PackageFolder>
+    <Stage>$(PackageFolder)/publish-$([System.Guid]::NewGuid())</Stage>
+    <Archive>PLUMGEN-$(Version)-win-x64.zip</Archive>
+    <Archive Condition="'$(PortableTest)' == 'true'">PLUMGEN-$(Version)-portable-test-win-x64.zip</Archive>
+  </PropertyGroup>
+
+  <Target Name="Test">
+    <Exec Command="dotnet restore Plumgen.slnx --locked-mode -p:Configuration=Release" />
+    <Exec Command="dotnet test Plumgen.slnx -c Release --no-restore" />
+  </Target>
+
+  <Target Name="Package" DependsOnTargets="Test">
+    <Exec Command="dotnet publish src/Plumgen.App -c Release -r win-x64 --self-contained true --no-restore -p:DebugType=None -p:DebugSymbols=false -p:OrganizePackage=true -o &quot;$(Stage)/App&quot;" />
+    <Move SourceFiles="$(Stage)/App/PackageHost.exe;$(Stage)/App/Getting Started.txt"
+          DestinationFiles="$(Stage)/PLUMGEN.exe;$(Stage)/Getting Started.txt" />
+    <!-- discard the flat-layout host and the symbols shipped by native dependencies. -->
+    <Delete Files="$(Stage)/App/PLUMGEN.exe;$(Stage)/App/libSkiaSharp.pdb;$(Stage)/App/libHarfBuzzSharp.pdb" />
+    <ItemGroup>
+      <Unexpected Include="$(Stage)/*.dll;$(Stage)/**/*.pdb;$(Stage)/**/*.py;$(Stage)/**/*.log;$(Stage)/**/user_settings.json;$(Stage)/**/*.MXML;$(Stage)/**/*.pak;$(Stage)/**/MBINCompiler*.exe;$(Stage)/**/Velopack*" />
+      <Required Include="PLUMGEN.exe;Getting Started.txt;App/Compiler/libMBIN.dll;App/Compiler/libMBIN-v7.15.2-pre1-source.zip;App/PLUMGEN.dll;App/PLUMGEN.runtimeconfig.json;App/PLUMGEN.deps.json;App/coreclr.dll;App/hostfxr.dll;App/hostpolicy.dll;App/LICENSE;App/THIRD-PARTY-NOTICES.txt;App/Content/_Biome Templates/_Vanilla+Pre NMS.csv;App/Content/_Presets/Foundation_Cavebiomefull.json" />
+    </ItemGroup>
+    <Error Condition="Exists('$(Stage)/App/PLUMGEN.exe')" Text="A second PLUMGEN.exe was left in App." />
+    <Error Condition="'@(Unexpected)' != ''" Text="Unexpected release files: @(Unexpected)" />
+    <Error Condition="!Exists('$(Stage)/%(Required.Identity)')" Text="Missing %(Required.Identity)" />
+    <Touch Files="$(Stage)/portable.txt" AlwaysCreate="true" Condition="'$(PortableTest)' == 'true'" />
+    <MakeDir Directories="$(Stage)/Workspace/Imports" Condition="'$(PortableTest)' == 'true'" />
+    <ZipDirectory SourceDirectory="$(Stage)" DestinationFile="$(PackageFolder)/$(Archive)" Overwrite="true" />
+    <GetFileHash Files="$(PackageFolder)/$(Archive)" Algorithm="SHA256">
+      <Output TaskParameter="Hash" PropertyName="Checksum" />
+    </GetFileHash>
+    <WriteLinesToFile File="$(PackageFolder)/$(Archive).sha256" Lines="$(Checksum)  $(Archive)" Overwrite="true" />
+    <RemoveDir Directories="$(Stage)" />
+  </Target>
+</Project>

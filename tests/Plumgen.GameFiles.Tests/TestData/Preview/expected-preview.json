@@ -1,0 +1,10524 @@
+[
+ {
+  "preset": "AtlasRises_Lushobjectsfull.json",
+  "density_factor": 1,
+  "load": 437.356447,
+  "load_rating": [
+   60.97560975609756,
+   1.3481448200915158,
+   "medium"
+  ],
+  "rating": [
+   "normal",
+   0,
+   1.3481448200915158
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   1.3481448200915158
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMTREE1",
+    7.95,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "MEDIUMTREE1",
+    19.08,
+    22.259999999999998,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMBUSH",
+    2.316,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.52,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    2.028,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEROCK",
+    3.38,
+    5.07,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    2.07,
+    3.312,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    2.691,
+    3.726,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    2.704,
+    3.8869999999999996,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMBUSH",
+    1.93,
+    3.088,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.6930000000000001,
+    0.9450000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.84,
+    1.1199999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    0.84,
+    1.26,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.5599999999999999,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "NEWCROSSGRASS",
+    0.488,
+    0.915,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.5680473372781065,
+   5.07,
+   7.95,
+   "LARGEROCK",
+   "MEDIUMTREE1"
+  ],
+  "scale_gap_rating": [
+   48.78048780487805,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.028475,
+    "count": 4,
+    "median": 0.012750000000000001,
+    "ratio": 2.2333333333333334,
+    "percentile": 88.6178861788618
+   },
+   "Objects": {
+    "amount": 0.018445,
+    "count": 9,
+    "median": 0.022775,
+    "ratio": 0.8098792535675082,
+    "percentile": 34.959349593495936
+   },
+   "DetailObjects": {
+    "amount": 0.772636,
+    "count": 10,
+    "median": 0.36808,
+    "ratio": 2.0990980221690934,
+    "percentile": 86.99186991869918
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "2.0\u00d7 a typical vanilla biome that has any (85% do); denser than 89% of all vanilla biomes.",
+   "Objects": "0.81\u00d7 a typical vanilla biome; denser than 35% of all vanilla biomes.",
+   "DetailObjects": "2.1\u00d7 a typical vanilla biome; denser than 87% of all vanilla biomes."
+  },
+  "closest": [
+   "lush/lushroombobjects",
+   "barren/barrenobjectsfull",
+   "lush/lushhqtentacleobjectsfull"
+  ]
+ },
+ {
+  "preset": "AtlasRises_Lushobjectsfull.json",
+  "density_factor": 30,
+  "load": 13120.69341,
+  "load_rating": [
+   100.0,
+   40.444344602745474,
+   "heavier than ANY vanilla biome (2.2\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   4,
+   40.444344602745474
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   0,
+   40.444344602745474
+  ],
+  "heavy": [
+   [
+    "SMALLPLANT: 26.6\u00d7 vanilla's max density",
+    "SMALLPLANT: 26.6\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "NEWCROSSGRASS: 26.2\u00d7 vanilla's max density",
+    "NEWCROSSGRASS: 26.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.8)."
+   ],
+   [
+    "MEDIUMPLANT: 26.2\u00d7 vanilla's max density",
+    "MEDIUMPLANT: 26.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.08)."
+   ],
+   [
+    "SMALLPLANT: 23.1\u00d7 vanilla's max density",
+    "SMALLPLANT: 23.1\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMTREE1",
+    7.95,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "MEDIUMTREE1",
+    19.08,
+    22.259999999999998,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMBUSH",
+    2.316,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.52,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    2.028,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEROCK",
+    3.38,
+    5.07,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    2.07,
+    3.312,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    2.691,
+    3.726,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    2.704,
+    3.8869999999999996,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMBUSH",
+    1.93,
+    3.088,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.6930000000000001,
+    0.9450000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.84,
+    1.1199999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    0.84,
+    1.26,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.5599999999999999,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "NEWCROSSGRASS",
+    0.488,
+    0.915,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.5680473372781065,
+   5.07,
+   7.95,
+   "LARGEROCK",
+   "MEDIUMTREE1"
+  ],
+  "scale_gap_rating": [
+   48.78048780487805,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.8542500000000001,
+    "count": 4,
+    "median": 0.012750000000000001,
+    "ratio": 67.0,
+    "percentile": 100.0
+   },
+   "Objects": {
+    "amount": 0.55335,
+    "count": 9,
+    "median": 0.022775,
+    "ratio": 24.296377607025246,
+    "percentile": 98.3739837398374
+   },
+   "DetailObjects": {
+    "amount": 23.17908,
+    "count": 10,
+    "median": 0.36808,
+    "ratio": 62.972940665072805,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "60.4\u00d7 a typical vanilla biome that has any (85% do); denser than 100% of all vanilla biomes.",
+   "Objects": "24.3\u00d7 a typical vanilla biome; denser than 98% of all vanilla biomes.",
+   "DetailObjects": "63.0\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/houdiniprops/houdinipropsobjects",
+   "lush/lushultraobjects",
+   "toxic/toxicobjectsfull"
+  ]
+ },
+ {
+  "preset": "Foundation_Barrenobjectsfull.json",
+  "density_factor": 1,
+  "load": 332.2753975,
+  "load_rating": [
+   51.21951219512195,
+   1.0242340293739272,
+   "medium"
+  ],
+  "rating": [
+   "normal",
+   0,
+   1.0242340293739272
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   1.0242340293739272
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMCACTUS",
+    2.548,
+    8.918,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "LARGECACTUS",
+    7.218,
+    11.227999999999998,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "LARGECACTUS",
+    16.04,
+    20.852,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMCACTUS",
+    3.822,
+    8.918,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "LARGEROCK",
+    10.572000000000001,
+    21.144000000000002,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMCACTUS",
+    2.548,
+    11.466000000000001,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMROCK",
+    2.625,
+    4.875,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "MEDIUMROCK",
+    2.625,
+    4.875,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "MEDIUMROCK",
+    1.875,
+    5.25,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    13.215,
+    22.025000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLCACTUS",
+    0.84,
+    1.26,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "THINBUSHTREE",
+    2.844,
+    4.74,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "FLUFFBUSH",
+    1.17,
+    1.404,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SCRUBBUSH",
+    0.8320000000000001,
+    1.1440000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "VOLUMEBUSH",
+    1.048,
+    1.31,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "FRAGMENTS",
+    0.055,
+    0.11,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SCRUBGRASS",
+    0.496,
+    0.744,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "SMALLCACTUS",
+    0.42,
+    0.714,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "FRAGMENTS",
+    0.055,
+    0.11,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "SCRUBGRASS",
+    0.744,
+    0.992,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "SMALLCACTUS",
+    0.168,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    16,
+    "SMALLCACTUS",
+    0.756,
+    1.05,
+    true
+   ],
+   [
+    "DetailObjects",
+    17,
+    "SMALLROCK",
+    0.165,
+    0.55,
+    true
+   ],
+   [
+    "DetailObjects",
+    18,
+    "FRAGMENTS",
+    0.055,
+    0.132,
+    true
+   ],
+   [
+    "DetailObjects",
+    19,
+    "SMALLROCK",
+    0.165,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    20,
+    "SMALLCACTUS",
+    0.588,
+    0.924,
+    true
+   ],
+   [
+    "DetailObjects",
+    21,
+    "TALLGRASSBILLBOARD",
+    1.971,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    22,
+    "SCRUBGRASS",
+    1.116,
+    1.24,
+    true
+   ],
+   [
+    "DetailObjects",
+    23,
+    "TALLGRASSBILLBOARD",
+    1.971,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    24,
+    "SCRUBGRASS",
+    1.24,
+    1.24,
+    true
+   ],
+   [
+    "DetailObjects",
+    25,
+    "SMALLROCK",
+    0.22000000000000003,
+    0.33,
+    true
+   ],
+   [
+    "DetailObjects",
+    26,
+    "GROUNDFLOWER",
+    0.261,
+    0.319,
+    true
+   ],
+   [
+    "DetailObjects",
+    27,
+    "TALLGRASSBILLBOARD",
+    1.095,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    28,
+    "SCRUBGRASS",
+    0.992,
+    1.24,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.25,
+   0.132,
+   0.165,
+   "FRAGMENTS",
+   "SMALLROCK"
+  ],
+  "scale_gap_rating": [
+   25.609756097560975,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.026529999999999998,
+    "count": 3,
+    "median": 0.012750000000000001,
+    "ratio": 2.08078431372549,
+    "percentile": 87.39837398373983
+   },
+   "Objects": {
+    "amount": 0.015338000000000001,
+    "count": 7,
+    "median": 0.022775,
+    "ratio": 0.6734577387486279,
+    "percentile": 26.422764227642276
+   },
+   "DetailObjects": {
+    "amount": 0.8833225,
+    "count": 29,
+    "median": 0.36808,
+    "ratio": 2.399811182351663,
+    "percentile": 95.1219512195122
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "1.9\u00d7 a typical vanilla biome that has any (85% do); denser than 87% of all vanilla biomes.",
+   "Objects": "0.67\u00d7 a typical vanilla biome; denser than 26% of all vanilla biomes.",
+   "DetailObjects": "2.4\u00d7 a typical vanilla biome; denser than 95% of all vanilla biomes."
+  },
+  "closest": [
+   "barren/barrenobjectsfull",
+   "lush/lushroombobjects",
+   "lush/lushobjectsfull"
+  ]
+ },
+ {
+  "preset": "Foundation_Barrenobjectsfull.json",
+  "density_factor": 30,
+  "load": 9968.261925,
+  "load_rating": [
+   100.0,
+   30.727020881217815,
+   "heavier than ANY vanilla biome (1.6\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   13,
+   30.727020881217815
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   3,
+   30.727020881217815
+  ],
+  "heavy": [
+   [
+    "LARGECACTUS: 28.5\u00d7 vanilla's max density",
+    "LARGECACTUS: 28.5\u00d7 denser than the game ever uses it (vanilla's highest: 0.02)."
+   ],
+   [
+    "MEDIUMCACTUS: 25.8\u00d7 vanilla's max density",
+    "MEDIUMCACTUS: 25.8\u00d7 denser than the game ever uses it (vanilla's highest: 0.1)."
+   ],
+   [
+    "GROUNDFLOWER: 24.0\u00d7 vanilla's max density",
+    "GROUNDFLOWER: 24.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.5)."
+   ],
+   [
+    "SMALLCACTUS: 20.0\u00d7 vanilla's max density",
+    "SMALLCACTUS: 20.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.09)."
+   ],
+   [
+    "SCRUBGRASS: 18.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 18.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "SCRUBGRASS: 18.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 18.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "SCRUBGRASS: 18.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 18.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "SCRUBGRASS: 18.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 18.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "LARGECACTUS: 18.0\u00d7 vanilla's max density",
+    "LARGECACTUS: 18.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.02)."
+   ],
+   [
+    "SMALLCACTUS: 16.7\u00d7 vanilla's max density",
+    "SMALLCACTUS: 16.7\u00d7 denser than the game ever uses it (vanilla's highest: 0.09)."
+   ],
+   [
+    "SCRUBGRASS: 15.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 15.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "THINBUSHTREE: 15.0\u00d7 vanilla's max density",
+    "THINBUSHTREE: 15.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.014)."
+   ],
+   [
+    "FLUFFBUSH: 15.0\u00d7 vanilla's max density",
+    "FLUFFBUSH: 15.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.2)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMCACTUS",
+    2.548,
+    8.918,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "LARGECACTUS",
+    7.218,
+    11.227999999999998,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "LARGECACTUS",
+    16.04,
+    20.852,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMCACTUS",
+    3.822,
+    8.918,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "LARGEROCK",
+    10.572000000000001,
+    21.144000000000002,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMCACTUS",
+    2.548,
+    11.466000000000001,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMROCK",
+    2.625,
+    4.875,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "MEDIUMROCK",
+    2.625,
+    4.875,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "MEDIUMROCK",
+    1.875,
+    5.25,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    13.215,
+    22.025000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLCACTUS",
+    0.84,
+    1.26,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "THINBUSHTREE",
+    2.844,
+    4.74,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "FLUFFBUSH",
+    1.17,
+    1.404,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SCRUBBUSH",
+    0.8320000000000001,
+    1.1440000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "VOLUMEBUSH",
+    1.048,
+    1.31,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "FRAGMENTS",
+    0.055,
+    0.11,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SCRUBGRASS",
+    0.496,
+    0.744,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "SMALLCACTUS",
+    0.42,
+    0.714,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "FRAGMENTS",
+    0.055,
+    0.11,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "SCRUBGRASS",
+    0.744,
+    0.992,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "SMALLCACTUS",
+    0.168,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    16,
+    "SMALLCACTUS",
+    0.756,
+    1.05,
+    true
+   ],
+   [
+    "DetailObjects",
+    17,
+    "SMALLROCK",
+    0.165,
+    0.55,
+    true
+   ],
+   [
+    "DetailObjects",
+    18,
+    "FRAGMENTS",
+    0.055,
+    0.132,
+    true
+   ],
+   [
+    "DetailObjects",
+    19,
+    "SMALLROCK",
+    0.165,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    20,
+    "SMALLCACTUS",
+    0.588,
+    0.924,
+    true
+   ],
+   [
+    "DetailObjects",
+    21,
+    "TALLGRASSBILLBOARD",
+    1.971,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    22,
+    "SCRUBGRASS",
+    1.116,
+    1.24,
+    true
+   ],
+   [
+    "DetailObjects",
+    23,
+    "TALLGRASSBILLBOARD",
+    1.971,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    24,
+    "SCRUBGRASS",
+    1.24,
+    1.24,
+    true
+   ],
+   [
+    "DetailObjects",
+    25,
+    "SMALLROCK",
+    0.22000000000000003,
+    0.33,
+    true
+   ],
+   [
+    "DetailObjects",
+    26,
+    "GROUNDFLOWER",
+    0.261,
+    0.319,
+    true
+   ],
+   [
+    "DetailObjects",
+    27,
+    "TALLGRASSBILLBOARD",
+    1.095,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    28,
+    "SCRUBGRASS",
+    0.992,
+    1.24,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.25,
+   0.132,
+   0.165,
+   "FRAGMENTS",
+   "SMALLROCK"
+  ],
+  "scale_gap_rating": [
+   25.609756097560975,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.7958999999999999,
+    "count": 3,
+    "median": 0.012750000000000001,
+    "ratio": 62.4235294117647,
+    "percentile": 100.0
+   },
+   "Objects": {
+    "amount": 0.46014,
+    "count": 7,
+    "median": 0.022775,
+    "ratio": 20.203732162458834,
+    "percentile": 98.3739837398374
+   },
+   "DetailObjects": {
+    "amount": 26.499675,
+    "count": 29,
+    "median": 0.36808,
+    "ratio": 71.99433547054987,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "56.3\u00d7 a typical vanilla biome that has any (85% do); denser than 100% of all vanilla biomes.",
+   "Objects": "20.2\u00d7 a typical vanilla biome; denser than 98% of all vanilla biomes.",
+   "DetailObjects": "72.0\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/houdiniprops/houdinipropsobjects",
+   "lush/lushultraobjects",
+   "toxic/toxicobjectsfull"
+  ]
+ },
+ {
+  "preset": "Foundation_Cavebiomefull.json",
+  "density_factor": 1,
+  "load": 119.90367000000002,
+  "load_rating": [
+   17.88617886178862,
+   0.3696013005621991,
+   "light"
+  ],
+  "rating": [
+   "very_light",
+   0,
+   0.3696013005621991
+  ],
+  "rating_ignoring_detail": [
+   "very_light",
+   0,
+   0.3696013005621991
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Objects",
+    0,
+    "HANGINGPLANTS",
+    7.8870000000000005,
+    10.754999999999999,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "STALACTITES",
+    2.2960000000000003,
+    4.5920000000000005,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEFUNGHI",
+    2.2800000000000002,
+    2.85,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEBOULDER",
+    2.157,
+    4.314,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "MEDIUMSTALAGTITES",
+    0.71,
+    2.272,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "STALAGMITES",
+    1.144,
+    3.718,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLGLOWPLANT",
+    0.864,
+    1.44,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SMALLGLOWPLANT",
+    0.864,
+    2.016,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLCIELINGPLANT",
+    1.4689999999999999,
+    2.147,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "MEDIUMPLANT",
+    1.3679999999999999,
+    1.5959999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "MEDIUMROCKPOOL",
+    3.63,
+    4.719,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "SMALLCAVEBUSH",
+    0.825,
+    1.1549999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLCAVEBUSH",
+    0.825,
+    1.1549999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "SMALLPLANT",
+    0.76,
+    1.14,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "FRAGMENTS",
+    0.08800000000000001,
+    0.154,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "SMALLPLANT",
+    0.285,
+    0.57,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "TINYROCKS",
+    0.09200000000000001,
+    0.18400000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "SMALLSHRUB",
+    0.8560000000000001,
+    1.498,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "SMALLSHRUB",
+    0.42800000000000005,
+    1.07,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "SMALLROCKS",
+    0.405,
+    1.35,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.6713286713286712,
+   4.719,
+   7.8870000000000005,
+   "MEDIUMROCKPOOL",
+   "HANGINGPLANTS"
+  ],
+  "scale_gap_rating": [
+   51.21951219512195,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0,
+    "count": 0,
+    "median": 0.012750000000000001,
+    "ratio": 0.0,
+    "percentile": 7.723577235772358
+   },
+   "Objects": {
+    "amount": 0.037720000000000004,
+    "count": 4,
+    "median": 0.022775,
+    "ratio": 1.6562019758507136,
+    "percentile": 78.04878048780488
+   },
+   "DetailObjects": {
+    "amount": 0.22871,
+    "count": 16,
+    "median": 0.36808,
+    "ratio": 0.6213594870680287,
+    "percentile": 36.58536585365854
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "None (15% of vanilla biomes have none either).",
+   "Objects": "1.7\u00d7 a typical vanilla biome; denser than 78% of all vanilla biomes.",
+   "DetailObjects": "0.62\u00d7 a typical vanilla biome; denser than 37% of all vanilla biomes."
+  },
+  "closest": [
+   "toxic/toxicobjectsdead",
+   "lava/lavaislandsobjectsfull",
+   "radioactive/radioactiveislandsobjects"
+  ]
+ },
+ {
+  "preset": "Foundation_Cavebiomefull.json",
+  "density_factor": 30,
+  "load": 3597.110100000001,
+  "load_rating": [
+   98.3739837398374,
+   11.088039016865974,
+   "heavy (like the heaviest 10% of vanilla biomes)"
+  ],
+  "rating": [
+   "heavy",
+   1,
+   11.088039016865974
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   0,
+   11.088039016865974
+  ],
+  "heavy": [
+   [
+    "MEDIUMSTALAGTITES: 12.0\u00d7 vanilla's max density",
+    "MEDIUMSTALAGTITES: 12.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.5)."
+   ]
+  ],
+  "heights": [
+   [
+    "Objects",
+    0,
+    "HANGINGPLANTS",
+    7.8870000000000005,
+    10.754999999999999,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "STALACTITES",
+    2.2960000000000003,
+    4.5920000000000005,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEFUNGHI",
+    2.2800000000000002,
+    2.85,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEBOULDER",
+    2.157,
+    4.314,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "MEDIUMSTALAGTITES",
+    0.71,
+    2.272,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "STALAGMITES",
+    1.144,
+    3.718,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLGLOWPLANT",
+    0.864,
+    1.44,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SMALLGLOWPLANT",
+    0.864,
+    2.016,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLCIELINGPLANT",
+    1.4689999999999999,
+    2.147,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "MEDIUMPLANT",
+    1.3679999999999999,
+    1.5959999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "MEDIUMROCKPOOL",
+    3.63,
+    4.719,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "SMALLCAVEBUSH",
+    0.825,
+    1.1549999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLCAVEBUSH",
+    0.825,
+    1.1549999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "SMALLPLANT",
+    0.76,
+    1.14,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "FRAGMENTS",
+    0.08800000000000001,
+    0.154,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "SMALLPLANT",
+    0.285,
+    0.57,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "TINYROCKS",
+    0.09200000000000001,
+    0.18400000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "SMALLSHRUB",
+    0.8560000000000001,
+    1.498,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "SMALLSHRUB",
+    0.42800000000000005,
+    1.07,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "SMALLROCKS",
+    0.405,
+    1.35,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.6713286713286712,
+   4.719,
+   7.8870000000000005,
+   "MEDIUMROCKPOOL",
+   "HANGINGPLANTS"
+  ],
+  "scale_gap_rating": [
+   51.21951219512195,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0,
+    "count": 0,
+    "median": 0.012750000000000001,
+    "ratio": 0.0,
+    "percentile": 7.723577235772358
+   },
+   "Objects": {
+    "amount": 1.1316,
+    "count": 4,
+    "median": 0.022775,
+    "ratio": 49.6860592755214,
+    "percentile": 100.0
+   },
+   "DetailObjects": {
+    "amount": 6.8613,
+    "count": 16,
+    "median": 0.36808,
+    "ratio": 18.64078461204086,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "None (15% of vanilla biomes have none either).",
+   "Objects": "49.7\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes.",
+   "DetailObjects": "18.6\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "toxic/toxicislandsobjects",
+   "radioactive/radioactiveislandsobjects",
+   "lava/lavaislandsobjectsfull"
+  ]
+ },
+ {
+  "preset": "Foundation_Frozenobjectsfull.json",
+  "density_factor": 1,
+  "load": 367.9121225,
+  "load_rating": [
+   56.09756097560975,
+   1.134083710436879,
+   "medium"
+  ],
+  "rating": [
+   "normal",
+   0,
+   1.134083710436879
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   1.134083710436879
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "LARGETREEBARE",
+    6.544999999999999,
+    11.219999999999999,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "LARGETREE",
+    11.97,
+    17.556,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "LARGETREE",
+    27.132,
+    31.92,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMROCK",
+    2.384,
+    3.576,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "LARGEROCKS",
+    5.255999999999999,
+    6.57,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMROCK",
+    2.384,
+    3.576,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMROCK",
+    4.172,
+    6.556,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEROCKS",
+    6.57,
+    7.446,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLROCKS",
+    0.45599999999999996,
+    0.6080000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SCRUBGRASS",
+    0.496,
+    0.744,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLPLANT",
+    1.014,
+    1.352,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "MEDIUMPLANT",
+    0.952,
+    1.904,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLROCKS",
+    0.45599999999999996,
+    0.6080000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "SCRUBGRASS",
+    0.744,
+    0.992,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "SMALLPLANT",
+    0.676,
+    1.352,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "MEDIUMPLANT",
+    1.904,
+    2.856,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "SMALLROCKS",
+    0.45599999999999996,
+    0.6080000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "SMALLPLANT",
+    1.1829999999999998,
+    1.521,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "SMALLROCKS",
+    0.9119999999999999,
+    1.292,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    16,
+    "SMALLROCK",
+    0.165,
+    0.22000000000000003,
+    true
+   ],
+   [
+    "DetailObjects",
+    17,
+    "SMALLPLANT",
+    0.845,
+    1.1829999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    18,
+    "MEDIUMPLANT",
+    1.19,
+    1.904,
+    true
+   ],
+   [
+    "DetailObjects",
+    19,
+    "MEDIUMPLANT",
+    1.904,
+    3.332,
+    true
+   ],
+   [
+    "DetailObjects",
+    20,
+    "TALLGRASSBILLBOARD",
+    1.971,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    21,
+    "SCRUBGRASS",
+    1.116,
+    1.24,
+    true
+   ],
+   [
+    "DetailObjects",
+    22,
+    "TALLGRASSBILLBOARD",
+    1.971,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    23,
+    "SCRUBGRASS",
+    0.992,
+    1.116,
+    true
+   ],
+   [
+    "DetailObjects",
+    24,
+    "SMALLROCKS",
+    0.6080000000000001,
+    0.76,
+    true
+   ],
+   [
+    "DetailObjects",
+    25,
+    "SMALLROCKSSHARDS",
+    0.096,
+    0.144,
+    true
+   ],
+   [
+    "DetailObjects",
+    26,
+    "TALLGRASSBILLBOARD",
+    1.095,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    27,
+    "SCRUBGRASS",
+    0.62,
+    1.24,
+    true
+   ]
+  ],
+  "scale_gap": [
+   2.0727272727272723,
+   0.22000000000000003,
+   0.45599999999999996,
+   "SMALLROCK",
+   "SMALLROCKS"
+  ],
+  "scale_gap_rating": [
+   70.73170731707317,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.040795000000000005,
+    "count": 3,
+    "median": 0.012750000000000001,
+    "ratio": 3.199607843137255,
+    "percentile": 95.52845528455285
+   },
+   "Objects": {
+    "amount": 0.00362,
+    "count": 5,
+    "median": 0.022775,
+    "ratio": 0.15894621295279912,
+    "percentile": 10.16260162601626
+   },
+   "DetailObjects": {
+    "amount": 0.7254625,
+    "count": 28,
+    "median": 0.36808,
+    "ratio": 1.9709370245598783,
+    "percentile": 82.92682926829268
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "2.9\u00d7 a typical vanilla biome that has any (85% do); denser than 96% of all vanilla biomes.",
+   "Objects": "0.16\u00d7 a typical vanilla biome; denser than 10% of all vanilla biomes.",
+   "DetailObjects": "2.0\u00d7 a typical vanilla biome; denser than 83% of all vanilla biomes."
+  },
+  "closest": [
+   "frozen/frozenobjectsfull",
+   "frozen/frozenobjectsmid",
+   "frozen/frozenhqobjectsmid"
+  ]
+ },
+ {
+  "preset": "Foundation_Frozenobjectsfull.json",
+  "density_factor": 30,
+  "load": 11037.363674999999,
+  "load_rating": [
+   100.0,
+   34.022511313106364,
+   "heavier than ANY vanilla biome (1.8\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   14,
+   34.022511313106364
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   4,
+   34.022511313106364
+  ],
+  "heavy": [
+   [
+    "MEDIUMPLANT: 30.0\u00d7 vanilla's max density",
+    "MEDIUMPLANT: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.1)."
+   ],
+   [
+    "LARGETREE: 29.0\u00d7 vanilla's max density",
+    "LARGETREE: 29.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.06)."
+   ],
+   [
+    "SCRUBGRASS: 24.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 24.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "SCRUBGRASS: 24.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 24.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "SCRUBGRASS: 24.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 24.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "SCRUBGRASS: 24.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 24.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "SCRUBGRASS: 24.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 24.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "SMALLPLANT: 20.0\u00d7 vanilla's max density",
+    "SMALLPLANT: 20.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.09)."
+   ],
+   [
+    "SMALLPLANT: 16.7\u00d7 vanilla's max density",
+    "SMALLPLANT: 16.7\u00d7 denser than the game ever uses it (vanilla's highest: 0.09)."
+   ],
+   [
+    "LARGEROCKS: 15.0\u00d7 vanilla's max density",
+    "LARGEROCKS: 15.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.008)."
+   ],
+   [
+    "MEDIUMROCK: 14.4\u00d7 vanilla's max density",
+    "MEDIUMROCK: 14.4\u00d7 denser than the game ever uses it (vanilla's highest: 0.0125)."
+   ],
+   [
+    "MEDIUMROCK: 14.4\u00d7 vanilla's max density",
+    "MEDIUMROCK: 14.4\u00d7 denser than the game ever uses it (vanilla's highest: 0.0125)."
+   ],
+   [
+    "TALLGRASSBILLBOARD: 12.0\u00d7 vanilla's max density",
+    "TALLGRASSBILLBOARD: 12.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.5)."
+   ],
+   [
+    "SMALLROCKSSHARDS: 12.0\u00d7 vanilla's max density",
+    "SMALLROCKSSHARDS: 12.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.03)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "LARGETREEBARE",
+    6.544999999999999,
+    11.219999999999999,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "LARGETREE",
+    11.97,
+    17.556,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "LARGETREE",
+    27.132,
+    31.92,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMROCK",
+    2.384,
+    3.576,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "LARGEROCKS",
+    5.255999999999999,
+    6.57,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMROCK",
+    2.384,
+    3.576,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMROCK",
+    4.172,
+    6.556,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEROCKS",
+    6.57,
+    7.446,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLROCKS",
+    0.45599999999999996,
+    0.6080000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SCRUBGRASS",
+    0.496,
+    0.744,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLPLANT",
+    1.014,
+    1.352,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "MEDIUMPLANT",
+    0.952,
+    1.904,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLROCKS",
+    0.45599999999999996,
+    0.6080000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "SCRUBGRASS",
+    0.744,
+    0.992,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "SMALLPLANT",
+    0.676,
+    1.352,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "MEDIUMPLANT",
+    1.904,
+    2.856,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "SMALLROCKS",
+    0.45599999999999996,
+    0.6080000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "SMALLPLANT",
+    1.1829999999999998,
+    1.521,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "SMALLROCKS",
+    0.9119999999999999,
+    1.292,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    16,
+    "SMALLROCK",
+    0.165,
+    0.22000000000000003,
+    true
+   ],
+   [
+    "DetailObjects",
+    17,
+    "SMALLPLANT",
+    0.845,
+    1.1829999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    18,
+    "MEDIUMPLANT",
+    1.19,
+    1.904,
+    true
+   ],
+   [
+    "DetailObjects",
+    19,
+    "MEDIUMPLANT",
+    1.904,
+    3.332,
+    true
+   ],
+   [
+    "DetailObjects",
+    20,
+    "TALLGRASSBILLBOARD",
+    1.971,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    21,
+    "SCRUBGRASS",
+    1.116,
+    1.24,
+    true
+   ],
+   [
+    "DetailObjects",
+    22,
+    "TALLGRASSBILLBOARD",
+    1.971,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    23,
+    "SCRUBGRASS",
+    0.992,
+    1.116,
+    true
+   ],
+   [
+    "DetailObjects",
+    24,
+    "SMALLROCKS",
+    0.6080000000000001,
+    0.76,
+    true
+   ],
+   [
+    "DetailObjects",
+    25,
+    "SMALLROCKSSHARDS",
+    0.096,
+    0.144,
+    true
+   ],
+   [
+    "DetailObjects",
+    26,
+    "TALLGRASSBILLBOARD",
+    1.095,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    27,
+    "SCRUBGRASS",
+    0.62,
+    1.24,
+    true
+   ]
+  ],
+  "scale_gap": [
+   2.0727272727272723,
+   0.22000000000000003,
+   0.45599999999999996,
+   "SMALLROCK",
+   "SMALLROCKS"
+  ],
+  "scale_gap_rating": [
+   70.73170731707317,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 1.22385,
+    "count": 3,
+    "median": 0.012750000000000001,
+    "ratio": 95.98823529411764,
+    "percentile": 100.0
+   },
+   "Objects": {
+    "amount": 0.1086,
+    "count": 5,
+    "median": 0.022775,
+    "ratio": 4.7683863885839735,
+    "percentile": 93.4959349593496
+   },
+   "DetailObjects": {
+    "amount": 21.763875,
+    "count": 28,
+    "median": 0.36808,
+    "ratio": 59.128110736796344,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "86.5\u00d7 a typical vanilla biome that has any (85% do); denser than 100% of all vanilla biomes.",
+   "Objects": "4.8\u00d7 a typical vanilla biome; denser than 93% of all vanilla biomes.",
+   "DetailObjects": "59.1\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/houdiniprops/houdinipropsobjects",
+   "lush/lushultraobjects",
+   "toxic/toxicobjectsfull"
+  ]
+ },
+ {
+  "preset": "Foundation_Lushobjectsdead.json",
+  "density_factor": 1,
+  "load": 32.137139999999995,
+  "load_rating": [
+   3.658536585365854,
+   0.09906226173351881,
+   "light"
+  ],
+  "rating": [
+   "very_light",
+   0,
+   0.09906226173351881
+  ],
+  "rating_ignoring_detail": [
+   "very_light",
+   0,
+   0.09906226173351881
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "LARGEROCK",
+    4.056,
+    5.07,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "LARGEROCK",
+    2.3659999999999997,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMROCK",
+    1.2160000000000002,
+    1.8239999999999998,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    2.1279999999999997,
+    3.3440000000000003,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMROCK",
+    1.2160000000000002,
+    1.8239999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SCRUBGRASS",
+    0.496,
+    0.744,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLPLANT",
+    0.42,
+    0.5599999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "MEDIUMPLANT",
+    0.588,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLPLANT",
+    0.27999999999999997,
+    0.5599999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "SMALLPLANT",
+    0.48999999999999994,
+    0.63,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "SMALLROCK",
+    0.33,
+    0.55,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "SMALLROCK",
+    0.05500000000000001,
+    0.11000000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "SMALLROCK",
+    0.44000000000000006,
+    0.55,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "FRAGMENTS",
+    0.044000000000000004,
+    0.066,
+    true
+   ]
+  ],
+  "scale_gap": [
+   2.545454545454545,
+   0.11000000000000001,
+   0.27999999999999997,
+   "SMALLROCK",
+   "SMALLPLANT"
+  ],
+  "scale_gap_rating": [
+   80.48780487804878,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.0007800000000000001,
+    "count": 2,
+    "median": 0.012750000000000001,
+    "ratio": 0.0611764705882353,
+    "percentile": 16.260162601626018
+   },
+   "Objects": {
+    "amount": 0.0027,
+    "count": 3,
+    "median": 0.022775,
+    "ratio": 0.1185510428100988,
+    "percentile": 4.471544715447155
+   },
+   "DetailObjects": {
+    "amount": 0.07648,
+    "count": 16,
+    "median": 0.36808,
+    "ratio": 0.2077809171919148,
+    "percentile": 12.601626016260163
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "0.06\u00d7 a typical vanilla biome that has any (85% do); denser than 16% of all vanilla biomes.",
+   "Objects": "0.12\u00d7 a typical vanilla biome; denser than 4% of all vanilla biomes.",
+   "DetailObjects": "0.21\u00d7 a typical vanilla biome; denser than 13% of all vanilla biomes."
+  },
+  "closest": [
+   "lush/lushobjectsdead",
+   "frozen/frozenobjectsdead",
+   "weird/hexagon/hexagonobjectsdead"
+  ]
+ },
+ {
+  "preset": "Foundation_Lushobjectsdead.json",
+  "density_factor": 30,
+  "load": 964.1141999999998,
+  "load_rating": [
+   95.9349593495935,
+   2.971867852005564,
+   "heavy (like the heaviest 10% of vanilla biomes)"
+  ],
+  "rating": [
+   "high",
+   3,
+   2.971867852005564
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   2.971867852005564
+  ],
+  "heavy": [
+   [
+    "SMALLPLANT: 21.4\u00d7 vanilla's max density",
+    "SMALLPLANT: 21.4\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "SMALLPLANT: 17.1\u00d7 vanilla's max density",
+    "SMALLPLANT: 17.1\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "SCRUBGRASS: 15.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 15.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "LARGEROCK",
+    4.056,
+    5.07,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "LARGEROCK",
+    2.3659999999999997,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMROCK",
+    1.2160000000000002,
+    1.8239999999999998,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    2.1279999999999997,
+    3.3440000000000003,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMROCK",
+    1.2160000000000002,
+    1.8239999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SCRUBGRASS",
+    0.496,
+    0.744,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLPLANT",
+    0.42,
+    0.5599999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "MEDIUMPLANT",
+    0.588,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLPLANT",
+    0.27999999999999997,
+    0.5599999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "SMALLROCK",
+    0.33,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "SMALLPLANT",
+    0.48999999999999994,
+    0.63,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "SMALLROCK",
+    0.33,
+    0.55,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "FRAGMENTS",
+    0.055,
+    0.066,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "SMALLROCK",
+    0.05500000000000001,
+    0.11000000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "SMALLROCK",
+    0.44000000000000006,
+    0.55,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "FRAGMENTS",
+    0.044000000000000004,
+    0.066,
+    true
+   ]
+  ],
+  "scale_gap": [
+   2.545454545454545,
+   0.11000000000000001,
+   0.27999999999999997,
+   "SMALLROCK",
+   "SMALLPLANT"
+  ],
+  "scale_gap_rating": [
+   80.48780487804878,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.023399999999999997,
+    "count": 2,
+    "median": 0.012750000000000001,
+    "ratio": 1.8352941176470585,
+    "percentile": 82.92682926829268
+   },
+   "Objects": {
+    "amount": 0.08099999999999999,
+    "count": 3,
+    "median": 0.022775,
+    "ratio": 3.556531284302963,
+    "percentile": 92.6829268292683
+   },
+   "DetailObjects": {
+    "amount": 2.2944,
+    "count": 16,
+    "median": 0.36808,
+    "ratio": 6.233427515757444,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "1.7\u00d7 a typical vanilla biome that has any (85% do); denser than 83% of all vanilla biomes.",
+   "Objects": "3.6\u00d7 a typical vanilla biome; denser than 93% of all vanilla biomes.",
+   "DetailObjects": "6.2\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "toxic/toxicobjectsfull",
+   "lush/lushinfestedobjects",
+   "toxic/toxicobjectslow"
+  ]
+ },
+ {
+  "preset": "Foundation_Lushobjectsfull.json",
+  "density_factor": 1,
+  "load": 473.156447,
+  "load_rating": [
+   65.85365853658537,
+   1.4584977939423305,
+   "medium"
+  ],
+  "rating": [
+   "normal",
+   0,
+   1.4584977939423305
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   1.4584977939423305
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMTREE1",
+    7.95,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "MEDIUMTREE1",
+    19.08,
+    22.259999999999998,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMBUSH",
+    2.316,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.52,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    2.028,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEROCK",
+    3.38,
+    5.07,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    2.07,
+    3.312,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    2.691,
+    3.726,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    2.704,
+    3.8869999999999996,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMBUSH",
+    1.93,
+    3.088,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.6930000000000001,
+    0.9450000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.84,
+    1.1199999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    0.84,
+    1.26,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.5599999999999999,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.5680473372781065,
+   5.07,
+   7.95,
+   "LARGEROCK",
+   "MEDIUMTREE1"
+  ],
+  "scale_gap_rating": [
+   48.78048780487805,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.028475,
+    "count": 4,
+    "median": 0.012750000000000001,
+    "ratio": 2.2333333333333334,
+    "percentile": 88.6178861788618
+   },
+   "Objects": {
+    "amount": 0.018445,
+    "count": 9,
+    "median": 0.022775,
+    "ratio": 0.8098792535675082,
+    "percentile": 34.959349593495936
+   },
+   "DetailObjects": {
+    "amount": 1.372636,
+    "count": 14,
+    "median": 0.36808,
+    "ratio": 3.7291784394696803,
+    "percentile": 99.1869918699187
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "2.0\u00d7 a typical vanilla biome that has any (85% do); denser than 89% of all vanilla biomes.",
+   "Objects": "0.81\u00d7 a typical vanilla biome; denser than 35% of all vanilla biomes.",
+   "DetailObjects": "3.7\u00d7 a typical vanilla biome; denser than 99% of all vanilla biomes."
+  },
+  "closest": [
+   "barren/barrenobjectsfull",
+   "lush/lushroombobjects",
+   "lush/lushobjectsfull"
+  ]
+ },
+ {
+  "preset": "Foundation_Lushobjectsfull.json",
+  "density_factor": 30,
+  "load": 14194.69341,
+  "load_rating": [
+   100.0,
+   43.75493381826991,
+   "heavier than ANY vanilla biome (2.3\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   3,
+   43.75493381826991
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   0,
+   43.75493381826991
+  ],
+  "heavy": [
+   [
+    "SMALLPLANT: 26.6\u00d7 vanilla's max density",
+    "SMALLPLANT: 26.6\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "MEDIUMPLANT: 26.2\u00d7 vanilla's max density",
+    "MEDIUMPLANT: 26.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.08)."
+   ],
+   [
+    "SMALLPLANT: 23.1\u00d7 vanilla's max density",
+    "SMALLPLANT: 23.1\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMTREE1",
+    7.95,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "MEDIUMTREE1",
+    19.08,
+    22.259999999999998,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMBUSH",
+    2.316,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.52,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    2.028,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEROCK",
+    3.38,
+    5.07,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    2.07,
+    3.312,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    2.691,
+    3.726,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    2.704,
+    3.8869999999999996,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMBUSH",
+    1.93,
+    3.088,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.6930000000000001,
+    0.9450000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.84,
+    1.1199999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    0.84,
+    1.26,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.5599999999999999,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.5680473372781065,
+   5.07,
+   7.95,
+   "LARGEROCK",
+   "MEDIUMTREE1"
+  ],
+  "scale_gap_rating": [
+   48.78048780487805,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.8542500000000001,
+    "count": 4,
+    "median": 0.012750000000000001,
+    "ratio": 67.0,
+    "percentile": 100.0
+   },
+   "Objects": {
+    "amount": 0.55335,
+    "count": 9,
+    "median": 0.022775,
+    "ratio": 24.296377607025246,
+    "percentile": 98.3739837398374
+   },
+   "DetailObjects": {
+    "amount": 41.17908,
+    "count": 14,
+    "median": 0.36808,
+    "ratio": 111.8753531840904,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "60.4\u00d7 a typical vanilla biome that has any (85% do); denser than 100% of all vanilla biomes.",
+   "Objects": "24.3\u00d7 a typical vanilla biome; denser than 98% of all vanilla biomes.",
+   "DetailObjects": "111.9\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/houdiniprops/houdinipropsobjects",
+   "lush/lushultraobjects",
+   "toxic/toxicobjectsfull"
+  ]
+ },
+ {
+  "preset": "Foundation_Lushobjectslow.json",
+  "density_factor": 1,
+  "load": 452.25230200000004,
+  "load_rating": [
+   63.41463414634146,
+   1.3940610742060557,
+   "medium"
+  ],
+  "rating": [
+   "normal",
+   0,
+   1.3940610742060557
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   1.3940610742060557
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMTREE1",
+    5.5649999999999995,
+    18.285,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMBUSH",
+    2.509,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.8239999999999998,
+    3.04,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    2.028,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEROCK",
+    4.056,
+    5.408,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    2.4839999999999995,
+    3.312,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    2.691,
+    2.8979999999999997,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    2.704,
+    3.8869999999999996,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMBUSH",
+    2.123,
+    2.702,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.6930000000000001,
+    0.9450000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.9799999999999999,
+    1.26,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    1.008,
+    1.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.5599999999999999,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.0434782608695654,
+   3.8869999999999996,
+   4.056,
+   "LARGEROCK",
+   "LARGEROCK"
+  ],
+  "scale_gap_rating": [
+   14.634146341463415,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.0165,
+    "count": 1,
+    "median": 0.012750000000000001,
+    "ratio": 1.2941176470588236,
+    "percentile": 63.00813008130081
+   },
+   "Objects": {
+    "amount": 0.025830000000000002,
+    "count": 9,
+    "median": 0.022775,
+    "ratio": 1.134138309549945,
+    "percentile": 62.19512195121951
+   },
+   "DetailObjects": {
+    "amount": 1.3873360000000001,
+    "count": 14,
+    "median": 0.36808,
+    "ratio": 3.769115409693545,
+    "percentile": 99.1869918699187
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "1.2\u00d7 a typical vanilla biome that has any (85% do); denser than 63% of all vanilla biomes.",
+   "Objects": "1.1\u00d7 a typical vanilla biome; denser than 62% of all vanilla biomes.",
+   "DetailObjects": "3.8\u00d7 a typical vanilla biome; denser than 99% of all vanilla biomes."
+  },
+  "closest": [
+   "lush/lushobjectsfull",
+   "lush/lushhqtentacleobjectsfull",
+   "lush/lushobjectslow"
+  ]
+ },
+ {
+  "preset": "Foundation_Lushobjectslow.json",
+  "density_factor": 30,
+  "load": 13567.56906,
+  "load_rating": [
+   100.0,
+   41.82183222618167,
+   "heavier than ANY vanilla biome (2.2\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   4,
+   41.82183222618167
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   0,
+   41.82183222618167
+  ],
+  "heavy": [
+   [
+    "SMALLPLANT: 30.0\u00d7 vanilla's max density",
+    "SMALLPLANT: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "SMALLPLANT: 25.7\u00d7 vanilla's max density",
+    "SMALLPLANT: 25.7\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "MEDIUMPLANT: 22.5\u00d7 vanilla's max density",
+    "MEDIUMPLANT: 22.5\u00d7 denser than the game ever uses it (vanilla's highest: 0.08)."
+   ],
+   [
+    "TALLGRASSBILLBOARD: 12.0\u00d7 vanilla's max density",
+    "TALLGRASSBILLBOARD: 12.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.5)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMTREE1",
+    5.5649999999999995,
+    18.285,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMBUSH",
+    2.509,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.8239999999999998,
+    3.04,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    2.028,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEROCK",
+    4.056,
+    5.408,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    2.4839999999999995,
+    3.312,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    2.691,
+    2.8979999999999997,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    2.704,
+    3.8869999999999996,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMBUSH",
+    2.123,
+    2.702,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.6930000000000001,
+    0.9450000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.9799999999999999,
+    1.26,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    1.008,
+    1.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.5599999999999999,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.0434782608695654,
+   3.8869999999999996,
+   4.056,
+   "LARGEROCK",
+   "LARGEROCK"
+  ],
+  "scale_gap_rating": [
+   14.634146341463415,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.49499999999999994,
+    "count": 1,
+    "median": 0.012750000000000001,
+    "ratio": 38.823529411764696,
+    "percentile": 100.0
+   },
+   "Objects": {
+    "amount": 0.7749,
+    "count": 9,
+    "median": 0.022775,
+    "ratio": 34.02414928649836,
+    "percentile": 99.1869918699187
+   },
+   "DetailObjects": {
+    "amount": 41.62008,
+    "count": 14,
+    "median": 0.36808,
+    "ratio": 113.07346229080635,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "35.0\u00d7 a typical vanilla biome that has any (85% do); denser than 100% of all vanilla biomes.",
+   "Objects": "34.0\u00d7 a typical vanilla biome; denser than 99% of all vanilla biomes.",
+   "DetailObjects": "113.1\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/houdiniprops/houdinipropsobjects",
+   "lush/lushultraobjects",
+   "toxic/toxicobjectsfull"
+  ]
+ },
+ {
+  "preset": "Foundation_Lushobjectsmid.json",
+  "density_factor": 1,
+  "load": 422.55764700000003,
+  "load_rating": [
+   60.97560975609756,
+   1.3025277365880679,
+   "medium"
+  ],
+  "rating": [
+   "normal",
+   0,
+   1.3025277365880679
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   1.3025277365880679
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMTREE1",
+    11.925,
+    21.465000000000003,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "MEDIUMTREE1",
+    11.925,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMROCK",
+    1.52,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMBUSH",
+    2.509,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMROCK",
+    1.52,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMBUSH",
+    1.7369999999999999,
+    2.702,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    1.035,
+    2.4839999999999995,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    1.2419999999999998,
+    2.07,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    3.38,
+    5.07,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMROCK",
+    1.52,
+    3.04,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMROCK",
+    1.52,
+    3.04,
+    true
+   ],
+   [
+    "Objects",
+    9,
+    "LARGEROCK",
+    4.731999999999999,
+    6.76,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.756,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.7,
+    1.1199999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    1.008,
+    1.344,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.84,
+    1.1199999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.84,
+    1.344,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.76405325443787,
+   6.76,
+   11.925,
+   "LARGEROCK",
+   "MEDIUMTREE1"
+  ],
+  "scale_gap_rating": [
+   53.65853658536585,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.01147,
+    "count": 2,
+    "median": 0.012750000000000001,
+    "ratio": 0.8996078431372548,
+    "percentile": 45.9349593495935
+   },
+   "Objects": {
+    "amount": 0.019035,
+    "count": 10,
+    "median": 0.022775,
+    "ratio": 0.8357848518111964,
+    "percentile": 39.02439024390244
+   },
+   "DetailObjects": {
+    "amount": 1.379596,
+    "count": 14,
+    "median": 0.36808,
+    "ratio": 3.7480873723103674,
+    "percentile": 99.1869918699187
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "0.81\u00d7 a typical vanilla biome that has any (85% do); denser than 46% of all vanilla biomes.",
+   "Objects": "0.84\u00d7 a typical vanilla biome; denser than 39% of all vanilla biomes.",
+   "DetailObjects": "3.7\u00d7 a typical vanilla biome; denser than 99% of all vanilla biomes."
+  },
+  "closest": [
+   "lush/lushobjectsmid",
+   "lush/lushobjectsfull",
+   "lush/lushroomaobjects"
+  ]
+ },
+ {
+  "preset": "Foundation_Lushobjectsmid.json",
+  "density_factor": 30,
+  "load": 12676.72941,
+  "load_rating": [
+   100.0,
+   39.075832097642035,
+   "heavier than ANY vanilla biome (2.1\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   3,
+   39.075832097642035
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   0,
+   39.075832097642035
+  ],
+  "heavy": [
+   [
+    "SMALLPLANT: 17.1\u00d7 vanilla's max density",
+    "SMALLPLANT: 17.1\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "MEDIUMPLANT: 15.0\u00d7 vanilla's max density",
+    "MEDIUMPLANT: 15.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.08)."
+   ],
+   [
+    "SMALLPLANT: 12.9\u00d7 vanilla's max density",
+    "SMALLPLANT: 12.9\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMTREE1",
+    11.925,
+    21.465000000000003,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "MEDIUMTREE1",
+    11.925,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMROCK",
+    1.52,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMBUSH",
+    2.509,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMROCK",
+    1.52,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMBUSH",
+    1.7369999999999999,
+    2.702,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    1.035,
+    2.4839999999999995,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    1.2419999999999998,
+    2.07,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    3.38,
+    5.07,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMROCK",
+    1.52,
+    3.04,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMROCK",
+    1.52,
+    3.04,
+    true
+   ],
+   [
+    "Objects",
+    9,
+    "LARGEROCK",
+    4.731999999999999,
+    6.76,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.756,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.7,
+    1.1199999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    1.008,
+    1.344,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.84,
+    1.1199999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.84,
+    1.344,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.76405325443787,
+   6.76,
+   11.925,
+   "LARGEROCK",
+   "MEDIUMTREE1"
+  ],
+  "scale_gap_rating": [
+   53.65853658536585,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.3441,
+    "count": 2,
+    "median": 0.012750000000000001,
+    "ratio": 26.988235294117647,
+    "percentile": 99.1869918699187
+   },
+   "Objects": {
+    "amount": 0.57105,
+    "count": 10,
+    "median": 0.022775,
+    "ratio": 25.073545554335894,
+    "percentile": 98.3739837398374
+   },
+   "DetailObjects": {
+    "amount": 41.38788,
+    "count": 14,
+    "median": 0.36808,
+    "ratio": 112.44262116931102,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "24.3\u00d7 a typical vanilla biome that has any (85% do); denser than 99% of all vanilla biomes.",
+   "Objects": "25.1\u00d7 a typical vanilla biome; denser than 98% of all vanilla biomes.",
+   "DetailObjects": "112.4\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/houdiniprops/houdinipropsobjects",
+   "lush/lushultraobjects",
+   "toxic/toxicobjectsfull"
+  ]
+ },
+ {
+  "preset": "Foundation_Radioactiveobjectsfull.json",
+  "density_factor": 1,
+  "load": 309.80147,
+  "load_rating": [
+   47.15447154471545,
+   0.9549584781523458,
+   "light"
+  ],
+  "rating": [
+   "normal",
+   0,
+   0.9549584781523458
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   0.9549584781523458
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "PROCSHAPE1",
+    7.949999999999999,
+    11.13,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "RADIOACTIVETREE",
+    13.243,
+    21.033,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "RADIOACTIVETREE",
+    2.3369999999999997,
+    11.685,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "CURVEDROCK",
+    6.888,
+    12.053999999999998,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMJELLYPLANT",
+    2.032,
+    3.302,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMGROWTHS",
+    2.536,
+    3.804,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMJELLYPLANT",
+    0.508,
+    2.032,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMGROWTHS",
+    1.268,
+    1.902,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "CURVEDMEDIUM",
+    1.452,
+    2.42,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "CURVEDMEDIUM",
+    2.42,
+    5.082,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "MEDIUMGROWTHS",
+    1.585,
+    2.536,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "CURVEDMEDIUM",
+    1.452,
+    2.904,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMSTEAMER",
+    2.99,
+    4.485,
+    true
+   ],
+   [
+    "Objects",
+    9,
+    "MEDIUMGROWTHS",
+    0.951,
+    3.17,
+    true
+   ],
+   [
+    "Objects",
+    10,
+    "MEDIUMJELLYPLANT",
+    1.7779999999999998,
+    3.5559999999999996,
+    true
+   ],
+   [
+    "Objects",
+    11,
+    "MEDIUMJELLYPLANT",
+    2.032,
+    3.302,
+    true
+   ],
+   [
+    "Objects",
+    12,
+    "MEDIUMJELLYPLANT",
+    2.54,
+    3.81,
+    true
+   ],
+   [
+    "Objects",
+    13,
+    "CURVEDMEDIUM",
+    2.178,
+    3.63,
+    true
+   ],
+   [
+    "Objects",
+    14,
+    "LARGETUBEROCK",
+    4.864000000000001,
+    10.336,
+    true
+   ],
+   [
+    "Objects",
+    15,
+    "LARGESPIKEROCK",
+    4.725,
+    16.064999999999998,
+    true
+   ],
+   [
+    "Objects",
+    16,
+    "RADIOACTIVETREE",
+    5.452999999999999,
+    16.359,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "TOXICGRASS",
+    0.32,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SCRUBBUSH",
+    1.04,
+    1.248,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "TOXICGRASS",
+    0.32,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SCRUBBUSH",
+    1.04,
+    1.248,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "SCRUBBUSH",
+    1.1440000000000001,
+    1.456,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "CURVEDSMALL",
+    0.96,
+    1.2800000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "CURVEFRAGMENT",
+    0.105,
+    0.126,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "TOXICGRASS",
+    0.32,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "CURVEDSMALL",
+    0.32000000000000006,
+    0.6400000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "FRAGMENTS",
+    0.08800000000000001,
+    0.14300000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "TOXICGRASS",
+    0.32,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "CURVEDSMALL",
+    0.96,
+    1.2800000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "CURVEDSMALL",
+    0.48,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "CURVEFRAGMENT",
+    0.21,
+    0.336,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "TOXICGRASS",
+    0.128,
+    0.672,
+    true
+   ]
+  ],
+  "scale_gap": null,
+  "scale_gap_rating": null,
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.01884,
+    "count": 4,
+    "median": 0.012750000000000001,
+    "ratio": 1.4776470588235293,
+    "percentile": 69.51219512195122
+   },
+   "Objects": {
+    "amount": 0.0623625,
+    "count": 17,
+    "median": 0.022775,
+    "ratio": 2.738199780461032,
+    "percentile": 90.2439024390244
+   },
+   "DetailObjects": {
+    "amount": 0.35916,
+    "count": 16,
+    "median": 0.36808,
+    "ratio": 0.9757661377961312,
+    "percentile": 47.96747967479675
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "1.3\u00d7 a typical vanilla biome that has any (85% do); denser than 70% of all vanilla biomes.",
+   "Objects": "2.7\u00d7 a typical vanilla biome; denser than 90% of all vanilla biomes.",
+   "DetailObjects": "About as dense as a typical vanilla biome; denser than 48% of all vanilla biomes."
+  },
+  "closest": [
+   "radioactive/radioactiveobjectsfull",
+   "radioactive/radioactiveobjectsdead",
+   "barren/barrenpeacockobjects"
+  ]
+ },
+ {
+  "preset": "Foundation_Radioactiveobjectsfull.json",
+  "density_factor": 30,
+  "load": 9294.044100000001,
+  "load_rating": [
+   100.0,
+   28.648754344570378,
+   "heavier than ANY vanilla biome (1.5\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   15,
+   28.648754344570378
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   7,
+   28.648754344570378
+  ],
+  "heavy": [
+   [
+    "SCRUBBUSH: 30.0\u00d7 vanilla's max density",
+    "SCRUBBUSH: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.5)."
+   ],
+   [
+    "CURVEDMEDIUM: 30.0\u00d7 vanilla's max density",
+    "CURVEDMEDIUM: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.05)."
+   ],
+   [
+    "CURVEDMEDIUM: 30.0\u00d7 vanilla's max density",
+    "CURVEDMEDIUM: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.05)."
+   ],
+   [
+    "CURVEDMEDIUM: 30.0\u00d7 vanilla's max density",
+    "CURVEDMEDIUM: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.05)."
+   ],
+   [
+    "RADIOACTIVETREE: 30.0\u00d7 vanilla's max density",
+    "RADIOACTIVETREE: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.06)."
+   ],
+   [
+    "MEDIUMSTEAMER: 25.0\u00d7 vanilla's max density",
+    "MEDIUMSTEAMER: 25.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.0018)."
+   ],
+   [
+    "CURVEDSMALL: 23.3\u00d7 vanilla's max density",
+    "CURVEDSMALL: 23.3\u00d7 denser than the game ever uses it (vanilla's highest: 0.09)."
+   ],
+   [
+    "CURVEDMEDIUM: 22.8\u00d7 vanilla's max density",
+    "CURVEDMEDIUM: 22.8\u00d7 denser than the game ever uses it (vanilla's highest: 0.05)."
+   ],
+   [
+    "CURVEDSMALL: 20.0\u00d7 vanilla's max density",
+    "CURVEDSMALL: 20.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.09)."
+   ],
+   [
+    "RADIOACTIVETREE: 15.0\u00d7 vanilla's max density",
+    "RADIOACTIVETREE: 15.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.06)."
+   ],
+   [
+    "TOXICGRASS: 11.5\u00d7 vanilla's max density",
+    "TOXICGRASS: 11.5\u00d7 denser than the game ever uses it (vanilla's highest: 0.78)."
+   ],
+   [
+    "TOXICGRASS: 11.5\u00d7 vanilla's max density",
+    "TOXICGRASS: 11.5\u00d7 denser than the game ever uses it (vanilla's highest: 0.78)."
+   ],
+   [
+    "TOXICGRASS: 11.5\u00d7 vanilla's max density",
+    "TOXICGRASS: 11.5\u00d7 denser than the game ever uses it (vanilla's highest: 0.78)."
+   ],
+   [
+    "TOXICGRASS: 11.5\u00d7 vanilla's max density",
+    "TOXICGRASS: 11.5\u00d7 denser than the game ever uses it (vanilla's highest: 0.78)."
+   ],
+   [
+    "TOXICGRASS: 11.5\u00d7 vanilla's max density",
+    "TOXICGRASS: 11.5\u00d7 denser than the game ever uses it (vanilla's highest: 0.78)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "PROCSHAPE1",
+    7.949999999999999,
+    11.13,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "RADIOACTIVETREE",
+    13.243,
+    21.033,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "RADIOACTIVETREE",
+    2.3369999999999997,
+    11.685,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "CURVEDROCK",
+    6.888,
+    12.053999999999998,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMJELLYPLANT",
+    2.032,
+    3.302,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMGROWTHS",
+    2.536,
+    3.804,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMJELLYPLANT",
+    0.508,
+    2.032,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMGROWTHS",
+    1.268,
+    1.902,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "CURVEDMEDIUM",
+    1.452,
+    2.42,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "CURVEDMEDIUM",
+    2.42,
+    5.082,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "MEDIUMGROWTHS",
+    1.585,
+    2.536,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "CURVEDMEDIUM",
+    1.452,
+    2.904,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMSTEAMER",
+    2.99,
+    4.485,
+    true
+   ],
+   [
+    "Objects",
+    9,
+    "MEDIUMGROWTHS",
+    0.951,
+    3.17,
+    true
+   ],
+   [
+    "Objects",
+    10,
+    "MEDIUMJELLYPLANT",
+    1.7779999999999998,
+    3.5559999999999996,
+    true
+   ],
+   [
+    "Objects",
+    11,
+    "MEDIUMJELLYPLANT",
+    2.032,
+    3.302,
+    true
+   ],
+   [
+    "Objects",
+    12,
+    "MEDIUMJELLYPLANT",
+    2.54,
+    3.81,
+    true
+   ],
+   [
+    "Objects",
+    13,
+    "CURVEDMEDIUM",
+    2.178,
+    3.63,
+    true
+   ],
+   [
+    "Objects",
+    14,
+    "LARGETUBEROCK",
+    4.864000000000001,
+    10.336,
+    true
+   ],
+   [
+    "Objects",
+    15,
+    "LARGESPIKEROCK",
+    4.725,
+    16.064999999999998,
+    true
+   ],
+   [
+    "Objects",
+    16,
+    "RADIOACTIVETREE",
+    5.452999999999999,
+    16.359,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "TOXICGRASS",
+    0.32,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SCRUBBUSH",
+    1.04,
+    1.248,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "TOXICGRASS",
+    0.32,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SCRUBBUSH",
+    1.04,
+    1.248,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "SCRUBBUSH",
+    1.1440000000000001,
+    1.456,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "CURVEDSMALL",
+    0.96,
+    1.2800000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "CURVEFRAGMENT",
+    0.105,
+    0.126,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "TOXICGRASS",
+    0.32,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "CURVEDSMALL",
+    0.32000000000000006,
+    0.6400000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "FRAGMENTS",
+    0.08800000000000001,
+    0.14300000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "TOXICGRASS",
+    0.32,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "CURVEDSMALL",
+    0.96,
+    1.2800000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "CURVEDSMALL",
+    0.48,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "CURVEFRAGMENT",
+    0.21,
+    0.336,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "TOXICGRASS",
+    0.128,
+    0.672,
+    true
+   ]
+  ],
+  "scale_gap": null,
+  "scale_gap_rating": null,
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.5651999999999999,
+    "count": 4,
+    "median": 0.012750000000000001,
+    "ratio": 44.329411764705874,
+    "percentile": 100.0
+   },
+   "Objects": {
+    "amount": 1.870875,
+    "count": 17,
+    "median": 0.022775,
+    "ratio": 82.14599341383095,
+    "percentile": 100.0
+   },
+   "DetailObjects": {
+    "amount": 10.7748,
+    "count": 16,
+    "median": 0.36808,
+    "ratio": 29.272984133883938,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "40.0\u00d7 a typical vanilla biome that has any (85% do); denser than 100% of all vanilla biomes.",
+   "Objects": "82.1\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes.",
+   "DetailObjects": "29.3\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/houdiniprops/houdinipropsobjects",
+   "lush/lushultraobjects",
+   "weird/shards/shardsobjectsdead"
+  ]
+ },
+ {
+  "preset": "Foundation_Scorchedobjectsfull.json",
+  "density_factor": 1,
+  "load": 213.86391000000006,
+  "load_rating": [
+   33.333333333333336,
+   0.6592323594375143,
+   "light"
+  ],
+  "rating": [
+   "light",
+   0,
+   0.6592323594375143
+  ],
+  "rating_ignoring_detail": [
+   "light",
+   0,
+   0.6592323594375143
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "LARGESPIRE",
+    13.889,
+    32.68,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "LARGESPIRE",
+    13.889,
+    32.68,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "MEDIUMSPIRE",
+    2.88,
+    11.52,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "LARGESPIRE",
+    15.523,
+    18.790999999999997,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMROCK",
+    3.045,
+    4.06,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.6239999999999999,
+    2.4359999999999995,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    6.984,
+    9.312000000000001,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMROCK",
+    3.4509999999999996,
+    4.06,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEROCK",
+    10.476,
+    13.968,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEROCK",
+    5.82,
+    8.148,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "VOLCANICPLANT",
+    2.7920000000000003,
+    4.537000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SMALLROCK",
+    0.6839999999999999,
+    0.9119999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "FRAGMENTS",
+    0.055,
+    0.11,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SMALLROCK",
+    0.6839999999999999,
+    0.9119999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "LEAFDROPLET",
+    0.23399999999999999,
+    0.39,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SCRUBGRASS",
+    0.744,
+    0.992,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "SMALLSPIRE",
+    0.384,
+    0.768,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.6839999999999999,
+    0.9119999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "VOLUMEBUSH",
+    1.048,
+    1.703,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "SMALLSPIRE",
+    0.576,
+    1.536,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "SCRUBGRASS",
+    1.364,
+    1.612,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "SMALLROCK",
+    0.6839999999999999,
+    1.14,
+    true
+   ]
+  ],
+  "scale_gap": [
+   2.127272727272727,
+   0.11,
+   0.23399999999999999,
+   "FRAGMENTS",
+   "LEAFDROPLET"
+  ],
+  "scale_gap_rating": [
+   71.54471544715447,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.027690000000000003,
+    "count": 4,
+    "median": 0.012750000000000001,
+    "ratio": 2.171764705882353,
+    "percentile": 87.8048780487805
+   },
+   "Objects": {
+    "amount": 0.01957,
+    "count": 7,
+    "median": 0.022775,
+    "ratio": 0.8592755214050494,
+    "percentile": 44.3089430894309
+   },
+   "DetailObjects": {
+    "amount": 0.42885,
+    "count": 13,
+    "median": 0.36808,
+    "ratio": 1.1650999782655944,
+    "percentile": 60.16260162601626
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "2.0\u00d7 a typical vanilla biome that has any (85% do); denser than 88% of all vanilla biomes.",
+   "Objects": "0.86\u00d7 a typical vanilla biome; denser than 44% of all vanilla biomes.",
+   "DetailObjects": "1.2\u00d7 a typical vanilla biome; denser than 60% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/hydrogarden/hydrogardenobjectsdead",
+   "scorched/scorchedobjectsfull",
+   "scorched/scorchedobjectsmid"
+  ]
+ },
+ {
+  "preset": "Foundation_Scorchedobjectsfull.json",
+  "density_factor": 30,
+  "load": 6415.9173,
+  "load_rating": [
+   100.0,
+   19.776970783125424,
+   "heavier than ANY vanilla biome (1.1\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   18,
+   19.776970783125424
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   9,
+   19.776970783125424
+  ],
+  "heavy": [
+   [
+    "VOLCANICPLANT: 30.0\u00d7 vanilla's max density",
+    "VOLCANICPLANT: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.02)."
+   ],
+   [
+    "SMALLROCK: 30.0\u00d7 vanilla's max density",
+    "SMALLROCK: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.04)."
+   ],
+   [
+    "MEDIUMROCK: 30.0\u00d7 vanilla's max density",
+    "MEDIUMROCK: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.06)."
+   ],
+   [
+    "LARGEROCK: 30.0\u00d7 vanilla's max density",
+    "LARGEROCK: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.015)."
+   ],
+   [
+    "SMALLROCK: 24.8\u00d7 vanilla's max density",
+    "SMALLROCK: 24.8\u00d7 denser than the game ever uses it (vanilla's highest: 0.04)."
+   ],
+   [
+    "LARGEROCK: 24.0\u00d7 vanilla's max density",
+    "LARGEROCK: 24.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.015)."
+   ],
+   [
+    "SCRUBGRASS: 23.6\u00d7 vanilla's max density",
+    "SCRUBGRASS: 23.6\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "SCRUBGRASS: 21.2\u00d7 vanilla's max density",
+    "SCRUBGRASS: 21.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.99)."
+   ],
+   [
+    "LARGESPIRE: 20.4\u00d7 vanilla's max density",
+    "LARGESPIRE: 20.4\u00d7 denser than the game ever uses it (vanilla's highest: 0.05)."
+   ],
+   [
+    "SMALLSPIRE: 20.0\u00d7 vanilla's max density",
+    "SMALLSPIRE: 20.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.09)."
+   ],
+   [
+    "MEDIUMROCK: 20.0\u00d7 vanilla's max density",
+    "MEDIUMROCK: 20.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.06)."
+   ],
+   [
+    "SMALLROCK: 18.8\u00d7 vanilla's max density",
+    "SMALLROCK: 18.8\u00d7 denser than the game ever uses it (vanilla's highest: 0.04)."
+   ],
+   [
+    "LARGESPIRE: 17.4\u00d7 vanilla's max density",
+    "LARGESPIRE: 17.4\u00d7 denser than the game ever uses it (vanilla's highest: 0.05)."
+   ],
+   [
+    "SMALLROCK: 15.0\u00d7 vanilla's max density",
+    "SMALLROCK: 15.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.04)."
+   ],
+   [
+    "LEAFDROPLET: 15.0\u00d7 vanilla's max density",
+    "LEAFDROPLET: 15.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "MEDIUMSPIRE: 14.0\u00d7 vanilla's max density",
+    "MEDIUMSPIRE: 14.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.15)."
+   ],
+   [
+    "TALLGRASSBILLBOARD: 12.9\u00d7 vanilla's max density",
+    "TALLGRASSBILLBOARD: 12.9\u00d7 denser than the game ever uses it (vanilla's highest: 0.5)."
+   ],
+   [
+    "LARGESPIRE: 10.2\u00d7 vanilla's max density",
+    "LARGESPIRE: 10.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.05)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "LARGESPIRE",
+    13.889,
+    32.68,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "LARGESPIRE",
+    13.889,
+    32.68,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "MEDIUMSPIRE",
+    2.88,
+    11.52,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "LARGESPIRE",
+    15.523,
+    18.790999999999997,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMROCK",
+    3.045,
+    4.06,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.6239999999999999,
+    2.4359999999999995,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    6.984,
+    9.312000000000001,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMROCK",
+    3.4509999999999996,
+    4.06,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEROCK",
+    10.476,
+    13.968,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEROCK",
+    5.82,
+    8.148,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "VOLCANICPLANT",
+    2.7920000000000003,
+    4.537000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    2.19,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SMALLROCK",
+    0.6839999999999999,
+    0.9119999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "FRAGMENTS",
+    0.055,
+    0.11,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SMALLROCK",
+    0.6839999999999999,
+    0.9119999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "LEAFDROPLET",
+    0.23399999999999999,
+    0.39,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SCRUBGRASS",
+    0.744,
+    0.992,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "SMALLSPIRE",
+    0.384,
+    0.768,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.6839999999999999,
+    0.9119999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "VOLUMEBUSH",
+    1.048,
+    1.703,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "SMALLSPIRE",
+    0.576,
+    1.536,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "SCRUBGRASS",
+    1.364,
+    1.612,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "SMALLROCK",
+    0.6839999999999999,
+    1.14,
+    true
+   ]
+  ],
+  "scale_gap": [
+   2.127272727272727,
+   0.11,
+   0.23399999999999999,
+   "FRAGMENTS",
+   "LEAFDROPLET"
+  ],
+  "scale_gap_rating": [
+   71.54471544715447,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.8307,
+    "count": 4,
+    "median": 0.012750000000000001,
+    "ratio": 65.15294117647058,
+    "percentile": 100.0
+   },
+   "Objects": {
+    "amount": 0.5871,
+    "count": 7,
+    "median": 0.022775,
+    "ratio": 25.77826564215148,
+    "percentile": 98.3739837398374
+   },
+   "DetailObjects": {
+    "amount": 12.8655,
+    "count": 13,
+    "median": 0.36808,
+    "ratio": 34.95299934796783,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "58.7\u00d7 a typical vanilla biome that has any (85% do); denser than 100% of all vanilla biomes.",
+   "Objects": "25.8\u00d7 a typical vanilla biome; denser than 98% of all vanilla biomes.",
+   "DetailObjects": "35.0\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/houdiniprops/houdinipropsobjects",
+   "lush/lushultraobjects",
+   "weird/shards/shardsobjectsdead"
+  ]
+ },
+ {
+  "preset": "Foundation_Toxicobjectsfull.json",
+  "density_factor": 1,
+  "load": 208.41791000000003,
+  "load_rating": [
+   31.70731707317073,
+   0.6424451444768567,
+   "light"
+  ],
+  "rating": [
+   "light",
+   0,
+   0.6424451444768567
+  ],
+  "rating_ignoring_detail": [
+   "light",
+   0,
+   0.6424451444768567
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "FUNGALTREE",
+    4.1,
+    10.66,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "FUNGALTREE",
+    2.4599999999999995,
+    8.61,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "FUNGALTREE",
+    12.299999999999999,
+    16.4,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "TENDRIL",
+    3.088,
+    11.039599999999998,
+    true
+   ],
+   [
+    "Landmarks",
+    4,
+    "FUNGALTREE",
+    2.05,
+    6.969999999999999,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "SPONGE",
+    0.768,
+    1.28,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMPLANT",
+    1.335,
+    1.6909999999999998,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMROCK",
+    1.52,
+    3.192,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMPLANT",
+    1.068,
+    1.602,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "MEDIUMROCK",
+    1.52,
+    3.192,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "MEDIUMPLANT",
+    1.068,
+    1.602,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "TENDRIL",
+    1.544,
+    3.86,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMPLANT",
+    0.623,
+    0.89,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMROCK",
+    1.2160000000000002,
+    1.8239999999999998,
+    true
+   ],
+   [
+    "Objects",
+    9,
+    "MEDIUMROCK",
+    0.43200000000000005,
+    0.648,
+    true
+   ],
+   [
+    "Objects",
+    10,
+    "MEDIUMPLANT",
+    0.7120000000000001,
+    1.246,
+    true
+   ],
+   [
+    "Objects",
+    11,
+    "TENDRIL",
+    1.544,
+    7.72,
+    true
+   ],
+   [
+    "Objects",
+    12,
+    "TENDRIL",
+    7.72,
+    20.072,
+    true
+   ],
+   [
+    "Objects",
+    13,
+    "MEDIUMROCK",
+    0.648,
+    0.8640000000000001,
+    true
+   ],
+   [
+    "Objects",
+    14,
+    "LARGEBLOB",
+    1.752,
+    3.504,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "TOXICGRASS",
+    0.32,
+    0.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SCRUBBUSH",
+    1.04,
+    1.248,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "TOXICGRASS",
+    0.32,
+    0.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SCRUBBUSH",
+    1.04,
+    1.248,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLROCK",
+    0.24,
+    0.32000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "FRAGMENTS",
+    0.055,
+    0.11,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SCRUBBUSH",
+    0.624,
+    1.04,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "TOXICGRASS",
+    0.32,
+    0.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "SMALLROCK",
+    0.24,
+    0.32000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "BLOBFRAGMENTS",
+    0.096,
+    0.192,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "TOXICGRASS",
+    0.32,
+    0.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "SMALLROCK",
+    0.24,
+    0.32000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "BLOBFRAGMENTS",
+    0.192,
+    0.32,
+    true
+   ],
+   [
+    "DetailObjects",
+    16,
+    "MEDIUMPLANT",
+    0.7120000000000001,
+    1.246,
+    true
+   ],
+   [
+    "DetailObjects",
+    17,
+    "TALLGRASSBILLBOARD",
+    0.6569999999999999,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    18,
+    "TOXICGRASS",
+    0.192,
+    0.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    19,
+    "SMALLROCK",
+    0.24,
+    0.52,
+    true
+   ]
+  ],
+  "scale_gap": null,
+  "scale_gap_rating": null,
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.03203,
+    "count": 5,
+    "median": 0.012750000000000001,
+    "ratio": 2.512156862745098,
+    "percentile": 89.83739837398375
+   },
+   "Objects": {
+    "amount": 0.059820000000000005,
+    "count": 15,
+    "median": 0.022775,
+    "ratio": 2.626564215148189,
+    "percentile": 88.6178861788618
+   },
+   "DetailObjects": {
+    "amount": 0.323425,
+    "count": 20,
+    "median": 0.36808,
+    "ratio": 0.8786812649424038,
+    "percentile": 43.90243902439025
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "2.3\u00d7 a typical vanilla biome that has any (85% do); denser than 90% of all vanilla biomes.",
+   "Objects": "2.6\u00d7 a typical vanilla biome; denser than 89% of all vanilla biomes.",
+   "DetailObjects": "0.88\u00d7 a typical vanilla biome; denser than 44% of all vanilla biomes."
+  },
+  "closest": [
+   "barren/barrenoceanobjectsc",
+   "barren/barrenoceanobjectsb",
+   "barren/barrenoceanobjectsa"
+  ]
+ },
+ {
+  "preset": "Foundation_Toxicobjectsfull.json",
+  "density_factor": 30,
+  "load": 6252.537300000002,
+  "load_rating": [
+   100.0,
+   19.273354334305708,
+   "heavier than ANY vanilla biome (1.0\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   14,
+   19.273354334305708
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   13,
+   19.273354334305708
+  ],
+  "heavy": [
+   [
+    "MEDIUMPLANT: 30.0\u00d7 vanilla's max density",
+    "MEDIUMPLANT: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "SPONGE: 30.0\u00d7 vanilla's max density",
+    "SPONGE: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.06)."
+   ],
+   [
+    "BLOBFRAGMENTS: 30.0\u00d7 vanilla's max density",
+    "BLOBFRAGMENTS: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.09)."
+   ],
+   [
+    "MEDIUMROCK: 25.5\u00d7 vanilla's max density",
+    "MEDIUMROCK: 25.5\u00d7 denser than the game ever uses it (vanilla's highest: 0.04)."
+   ],
+   [
+    "MEDIUMROCK: 25.1\u00d7 vanilla's max density",
+    "MEDIUMROCK: 25.1\u00d7 denser than the game ever uses it (vanilla's highest: 0.04)."
+   ],
+   [
+    "TENDRIL: 21.4\u00d7 vanilla's max density",
+    "TENDRIL: 21.4\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "TENDRIL: 21.4\u00d7 vanilla's max density",
+    "TENDRIL: 21.4\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "FUNGALTREE: 18.8\u00d7 vanilla's max density",
+    "FUNGALTREE: 18.8\u00d7 denser than the game ever uses it (vanilla's highest: 0.08)."
+   ],
+   [
+    "TENDRIL: 17.1\u00d7 vanilla's max density",
+    "TENDRIL: 17.1\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "FUNGALTREE: 15.0\u00d7 vanilla's max density",
+    "FUNGALTREE: 15.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.08)."
+   ],
+   [
+    "MEDIUMPLANT: 12.9\u00d7 vanilla's max density",
+    "MEDIUMPLANT: 12.9\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "MEDIUMPLANT: 12.9\u00d7 vanilla's max density",
+    "MEDIUMPLANT: 12.9\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "LARGEBLOB: 10.8\u00d7 vanilla's max density",
+    "LARGEBLOB: 10.8\u00d7 denser than the game ever uses it (vanilla's highest: 0.05)."
+   ],
+   [
+    "FUNGALTREE: 10.5\u00d7 vanilla's max density",
+    "FUNGALTREE: 10.5\u00d7 denser than the game ever uses it (vanilla's highest: 0.08)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "FUNGALTREE",
+    4.1,
+    10.66,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "FUNGALTREE",
+    2.4599999999999995,
+    8.61,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "FUNGALTREE",
+    12.299999999999999,
+    16.4,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "TENDRIL",
+    3.088,
+    11.039599999999998,
+    true
+   ],
+   [
+    "Landmarks",
+    4,
+    "FUNGALTREE",
+    2.05,
+    6.969999999999999,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "SPONGE",
+    0.768,
+    1.28,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMPLANT",
+    1.335,
+    1.6909999999999998,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMROCK",
+    1.52,
+    3.192,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMPLANT",
+    1.068,
+    1.602,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "MEDIUMROCK",
+    1.52,
+    3.192,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "MEDIUMPLANT",
+    1.068,
+    1.602,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "TENDRIL",
+    1.544,
+    3.86,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMPLANT",
+    0.623,
+    0.89,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMROCK",
+    1.2160000000000002,
+    1.8239999999999998,
+    true
+   ],
+   [
+    "Objects",
+    9,
+    "MEDIUMROCK",
+    0.43200000000000005,
+    0.648,
+    true
+   ],
+   [
+    "Objects",
+    10,
+    "MEDIUMPLANT",
+    0.7120000000000001,
+    1.246,
+    true
+   ],
+   [
+    "Objects",
+    11,
+    "TENDRIL",
+    1.544,
+    7.72,
+    true
+   ],
+   [
+    "Objects",
+    12,
+    "TENDRIL",
+    7.72,
+    20.072,
+    true
+   ],
+   [
+    "Objects",
+    13,
+    "MEDIUMROCK",
+    0.648,
+    0.8640000000000001,
+    true
+   ],
+   [
+    "Objects",
+    14,
+    "LARGEBLOB",
+    1.752,
+    3.504,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "TOXICGRASS",
+    0.32,
+    0.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SCRUBBUSH",
+    1.04,
+    1.248,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "TOXICGRASS",
+    0.32,
+    0.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SCRUBBUSH",
+    1.04,
+    1.248,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLROCK",
+    0.24,
+    0.32000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "FRAGMENTS",
+    0.055,
+    0.11,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SCRUBBUSH",
+    0.624,
+    1.04,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "TOXICGRASS",
+    0.32,
+    0.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "SMALLROCK",
+    0.24,
+    0.32000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "BLOBFRAGMENTS",
+    0.096,
+    0.192,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "TALLGRASSBILLBOARD",
+    0.876,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "TOXICGRASS",
+    0.32,
+    0.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "SMALLROCK",
+    0.24,
+    0.32000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "BLOBFRAGMENTS",
+    0.192,
+    0.32,
+    true
+   ],
+   [
+    "DetailObjects",
+    16,
+    "MEDIUMPLANT",
+    0.7120000000000001,
+    1.246,
+    true
+   ],
+   [
+    "DetailObjects",
+    17,
+    "TALLGRASSBILLBOARD",
+    0.6569999999999999,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    18,
+    "TOXICGRASS",
+    0.192,
+    0.512,
+    true
+   ],
+   [
+    "DetailObjects",
+    19,
+    "SMALLROCK",
+    0.24,
+    0.52,
+    true
+   ]
+  ],
+  "scale_gap": null,
+  "scale_gap_rating": null,
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.9609,
+    "count": 5,
+    "median": 0.012750000000000001,
+    "ratio": 75.36470588235294,
+    "percentile": 100.0
+   },
+   "Objects": {
+    "amount": 1.7946,
+    "count": 15,
+    "median": 0.022775,
+    "ratio": 78.79692645444567,
+    "percentile": 100.0
+   },
+   "DetailObjects": {
+    "amount": 9.70275,
+    "count": 20,
+    "median": 0.36808,
+    "ratio": 26.360437948272114,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "67.9\u00d7 a typical vanilla biome that has any (85% do); denser than 100% of all vanilla biomes.",
+   "Objects": "78.8\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes.",
+   "DetailObjects": "26.4\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/houdiniprops/houdinipropsobjects",
+   "lush/lushultraobjects",
+   "weird/shards/shardsobjectsdead"
+  ]
+ },
+ {
+  "preset": "Foundation_Underwaterfull.json",
+  "density_factor": 1,
+  "load": 168.38222499999998,
+  "load_rating": [
+   21.951219512195124,
+   0.5190357338650002,
+   "light"
+  ],
+  "rating": [
+   "light",
+   0,
+   0.5190357338650002
+  ],
+  "rating_ignoring_detail": [
+   "light",
+   0,
+   0.5190357338650002
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Objects",
+    0,
+    "UNDERWATERTREE",
+    2.085,
+    4.17,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "LARGESTRANDS",
+    5.905,
+    11.81,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGESTRANDS",
+    5.905,
+    11.81,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMJELLYPLANT",
+    2.54,
+    3.81,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "MEDIUIMGLOWPLANT",
+    5.76,
+    9.12,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "MEDIUMSEAPLANT",
+    2.44,
+    4.636,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "MEDIUMLUMPS",
+    0.444,
+    0.925,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMJELLYPLANT",
+    0.508,
+    2.54,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMROCK",
+    1.52,
+    1.9760000000000002,
+    true
+   ],
+   [
+    "Objects",
+    9,
+    "MEDIUMSEAPLANT",
+    2.44,
+    2.684,
+    true
+   ],
+   [
+    "Objects",
+    10,
+    "MEDIUMROCK",
+    1.52,
+    2.2800000000000002,
+    true
+   ],
+   [
+    "Objects",
+    11,
+    "LARGEROCK",
+    2.704,
+    5.7459999999999996,
+    true
+   ],
+   [
+    "Objects",
+    12,
+    "MEDIUMROCK",
+    1.52,
+    2.2800000000000002,
+    true
+   ],
+   [
+    "Objects",
+    13,
+    "LARGEROCK",
+    3.38,
+    5.7459999999999996,
+    true
+   ],
+   [
+    "Objects",
+    14,
+    "LARGEPLATFORMROCK",
+    5.19,
+    14.013000000000002,
+    true
+   ],
+   [
+    "Objects",
+    15,
+    "LARGEPLATFORMROCK",
+    6.228000000000001,
+    20.76,
+    true
+   ],
+   [
+    "Objects",
+    16,
+    "LARGESPIKEROCK",
+    9.45,
+    14.174999999999999,
+    true
+   ],
+   [
+    "Objects",
+    17,
+    "LARGETUBEROCK",
+    6.08,
+    11.856,
+    true
+   ],
+   [
+    "Objects",
+    18,
+    "LARGESWIRLPLANT",
+    0.706,
+    3.53,
+    true
+   ],
+   [
+    "Objects",
+    19,
+    "LARGELUMP",
+    2.35,
+    3.29,
+    true
+   ],
+   [
+    "Objects",
+    20,
+    "LARGELUMP",
+    1.41,
+    2.82,
+    true
+   ],
+   [
+    "Objects",
+    21,
+    "LARGEPROP",
+    0.8400000000000001,
+    1.9425000000000001,
+    true
+   ],
+   [
+    "Objects",
+    22,
+    "LARGEPROP",
+    0.9450000000000001,
+    2.0475,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLROCK",
+    0.165,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SEABUSH",
+    0.83,
+    1.328,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SEABUSH",
+    0.664,
+    0.9959999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SEAURCHIN",
+    0.46499999999999997,
+    1.8599999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.165,
+    0.55,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "FRAGMENTS",
+    0.066,
+    0.11,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "FRAGMENTS",
+    0.099,
+    0.132,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.25,
+   0.132,
+   0.165,
+   "FRAGMENTS",
+   "SMALLROCK"
+  ],
+  "scale_gap_rating": [
+   25.609756097560975,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0,
+    "count": 0,
+    "median": 0.012750000000000001,
+    "ratio": 0.0,
+    "percentile": 7.723577235772358
+   },
+   "Objects": {
+    "amount": 0.0887075,
+    "count": 23,
+    "median": 0.022775,
+    "ratio": 3.894950603732162,
+    "percentile": 92.6829268292683
+   },
+   "DetailObjects": {
+    "amount": 0.102395,
+    "count": 7,
+    "median": 0.36808,
+    "ratio": 0.2781868072158226,
+    "percentile": 22.764227642276424
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "None (15% of vanilla biomes have none either).",
+   "Objects": "3.9\u00d7 a typical vanilla biome; denser than 93% of all vanilla biomes.",
+   "DetailObjects": "0.28\u00d7 a typical vanilla biome; denser than 23% of all vanilla biomes."
+  },
+  "closest": [
+   "toxic/toxicobjectsdead",
+   "radioactive/radioactiveislandsobjects",
+   "toxic/toxicislandsobjects"
+  ]
+ },
+ {
+  "preset": "Foundation_Underwaterfull.json",
+  "density_factor": 30,
+  "load": 5051.4667500000005,
+  "load_rating": [
+   99.1869918699187,
+   15.571072015950012,
+   "heavy (like the heaviest 10% of vanilla biomes)"
+  ],
+  "rating": [
+   "heavy",
+   0,
+   15.571072015950012
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   0,
+   15.571072015950012
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Objects",
+    0,
+    "UNDERWATERTREE",
+    2.085,
+    4.17,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "LARGESTRANDS",
+    5.905,
+    11.81,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGESTRANDS",
+    5.905,
+    11.81,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMJELLYPLANT",
+    2.54,
+    3.81,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "MEDIUIMGLOWPLANT",
+    5.76,
+    9.12,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "MEDIUMSEAPLANT",
+    2.44,
+    4.636,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "MEDIUMLUMPS",
+    0.444,
+    0.925,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMJELLYPLANT",
+    0.508,
+    2.54,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMROCK",
+    1.52,
+    1.9760000000000002,
+    true
+   ],
+   [
+    "Objects",
+    9,
+    "MEDIUMSEAPLANT",
+    2.44,
+    2.684,
+    true
+   ],
+   [
+    "Objects",
+    10,
+    "MEDIUMROCK",
+    1.52,
+    2.2800000000000002,
+    true
+   ],
+   [
+    "Objects",
+    11,
+    "LARGEROCK",
+    2.704,
+    5.7459999999999996,
+    true
+   ],
+   [
+    "Objects",
+    12,
+    "MEDIUMROCK",
+    1.52,
+    2.2800000000000002,
+    true
+   ],
+   [
+    "Objects",
+    13,
+    "LARGEROCK",
+    3.38,
+    5.7459999999999996,
+    true
+   ],
+   [
+    "Objects",
+    14,
+    "LARGEPLATFORMROCK",
+    5.19,
+    14.013000000000002,
+    true
+   ],
+   [
+    "Objects",
+    15,
+    "LARGEPLATFORMROCK",
+    6.228000000000001,
+    20.76,
+    true
+   ],
+   [
+    "Objects",
+    16,
+    "LARGESPIKEROCK",
+    9.45,
+    14.174999999999999,
+    true
+   ],
+   [
+    "Objects",
+    17,
+    "LARGETUBEROCK",
+    6.08,
+    11.856,
+    true
+   ],
+   [
+    "Objects",
+    18,
+    "LARGESWIRLPLANT",
+    0.706,
+    3.53,
+    true
+   ],
+   [
+    "Objects",
+    19,
+    "LARGELUMP",
+    2.35,
+    3.29,
+    true
+   ],
+   [
+    "Objects",
+    20,
+    "LARGELUMP",
+    1.41,
+    2.82,
+    true
+   ],
+   [
+    "Objects",
+    21,
+    "LARGEPROP",
+    0.8400000000000001,
+    1.9425000000000001,
+    true
+   ],
+   [
+    "Objects",
+    22,
+    "LARGEPROP",
+    0.9450000000000001,
+    2.0475,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLROCK",
+    0.165,
+    0.44000000000000006,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SEABUSH",
+    0.83,
+    1.328,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SEABUSH",
+    0.664,
+    0.9959999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SEAURCHIN",
+    0.46499999999999997,
+    1.8599999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.165,
+    0.55,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "FRAGMENTS",
+    0.066,
+    0.11,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "FRAGMENTS",
+    0.099,
+    0.132,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.25,
+   0.132,
+   0.165,
+   "FRAGMENTS",
+   "SMALLROCK"
+  ],
+  "scale_gap_rating": [
+   25.609756097560975,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0,
+    "count": 0,
+    "median": 0.012750000000000001,
+    "ratio": 0.0,
+    "percentile": 7.723577235772358
+   },
+   "Objects": {
+    "amount": 2.661225,
+    "count": 23,
+    "median": 0.022775,
+    "ratio": 116.84851811196486,
+    "percentile": 100.0
+   },
+   "DetailObjects": {
+    "amount": 3.07185,
+    "count": 7,
+    "median": 0.36808,
+    "ratio": 8.34560421647468,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "None (15% of vanilla biomes have none either).",
+   "Objects": "116.8\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes.",
+   "DetailObjects": "8.3\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "toxic/toxicislandsobjects",
+   "radioactive/radioactiveislandsobjects",
+   "gasgiants/gasgiantstandardobjects"
+  ]
+ },
+ {
+  "preset": "Origins_Frozenalienobjects.json",
+  "density_factor": 1,
+  "load": 477.2127,
+  "load_rating": [
+   67.07317073170732,
+   1.471001134200467,
+   "medium"
+  ],
+  "rating": [
+   "normal",
+   0,
+   1.471001134200467
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   1.471001134200467
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "FROZENUMBRELLA",
+    41.580000000000005,
+    101.64000000000001,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "FROZENUMBRELLA",
+    83.16000000000001,
+    152.46000000000004,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "SPINDLEEGG",
+    4.144,
+    12.95,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "FROZENSPIKE",
+    2.54,
+    12.7,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "SINGLEUMBRELLA",
+    7.340000000000001,
+    33.03,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LOWUMBRELLA",
+    7.372,
+    41.283199999999994,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "MEDIUMSNOWBLENDROCK",
+    1.215,
+    2.457,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SNOWFRAGMENTS",
+    0.04,
+    0.048,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SMALLPLANT",
+    1.69,
+    5.07,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "MEDIUMSNOWBLENDROCK",
+    1.08,
+    4.86,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "SNOWFRAGMENTS",
+    0.04,
+    0.048,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLPLANT",
+    0.676,
+    1.352,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "FROZENBUSHYGRASS",
+    0.5265000000000001,
+    0.81,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GRAVELPATCHSNOWBLEND",
+    0.08800000000000001,
+    0.1848,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "SNOWCLUMP",
+    0.46549999999999997,
+    1.596,
+    true
+   ]
+  ],
+  "scale_gap": [
+   2.518939393939394,
+   0.1848,
+   0.46549999999999997,
+   "GRAVELPATCHSNOWBLEND",
+   "SNOWCLUMP"
+  ],
+  "scale_gap_rating": [
+   78.86178861788618,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.006,
+    "count": 2,
+    "median": 0.012750000000000001,
+    "ratio": 0.47058823529411764,
+    "percentile": 28.45528455284553
+   },
+   "Objects": {
+    "amount": 0.012,
+    "count": 4,
+    "median": 0.022775,
+    "ratio": 0.5268935236004391,
+    "percentile": 19.91869918699187
+   },
+   "DetailObjects": {
+    "amount": 0.4244,
+    "count": 12,
+    "median": 0.36808,
+    "ratio": 1.153010215170615,
+    "percentile": 53.2520325203252
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "0.42\u00d7 a typical vanilla biome that has any (85% do); denser than 28% of all vanilla biomes.",
+   "Objects": "0.53\u00d7 a typical vanilla biome; denser than 20% of all vanilla biomes.",
+   "DetailObjects": "1.2\u00d7 a typical vanilla biome; denser than 53% of all vanilla biomes."
+  },
+  "closest": [
+   "frozen/frozenalienobjects",
+   "barren/barrenobjectsmid",
+   "toxic/toxictentaclesobjects"
+  ]
+ },
+ {
+  "preset": "Origins_Frozenalienobjects.json",
+  "density_factor": 30,
+  "load": 14316.381000000005,
+  "load_rating": [
+   100.0,
+   44.13003402601403,
+   "heavier than ANY vanilla biome (2.4\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   11,
+   44.13003402601403
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   6,
+   44.13003402601403
+  ],
+  "heavy": [
+   [
+    "NEWCROSSGRASS: 30.0\u00d7 vanilla's max density",
+    "NEWCROSSGRASS: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.8)."
+   ],
+   [
+    "FROZENGRASSLARGE: 30.0\u00d7 vanilla's max density",
+    "FROZENGRASSLARGE: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.6)."
+   ],
+   [
+    "FROZENBUSHYGRASS: 30.0\u00d7 vanilla's max density",
+    "FROZENBUSHYGRASS: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.8)."
+   ],
+   [
+    "SPINDLEEGG: 30.0\u00d7 vanilla's max density",
+    "SPINDLEEGG: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.015)."
+   ],
+   [
+    "SINGLEUMBRELLA: 30.0\u00d7 vanilla's max density",
+    "SINGLEUMBRELLA: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.015)."
+   ],
+   [
+    "LOWUMBRELLA: 30.0\u00d7 vanilla's max density",
+    "LOWUMBRELLA: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.015)."
+   ],
+   [
+    "FROZENUMBRELLA: 30.0\u00d7 vanilla's max density",
+    "FROZENUMBRELLA: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.015)."
+   ],
+   [
+    "FROZENUMBRELLA: 30.0\u00d7 vanilla's max density",
+    "FROZENUMBRELLA: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.015)."
+   ],
+   [
+    "FROZENSPIKE: 30.0\u00d7 vanilla's max density",
+    "FROZENSPIKE: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.015)."
+   ],
+   [
+    "SNOWFRAGMENTS: 25.0\u00d7 vanilla's max density",
+    "SNOWFRAGMENTS: 25.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.012)."
+   ],
+   [
+    "SNOWCLUMP: 20.0\u00d7 vanilla's max density",
+    "SNOWCLUMP: 20.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.03)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "FROZENUMBRELLA",
+    41.580000000000005,
+    101.64000000000001,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "FROZENUMBRELLA",
+    83.16000000000001,
+    152.46000000000004,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "SPINDLEEGG",
+    4.144,
+    12.95,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "FROZENSPIKE",
+    2.54,
+    12.7,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "SINGLEUMBRELLA",
+    7.340000000000001,
+    33.03,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LOWUMBRELLA",
+    7.372,
+    41.283199999999994,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "MEDIUMSNOWBLENDROCK",
+    1.215,
+    2.457,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SNOWFRAGMENTS",
+    0.04,
+    0.048,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "SMALLPLANT",
+    1.69,
+    5.07,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "MEDIUMSNOWBLENDROCK",
+    1.08,
+    4.86,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "SNOWFRAGMENTS",
+    0.04,
+    0.048,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLPLANT",
+    0.676,
+    1.352,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "FROZENBUSHYGRASS",
+    0.5265000000000001,
+    0.81,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GRAVELPATCHSNOWBLEND",
+    0.08800000000000001,
+    0.1848,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "SNOWCLUMP",
+    0.46549999999999997,
+    1.596,
+    true
+   ]
+  ],
+  "scale_gap": [
+   2.518939393939394,
+   0.1848,
+   0.46549999999999997,
+   "GRAVELPATCHSNOWBLEND",
+   "SNOWCLUMP"
+  ],
+  "scale_gap_rating": [
+   78.86178861788618,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.18,
+    "count": 2,
+    "median": 0.012750000000000001,
+    "ratio": 14.117647058823527,
+    "percentile": 98.3739837398374
+   },
+   "Objects": {
+    "amount": 0.36,
+    "count": 4,
+    "median": 0.022775,
+    "ratio": 15.806805708013172,
+    "percentile": 98.3739837398374
+   },
+   "DetailObjects": {
+    "amount": 12.732000000000001,
+    "count": 12,
+    "median": 0.36808,
+    "ratio": 34.59030645511845,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "12.7\u00d7 a typical vanilla biome that has any (85% do); denser than 98% of all vanilla biomes.",
+   "Objects": "15.8\u00d7 a typical vanilla biome; denser than 98% of all vanilla biomes.",
+   "DetailObjects": "34.6\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/houdiniprops/houdinipropsobjects",
+   "lush/lushultraobjects",
+   "toxic/toxicobjectsfull"
+  ]
+ },
+ {
+  "preset": "Origins_Lushbigpropsobjectsfull.json",
+  "density_factor": 1,
+  "load": 670.9211750000002,
+  "load_rating": [
+   83.33333333333333,
+   2.0681046614729874,
+   "medium"
+  ],
+  "rating": [
+   "normal",
+   0,
+   2.0681046614729874
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   2.0681046614729874
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "DistantObjects",
+    0,
+    "HQTREE17",
+    5.652,
+    50.24,
+    true
+   ],
+   [
+    "DistantObjects",
+    1,
+    "HQTREE10",
+    11.19,
+    67.14,
+    true
+   ],
+   [
+    "DistantObjects",
+    2,
+    "HQTREE21",
+    26.849999999999998,
+    71.6,
+    true
+   ],
+   [
+    "DistantObjects",
+    3,
+    "HQTREE63",
+    14.7,
+    73.5,
+    true
+   ],
+   [
+    "Landmarks",
+    0,
+    "HQTREE21",
+    26.849999999999998,
+    71.6,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMBUSH",
+    2.316,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.8239999999999998,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    3.38,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEROCK",
+    3.38,
+    5.07,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    1.863,
+    2.8979999999999997,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    1.4489999999999998,
+    2.4839999999999995,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    3.38,
+    3.8869999999999996,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMBUSH",
+    1.93,
+    3.088,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.6930000000000001,
+    0.9450000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.095,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.27999999999999997,
+    0.7,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.49500000000000005,
+    0.8250000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.095,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.42,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.49500000000000005,
+    0.8250000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "NEWCROSSGRASS",
+    0.4575,
+    0.793,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GROUNDFLOWER",
+    0.522,
+    0.7394999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "GROUNDFLOWER",
+    0.5655,
+    0.7394999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "GRAVELPATCHMOSSBLEND",
+    0.28600000000000003,
+    0.7040000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "YARROW",
+    0.792,
+    1.1616000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "DECORATIVEFERN",
+    0.5832,
+    1.134,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "BUTTERCUP",
+    0.423,
+    0.564,
+    true
+   ],
+   [
+    "DetailObjects",
+    16,
+    "SCABIOUS",
+    0.5850000000000001,
+    0.7150000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    17,
+    "YARROW",
+    0.88,
+    1.8304000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    18,
+    "TOXICGRASS",
+    0.32,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    19,
+    "DECORATIVESMALLFLOWERS",
+    0.86,
+    0.86,
+    true
+   ],
+   [
+    "DetailObjects",
+    20,
+    "BARRENGRASSLARGE",
+    1.386,
+    1.782,
+    true
+   ],
+   [
+    "DetailObjects",
+    21,
+    "SPRIGBUSH",
+    1.27,
+    2.032,
+    true
+   ],
+   [
+    "DetailObjects",
+    22,
+    "DECORATIVESMALLFLOWERS",
+    0.86,
+    0.86,
+    true
+   ],
+   [
+    "DetailObjects",
+    23,
+    "SMALLBOULDER",
+    0.18000000000000002,
+    1.0125000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    24,
+    "TOXICGRASS",
+    0.48,
+    0.64,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.114792899408284,
+   5.07,
+   5.652,
+   "LARGEROCK",
+   "HQTREE17"
+  ],
+  "scale_gap_rating": [
+   18.69918699186992,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0.018430000000000002,
+    "count": 4,
+    "median": 0,
+    "ratio": null,
+    "percentile": 93.4959349593496
+   },
+   "Landmarks": {
+    "amount": 0.006,
+    "count": 1,
+    "median": 0.012750000000000001,
+    "ratio": 0.47058823529411764,
+    "percentile": 28.45528455284553
+   },
+   "Objects": {
+    "amount": 0.020215,
+    "count": 9,
+    "median": 0.022775,
+    "ratio": 0.887596048298573,
+    "percentile": 46.34146341463415
+   },
+   "DetailObjects": {
+    "amount": 1.00444,
+    "count": 25,
+    "median": 0.36808,
+    "ratio": 2.7288632905890022,
+    "percentile": 97.96747967479675
+   }
+  },
+  "describe": {
+   "DistantObjects": "2.5\u00d7 a typical vanilla biome that has any (33% do); denser than 93% of all vanilla biomes.",
+   "Landmarks": "0.42\u00d7 a typical vanilla biome that has any (85% do); denser than 28% of all vanilla biomes.",
+   "Objects": "0.89\u00d7 a typical vanilla biome; denser than 46% of all vanilla biomes.",
+   "DetailObjects": "2.7\u00d7 a typical vanilla biome; denser than 98% of all vanilla biomes."
+  },
+  "closest": [
+   "lush/lushbigpropsobjectsfull",
+   "hugeprops/hugelush/hugelushobjectsfull",
+   "jungle/jungleobjectsfull"
+  ]
+ },
+ {
+  "preset": "Origins_Lushbigpropsobjectsfull.json",
+  "density_factor": 30,
+  "load": 20127.635250000003,
+  "load_rating": [
+   100.0,
+   62.04313984418962,
+   "heavier than ANY vanilla biome (3.3\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   11,
+   62.04313984418962
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   5,
+   62.04313984418962
+  ],
+  "heavy": [
+   [
+    "SMALLFLOWERS: 30.0\u00d7 vanilla's max density",
+    "SMALLFLOWERS: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.5)."
+   ],
+   [
+    "HQTREE63: 30.0\u00d7 vanilla's max density",
+    "HQTREE63: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.004)."
+   ],
+   [
+    "HQTREE21: 30.0\u00d7 vanilla's max density",
+    "HQTREE21: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.02)."
+   ],
+   [
+    "HQTREE21: 30.0\u00d7 vanilla's max density",
+    "HQTREE21: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.02)."
+   ],
+   [
+    "HQTREE17: 30.0\u00d7 vanilla's max density",
+    "HQTREE17: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.006)."
+   ],
+   [
+    "HQTREE10: 30.0\u00d7 vanilla's max density",
+    "HQTREE10: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.025)."
+   ],
+   [
+    "SMALLPLANT: 26.6\u00d7 vanilla's max density",
+    "SMALLPLANT: 26.6\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "NEWCROSSGRASS: 26.2\u00d7 vanilla's max density",
+    "NEWCROSSGRASS: 26.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.8)."
+   ],
+   [
+    "MEDIUMPLANT: 26.2\u00d7 vanilla's max density",
+    "MEDIUMPLANT: 26.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.08)."
+   ],
+   [
+    "SMALLPLANT: 23.1\u00d7 vanilla's max density",
+    "SMALLPLANT: 23.1\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "BARRENGRASSLARGE: 20.0\u00d7 vanilla's max density",
+    "BARRENGRASSLARGE: 20.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.6)."
+   ]
+  ],
+  "heights": [
+   [
+    "DistantObjects",
+    0,
+    "HQTREE17",
+    5.652,
+    50.24,
+    true
+   ],
+   [
+    "DistantObjects",
+    1,
+    "HQTREE10",
+    11.19,
+    67.14,
+    true
+   ],
+   [
+    "DistantObjects",
+    2,
+    "HQTREE21",
+    26.849999999999998,
+    71.6,
+    true
+   ],
+   [
+    "DistantObjects",
+    3,
+    "HQTREE63",
+    14.7,
+    73.5,
+    true
+   ],
+   [
+    "Landmarks",
+    0,
+    "HQTREE21",
+    26.849999999999998,
+    71.6,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMBUSH",
+    2.316,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.8239999999999998,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    3.38,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEROCK",
+    3.38,
+    5.07,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    1.863,
+    2.8979999999999997,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    1.4489999999999998,
+    2.4839999999999995,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    3.38,
+    3.8869999999999996,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMBUSH",
+    1.93,
+    3.088,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.6930000000000001,
+    0.9450000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.095,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.27999999999999997,
+    0.7,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.49500000000000005,
+    0.8250000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.095,
+    1.3139999999999998,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.42,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.49500000000000005,
+    0.8250000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    9,
+    "NEWCROSSGRASS",
+    0.4575,
+    0.793,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GROUNDFLOWER",
+    0.522,
+    0.7394999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "GROUNDFLOWER",
+    0.5655,
+    0.7394999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "GRAVELPATCHMOSSBLEND",
+    0.28600000000000003,
+    0.7040000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "YARROW",
+    0.792,
+    1.1616000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    14,
+    "DECORATIVEFERN",
+    0.5832,
+    1.134,
+    true
+   ],
+   [
+    "DetailObjects",
+    15,
+    "BUTTERCUP",
+    0.423,
+    0.564,
+    true
+   ],
+   [
+    "DetailObjects",
+    16,
+    "SCABIOUS",
+    0.5850000000000001,
+    0.7150000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    17,
+    "YARROW",
+    0.88,
+    1.8304000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    18,
+    "TOXICGRASS",
+    0.32,
+    0.96,
+    true
+   ],
+   [
+    "DetailObjects",
+    19,
+    "DECORATIVESMALLFLOWERS",
+    0.86,
+    0.86,
+    true
+   ],
+   [
+    "DetailObjects",
+    20,
+    "BARRENGRASSLARGE",
+    1.386,
+    1.782,
+    true
+   ],
+   [
+    "DetailObjects",
+    21,
+    "SPRIGBUSH",
+    1.27,
+    2.032,
+    true
+   ],
+   [
+    "DetailObjects",
+    22,
+    "DECORATIVESMALLFLOWERS",
+    0.86,
+    0.86,
+    true
+   ],
+   [
+    "DetailObjects",
+    23,
+    "SMALLBOULDER",
+    0.18000000000000002,
+    1.0125000000000002,
+    true
+   ],
+   [
+    "DetailObjects",
+    24,
+    "TOXICGRASS",
+    0.48,
+    0.64,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.114792899408284,
+   5.07,
+   5.652,
+   "LARGEROCK",
+   "HQTREE17"
+  ],
+  "scale_gap_rating": [
+   18.69918699186992,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0.5529000000000001,
+    "count": 4,
+    "median": 0,
+    "ratio": null,
+    "percentile": 100.0
+   },
+   "Landmarks": {
+    "amount": 0.18,
+    "count": 1,
+    "median": 0.012750000000000001,
+    "ratio": 14.117647058823527,
+    "percentile": 98.3739837398374
+   },
+   "Objects": {
+    "amount": 0.60645,
+    "count": 9,
+    "median": 0.022775,
+    "ratio": 26.62788144895719,
+    "percentile": 98.3739837398374
+   },
+   "DetailObjects": {
+    "amount": 30.1332,
+    "count": 25,
+    "median": 0.36808,
+    "ratio": 81.86589871767006,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "75.7\u00d7 a typical vanilla biome that has any (33% do); denser than 100% of all vanilla biomes.",
+   "Landmarks": "12.7\u00d7 a typical vanilla biome that has any (85% do); denser than 98% of all vanilla biomes.",
+   "Objects": "26.6\u00d7 a typical vanilla biome; denser than 98% of all vanilla biomes.",
+   "DetailObjects": "81.9\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "jungle/jungleobjectsfull",
+   "burnt/burntobjectsfull",
+   "irradiated/irradiatedobjectsfull"
+  ]
+ },
+ {
+  "preset": "Origins_Swampobjectsfull.json",
+  "density_factor": 1,
+  "load": 446.41770999999994,
+  "load_rating": [
+   63.00813008130081,
+   1.3760760301164976,
+   "medium"
+  ],
+  "rating": [
+   "normal",
+   0,
+   1.3760760301164976
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   1.3760760301164976
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "DistantObjects",
+    0,
+    "DEADTREE",
+    32.81,
+    57.900000000000006,
+    true
+   ],
+   [
+    "DistantObjects",
+    1,
+    "MANGROVELARGEFULL",
+    238.144,
+    245.58599999999998,
+    true
+   ],
+   [
+    "DistantObjects",
+    2,
+    "MANGROVELARGE",
+    93.2,
+    130.48,
+    true
+   ],
+   [
+    "Landmarks",
+    0,
+    "LARGEMOSSROCK",
+    7.18,
+    21.54,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "GROUNDREVEALROCK01",
+    3.472,
+    8.68,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "YUKKA",
+    1.94,
+    5.82,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "FERNLIGHT",
+    1.08,
+    3.24,
+    true
+   ],
+   [
+    "Landmarks",
+    4,
+    "FERNLARGEALT",
+    1.08,
+    2.7,
+    true
+   ],
+   [
+    "Landmarks",
+    6,
+    "FUNGALTREE",
+    4.1,
+    10.25,
+    true
+   ],
+   [
+    "Landmarks",
+    7,
+    "HQTREEREF",
+    19.080000000000002,
+    31.8,
+    true
+   ],
+   [
+    "Landmarks",
+    8,
+    "MOSSHUT",
+    2.8,
+    4.0,
+    false
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMSHROOM",
+    0.7888,
+    2.6679999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MOUNTAINROCK_1",
+    4.960000000000001,
+    8.68,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMBOULDER02",
+    0.9899999999999999,
+    1.65,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMROCK",
+    1.52,
+    2.2800000000000002,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "MEDIUMROCK",
+    1.2160000000000002,
+    1.7479999999999998,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "MEDIUMBUSH",
+    1.93,
+    3.088,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLSHROOMCLUSTER",
+    0.256,
+    1.92,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLROCK",
+    0.33,
+    0.66,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLBOULDER",
+    0.27,
+    0.54,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "BUTTERCUP",
+    0.423,
+    0.564,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SCABIOUS",
+    0.5850000000000001,
+    0.7150000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "FERNLIGHT",
+    0.648,
+    0.8640000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "YARROW",
+    0.88,
+    1.1440000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "NEWCROSSGRASS",
+    0.488,
+    0.793,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.825137952176579,
+   130.48,
+   238.144,
+   "MANGROVELARGE",
+   "MANGROVELARGEFULL"
+  ],
+  "scale_gap_rating": [
+   57.72357723577236,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0.009040000000000001,
+    "count": 3,
+    "median": 0,
+    "ratio": null,
+    "percentile": 87.39837398373983
+   },
+   "Landmarks": {
+    "amount": 0.07184,
+    "count": 9,
+    "median": 0.012750000000000001,
+    "ratio": 5.634509803921568,
+    "percentile": 97.96747967479675
+   },
+   "Objects": {
+    "amount": 0.010149,
+    "count": 7,
+    "median": 0.022775,
+    "ratio": 0.4456201975850714,
+    "percentile": 17.073170731707318
+   },
+   "DetailObjects": {
+    "amount": 0.12047000000000001,
+    "count": 11,
+    "median": 0.36808,
+    "ratio": 0.32729297978700284,
+    "percentile": 23.577235772357724
+   }
+  },
+  "describe": {
+   "DistantObjects": "1.2\u00d7 a typical vanilla biome that has any (33% do); denser than 87% of all vanilla biomes.",
+   "Landmarks": "5.1\u00d7 a typical vanilla biome that has any (85% do); denser than 98% of all vanilla biomes.",
+   "Objects": "0.45\u00d7 a typical vanilla biome; denser than 17% of all vanilla biomes.",
+   "DetailObjects": "0.33\u00d7 a typical vanilla biome; denser than 24% of all vanilla biomes."
+  },
+  "closest": [
+   "swamp/swampobjectsfull",
+   "frozen/frozenruinsobjects",
+   "noxious/noxremix/noxremixobjectsfull"
+  ]
+ },
+ {
+  "preset": "Origins_Swampobjectsfull.json",
+  "density_factor": 30,
+  "load": 13392.5313,
+  "load_rating": [
+   100.0,
+   41.282280903494936,
+   "heavier than ANY vanilla biome (2.2\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   14,
+   41.282280903494936
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   12,
+   41.282280903494936
+  ],
+  "heavy": [
+   [
+    "YUKKA: 30.0\u00d7 vanilla's max density",
+    "YUKKA: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.05)."
+   ],
+   [
+    "MOSSHUT: 30.0\u00d7 vanilla's max density",
+    "MOSSHUT: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.002)."
+   ],
+   [
+    "MANGROVELARGEFULL: 30.0\u00d7 vanilla's max density",
+    "MANGROVELARGEFULL: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.001)."
+   ],
+   [
+    "MANGROVELARGE: 30.0\u00d7 vanilla's max density",
+    "MANGROVELARGE: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.005)."
+   ],
+   [
+    "GROUNDREVEALROCK01: 30.0\u00d7 vanilla's max density",
+    "GROUNDREVEALROCK01: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.01)."
+   ],
+   [
+    "FERNLIGHT: 30.0\u00d7 vanilla's max density",
+    "FERNLIGHT: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "FERNLARGEALT: 30.0\u00d7 vanilla's max density",
+    "FERNLARGEALT: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.05)."
+   ],
+   [
+    "DEADTREE: 30.0\u00d7 vanilla's max density",
+    "DEADTREE: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.029)."
+   ],
+   [
+    "SMALLSHROOMCLUSTER: 30.0\u00d7 vanilla's max density",
+    "SMALLSHROOMCLUSTER: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.06)."
+   ],
+   [
+    "MEDIUMSHROOM: 30.0\u00d7 vanilla's max density",
+    "MEDIUMSHROOM: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.03)."
+   ],
+   [
+    "FERNLIGHT: 21.4\u00d7 vanilla's max density",
+    "FERNLIGHT: 21.4\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "DEADTREE: 20.7\u00d7 vanilla's max density",
+    "DEADTREE: 20.7\u00d7 denser than the game ever uses it (vanilla's highest: 0.029)."
+   ],
+   [
+    "LARGEMOSSROCK: 15.0\u00d7 vanilla's max density",
+    "LARGEMOSSROCK: 15.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.02)."
+   ],
+   [
+    "FUNGALTREE: 15.0\u00d7 vanilla's max density",
+    "FUNGALTREE: 15.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.08)."
+   ]
+  ],
+  "heights": [
+   [
+    "DistantObjects",
+    0,
+    "DEADTREE",
+    32.81,
+    57.900000000000006,
+    true
+   ],
+   [
+    "DistantObjects",
+    1,
+    "MANGROVELARGEFULL",
+    238.144,
+    245.58599999999998,
+    true
+   ],
+   [
+    "DistantObjects",
+    2,
+    "MANGROVELARGE",
+    93.2,
+    130.48,
+    true
+   ],
+   [
+    "Landmarks",
+    0,
+    "LARGEMOSSROCK",
+    7.18,
+    21.54,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "GROUNDREVEALROCK01",
+    3.472,
+    8.68,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "YUKKA",
+    1.94,
+    5.82,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "FERNLIGHT",
+    1.08,
+    3.24,
+    true
+   ],
+   [
+    "Landmarks",
+    4,
+    "FERNLARGEALT",
+    1.08,
+    2.7,
+    true
+   ],
+   [
+    "Landmarks",
+    6,
+    "FUNGALTREE",
+    4.1,
+    10.25,
+    true
+   ],
+   [
+    "Landmarks",
+    7,
+    "HQTREEREF",
+    19.080000000000002,
+    31.8,
+    true
+   ],
+   [
+    "Landmarks",
+    8,
+    "MOSSHUT",
+    2.8,
+    4.0,
+    false
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMSHROOM",
+    0.7888,
+    2.6679999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MOUNTAINROCK_1",
+    4.960000000000001,
+    8.68,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "MEDIUMBOULDER02",
+    0.9899999999999999,
+    1.65,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "MEDIUMROCK",
+    1.52,
+    2.2800000000000002,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "MEDIUMROCK",
+    1.2160000000000002,
+    1.7479999999999998,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "MEDIUMBUSH",
+    1.93,
+    3.088,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLSHROOMCLUSTER",
+    0.256,
+    1.92,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLROCK",
+    0.33,
+    0.66,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLBOULDER",
+    0.27,
+    0.54,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "BUTTERCUP",
+    0.423,
+    0.564,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SCABIOUS",
+    0.5850000000000001,
+    0.7150000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "FERNLIGHT",
+    0.648,
+    0.8640000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "YARROW",
+    0.88,
+    1.1440000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "NEWCROSSGRASS",
+    0.488,
+    0.793,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.825137952176579,
+   130.48,
+   238.144,
+   "MANGROVELARGE",
+   "MANGROVELARGEFULL"
+  ],
+  "scale_gap_rating": [
+   57.72357723577236,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0.2712,
+    "count": 3,
+    "median": 0,
+    "ratio": null,
+    "percentile": 100.0
+   },
+   "Landmarks": {
+    "amount": 2.1552,
+    "count": 9,
+    "median": 0.012750000000000001,
+    "ratio": 169.03529411764703,
+    "percentile": 100.0
+   },
+   "Objects": {
+    "amount": 0.30446999999999996,
+    "count": 7,
+    "median": 0.022775,
+    "ratio": 13.368605927552139,
+    "percentile": 98.3739837398374
+   },
+   "DetailObjects": {
+    "amount": 3.6141,
+    "count": 11,
+    "median": 0.36808,
+    "ratio": 9.818789393610084,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "37.2\u00d7 a typical vanilla biome that has any (33% do); denser than 100% of all vanilla biomes.",
+   "Landmarks": "152.4\u00d7 a typical vanilla biome that has any (85% do); denser than 100% of all vanilla biomes.",
+   "Objects": "13.4\u00d7 a typical vanilla biome; denser than 98% of all vanilla biomes.",
+   "DetailObjects": "9.8\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "jungle/jungleobjectsfull",
+   "irradiated/irradremix/irradremixobjectsfull",
+   "burnt/burntobjectsfull"
+  ]
+ },
+ {
+  "preset": "Origins_Underwatercrystals.json",
+  "density_factor": 1,
+  "load": 74.0782,
+  "load_rating": [
+   8.94308943089431,
+   0.22834496277976055,
+   "light"
+  ],
+  "rating": [
+   "very_light",
+   0,
+   0.22834496277976055
+  ],
+  "rating_ignoring_detail": [
+   "very_light",
+   0,
+   0.22834496277976055
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Objects",
+    0,
+    "ANENOMESHAPE",
+    2.12,
+    5.300000000000001,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "UNDERWATERCONTOURPOD",
+    38.0,
+    47.5,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "TALLKELP",
+    25.75,
+    30.900000000000002,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "CRYSTALSSHAPELARGE",
+    18.48,
+    36.96,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "CRYSTALSSHAPE",
+    3.59,
+    21.54,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "CRYSTALSSHAPE",
+    3.59,
+    21.54,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGESTRANDS",
+    2.362,
+    14.172,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "LARGESTRANDS",
+    2.362,
+    15.353000000000002,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMJELLYPLANT",
+    2.54,
+    3.81,
+    true
+   ],
+   [
+    "Objects",
+    9,
+    "MEDIUIMGLOWPLANT",
+    5.76,
+    9.12,
+    true
+   ],
+   [
+    "Objects",
+    10,
+    "LARGESWIRLPLANT",
+    0.706,
+    3.53,
+    true
+   ],
+   [
+    "Objects",
+    11,
+    "LARGELUMP",
+    2.35,
+    3.29,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "MEDIUMSEAPLANT",
+    0.976,
+    4.88,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SEABUSH",
+    0.83,
+    1.328,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SEABUSH",
+    0.664,
+    0.9959999999999999,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.028138528138528,
+   36.96,
+   38.0,
+   "CRYSTALSSHAPELARGE",
+   "UNDERWATERCONTOURPOD"
+  ],
+  "scale_gap_rating": [
+   13.008130081300813,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0,
+    "count": 0,
+    "median": 0.012750000000000001,
+    "ratio": 0.0,
+    "percentile": 7.723577235772358
+   },
+   "Objects": {
+    "amount": 0.0518375,
+    "count": 12,
+    "median": 0.022775,
+    "ratio": 2.2760702524698133,
+    "percentile": 82.92682926829268
+   },
+   "DetailObjects": {
+    "amount": 0.057499999999999996,
+    "count": 3,
+    "median": 0.36808,
+    "ratio": 0.1562160399913062,
+    "percentile": 7.317073170731708
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "None (15% of vanilla biomes have none either).",
+   "Objects": "2.3\u00d7 a typical vanilla biome; denser than 83% of all vanilla biomes.",
+   "DetailObjects": "0.16\u00d7 a typical vanilla biome; denser than 7% of all vanilla biomes."
+  },
+  "closest": [
+   "toxic/toxicobjectsdead",
+   "dead/deadobjectsdead",
+   "radioactive/radioactiveislandsobjects"
+  ]
+ },
+ {
+  "preset": "Origins_Underwatercrystals.json",
+  "density_factor": 30,
+  "load": 2222.346,
+  "load_rating": [
+   98.3739837398374,
+   6.850348883392817,
+   "heavy (like the heaviest 10% of vanilla biomes)"
+  ],
+  "rating": [
+   "heavy",
+   7,
+   6.850348883392817
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   7,
+   6.850348883392817
+  ],
+  "heavy": [
+   [
+    "UNDERWATERCONTOURPOD: 30.0\u00d7 vanilla's max density",
+    "UNDERWATERCONTOURPOD: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.0005)."
+   ],
+   [
+    "TALLKELP: 30.0\u00d7 vanilla's max density",
+    "TALLKELP: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.004)."
+   ],
+   [
+    "LARGESTRANDS: 30.0\u00d7 vanilla's max density",
+    "LARGESTRANDS: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.5)."
+   ],
+   [
+    "LARGESTRANDS: 30.0\u00d7 vanilla's max density",
+    "LARGESTRANDS: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.5)."
+   ],
+   [
+    "CRYSTALSSHAPELARGE: 30.0\u00d7 vanilla's max density",
+    "CRYSTALSSHAPELARGE: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.0025)."
+   ],
+   [
+    "CRYSTALSSHAPE: 30.0\u00d7 vanilla's max density",
+    "CRYSTALSSHAPE: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.0025)."
+   ],
+   [
+    "CRYSTALSSHAPE: 30.0\u00d7 vanilla's max density",
+    "CRYSTALSSHAPE: 30.0\u00d7 denser than the game ever uses it (vanilla's highest: 0.0025)."
+   ]
+  ],
+  "heights": [
+   [
+    "Objects",
+    0,
+    "ANENOMESHAPE",
+    2.12,
+    5.300000000000001,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "UNDERWATERCONTOURPOD",
+    38.0,
+    47.5,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "TALLKELP",
+    25.75,
+    30.900000000000002,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "CRYSTALSSHAPELARGE",
+    18.48,
+    36.96,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "CRYSTALSSHAPE",
+    3.59,
+    21.54,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "CRYSTALSSHAPE",
+    3.59,
+    21.54,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGESTRANDS",
+    2.362,
+    14.172,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "LARGESTRANDS",
+    2.362,
+    15.353000000000002,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMJELLYPLANT",
+    2.54,
+    3.81,
+    true
+   ],
+   [
+    "Objects",
+    9,
+    "MEDIUIMGLOWPLANT",
+    5.76,
+    9.12,
+    true
+   ],
+   [
+    "Objects",
+    10,
+    "LARGESWIRLPLANT",
+    0.706,
+    3.53,
+    true
+   ],
+   [
+    "Objects",
+    11,
+    "LARGELUMP",
+    2.35,
+    3.29,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "MEDIUMSEAPLANT",
+    0.976,
+    4.88,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "SEABUSH",
+    0.83,
+    1.328,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SEABUSH",
+    0.664,
+    0.9959999999999999,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.028138528138528,
+   36.96,
+   38.0,
+   "CRYSTALSSHAPELARGE",
+   "UNDERWATERCONTOURPOD"
+  ],
+  "scale_gap_rating": [
+   13.008130081300813,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0,
+    "count": 0,
+    "median": 0.012750000000000001,
+    "ratio": 0.0,
+    "percentile": 7.723577235772358
+   },
+   "Objects": {
+    "amount": 1.5551249999999999,
+    "count": 12,
+    "median": 0.022775,
+    "ratio": 68.2821075740944,
+    "percentile": 100.0
+   },
+   "DetailObjects": {
+    "amount": 1.7249999999999999,
+    "count": 3,
+    "median": 0.36808,
+    "ratio": 4.686481199739187,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "None (15% of vanilla biomes have none either).",
+   "Objects": "68.3\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes.",
+   "DetailObjects": "4.7\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "toxic/toxicislandsobjects",
+   "radioactive/radioactiveislandsobjects",
+   "gasgiants/gasgiantstandardobjects"
+  ]
+ },
+ {
+  "preset": "Pathfinder_Lushobjectsfull.json",
+  "density_factor": 1,
+  "load": 473.156447,
+  "load_rating": [
+   65.85365853658537,
+   1.4584977939423305,
+   "medium"
+  ],
+  "rating": [
+   "normal",
+   0,
+   1.4584977939423305
+  ],
+  "rating_ignoring_detail": [
+   "normal",
+   0,
+   1.4584977939423305
+  ],
+  "heavy": [],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMTREE1",
+    7.95,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "MEDIUMTREE1",
+    19.08,
+    22.259999999999998,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMBUSH",
+    2.316,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.52,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    2.028,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEROCK",
+    3.38,
+    5.07,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    2.07,
+    3.312,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    2.691,
+    3.726,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    2.704,
+    3.8869999999999996,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMBUSH",
+    1.93,
+    3.088,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.6930000000000001,
+    0.9450000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.84,
+    1.1199999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    0.84,
+    1.26,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.5599999999999999,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.5680473372781065,
+   5.07,
+   7.95,
+   "LARGEROCK",
+   "MEDIUMTREE1"
+  ],
+  "scale_gap_rating": [
+   48.78048780487805,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.028475,
+    "count": 4,
+    "median": 0.012750000000000001,
+    "ratio": 2.2333333333333334,
+    "percentile": 88.6178861788618
+   },
+   "Objects": {
+    "amount": 0.018445,
+    "count": 9,
+    "median": 0.022775,
+    "ratio": 0.8098792535675082,
+    "percentile": 34.959349593495936
+   },
+   "DetailObjects": {
+    "amount": 1.372636,
+    "count": 14,
+    "median": 0.36808,
+    "ratio": 3.7291784394696803,
+    "percentile": 99.1869918699187
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "2.0\u00d7 a typical vanilla biome that has any (85% do); denser than 89% of all vanilla biomes.",
+   "Objects": "0.81\u00d7 a typical vanilla biome; denser than 35% of all vanilla biomes.",
+   "DetailObjects": "3.7\u00d7 a typical vanilla biome; denser than 99% of all vanilla biomes."
+  },
+  "closest": [
+   "barren/barrenobjectsfull",
+   "lush/lushroombobjects",
+   "lush/lushobjectsfull"
+  ]
+ },
+ {
+  "preset": "Pathfinder_Lushobjectsfull.json",
+  "density_factor": 30,
+  "load": 14194.69341,
+  "load_rating": [
+   100.0,
+   43.75493381826991,
+   "heavier than ANY vanilla biome (2.3\u00d7 the heaviest)"
+  ],
+  "rating": [
+   "heavy",
+   3,
+   43.75493381826991
+  ],
+  "rating_ignoring_detail": [
+   "heavy",
+   0,
+   43.75493381826991
+  ],
+  "heavy": [
+   [
+    "SMALLPLANT: 26.6\u00d7 vanilla's max density",
+    "SMALLPLANT: 26.6\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ],
+   [
+    "MEDIUMPLANT: 26.2\u00d7 vanilla's max density",
+    "MEDIUMPLANT: 26.2\u00d7 denser than the game ever uses it (vanilla's highest: 0.08)."
+   ],
+   [
+    "SMALLPLANT: 23.1\u00d7 vanilla's max density",
+    "SMALLPLANT: 23.1\u00d7 denser than the game ever uses it (vanilla's highest: 0.07)."
+   ]
+  ],
+  "heights": [
+   [
+    "Landmarks",
+    0,
+    "MEDIUMTREE1",
+    7.95,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    1,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    2,
+    "MEDIUMTREE1",
+    12.72,
+    17.490000000000002,
+    true
+   ],
+   [
+    "Landmarks",
+    3,
+    "MEDIUMTREE1",
+    19.08,
+    22.259999999999998,
+    true
+   ],
+   [
+    "Objects",
+    0,
+    "MEDIUMBUSH",
+    2.316,
+    3.2809999999999997,
+    true
+   ],
+   [
+    "Objects",
+    1,
+    "MEDIUMROCK",
+    1.52,
+    2.736,
+    true
+   ],
+   [
+    "Objects",
+    2,
+    "LARGEROCK",
+    2.028,
+    3.38,
+    true
+   ],
+   [
+    "Objects",
+    3,
+    "LARGEROCK",
+    3.38,
+    5.07,
+    true
+   ],
+   [
+    "Objects",
+    4,
+    "LARGEPLANT",
+    2.07,
+    3.312,
+    true
+   ],
+   [
+    "Objects",
+    5,
+    "LARGEPLANT",
+    2.691,
+    3.726,
+    true
+   ],
+   [
+    "Objects",
+    6,
+    "LARGEROCK",
+    2.704,
+    3.8869999999999996,
+    true
+   ],
+   [
+    "Objects",
+    7,
+    "MEDIUMBUSH",
+    1.93,
+    3.088,
+    true
+   ],
+   [
+    "Objects",
+    8,
+    "MEDIUMBUSH",
+    2.123,
+    3.088,
+    true
+   ],
+   [
+    "DetailObjects",
+    0,
+    "SMALLFLOWERS",
+    0.6930000000000001,
+    0.9450000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    1,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    2,
+    "SMALLPLANT",
+    0.84,
+    1.1199999999999999,
+    true
+   ],
+   [
+    "DetailObjects",
+    3,
+    "MEDIUMPLANT",
+    0.84,
+    1.26,
+    true
+   ],
+   [
+    "DetailObjects",
+    4,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    5,
+    "TALLGRASSBILLBOARD",
+    1.3139999999999998,
+    1.752,
+    true
+   ],
+   [
+    "DetailObjects",
+    6,
+    "SMALLPLANT",
+    0.5599999999999999,
+    0.84,
+    true
+   ],
+   [
+    "DetailObjects",
+    7,
+    "MEDIUMPLANT",
+    0.672,
+    1.008,
+    true
+   ],
+   [
+    "DetailObjects",
+    8,
+    "SMALLROCK",
+    0.66,
+    0.8800000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    10,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    11,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ],
+   [
+    "DetailObjects",
+    12,
+    "GRASSBILLBOARD",
+    0.45499999999999996,
+    0.5850000000000001,
+    true
+   ],
+   [
+    "DetailObjects",
+    13,
+    "CROSSGRASS",
+    0.6320000000000001,
+    0.79,
+    true
+   ]
+  ],
+  "scale_gap": [
+   1.5680473372781065,
+   5.07,
+   7.95,
+   "LARGEROCK",
+   "MEDIUMTREE1"
+  ],
+  "scale_gap_rating": [
+   48.78048780487805,
+   false
+  ],
+  "compare": {
+   "DistantObjects": {
+    "amount": 0,
+    "count": 0,
+    "median": 0,
+    "ratio": null,
+    "percentile": 33.739837398373986
+   },
+   "Landmarks": {
+    "amount": 0.8542500000000001,
+    "count": 4,
+    "median": 0.012750000000000001,
+    "ratio": 67.0,
+    "percentile": 100.0
+   },
+   "Objects": {
+    "amount": 0.55335,
+    "count": 9,
+    "median": 0.022775,
+    "ratio": 24.296377607025246,
+    "percentile": 98.3739837398374
+   },
+   "DetailObjects": {
+    "amount": 41.17908,
+    "count": 14,
+    "median": 0.36808,
+    "ratio": 111.8753531840904,
+    "percentile": 100.0
+   }
+  },
+  "describe": {
+   "DistantObjects": "None (67% of vanilla biomes have none either).",
+   "Landmarks": "60.4\u00d7 a typical vanilla biome that has any (85% do); denser than 100% of all vanilla biomes.",
+   "Objects": "24.3\u00d7 a typical vanilla biome; denser than 98% of all vanilla biomes.",
+   "DetailObjects": "111.9\u00d7 a typical vanilla biome; denser than 100% of all vanilla biomes."
+  },
+  "closest": [
+   "weird/houdiniprops/houdinipropsobjects",
+   "lush/lushultraobjects",
+   "toxic/toxicobjectsfull"
+  ]
+ }
+]

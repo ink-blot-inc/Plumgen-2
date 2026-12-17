@@ -1,0 +1,103 @@
+
+      <Property name="Landmarks" value="GcObjectSpawnData" _index="{index}">
+        <Property name="Resource" value="GcResourceElement">
+          <Property name="Filename" value="{modelPath}"/>
+          <Property name="Seed" value="NONE"/>
+          <Property name="ProceduralTexture" value="TkProceduralTextureChosenOptionList">
+            <Property name="Samplers">
+              {samplers_content}
+            </Property>
+          </Property>
+          <Property name="AltId" value=""/>
+        </Property>
+        <Property name="DebugName" value=""/>
+        <Property name="Type" value="{propType}"/>
+        <Property name="ImposterActivation" value="TkImposterActivation">
+          <Property name="ImposterActivation" value="Default"/>
+        </Property>
+        <Property name="ImposterType" value="TkImposterType">
+          <Property name="ImposterType" value="Hemispherical"/>
+        </Property>
+        <Property name="QualityVariants">
+          <Property name="QualityVariants" value="GcObjectSpawnDataVariant" _id="STANDARD">
+            <Property name="ID" value="STANDARD"/>
+            <Property name="Coverage" value="{coverage}"/>
+            <Property name="FlatDensity" value="{flatDensity}"/>
+            <Property name="SlopeDensity" value="{slopeDensity}"/>
+            <Property name="SlopeMultiplier" value="{slopeMultiplier}"/>
+            <Property name="LodDistances">
+              <Property name="LodDistances" value="0.000000" _index="0" />
+              <Property name="LodDistances" value="20.000000" _index="1" />
+              <Property name="LodDistances" value="60.000000" _index="2" />
+              <Property name="LodDistances" value="150.000000" _index="3" />
+              <Property name="LodDistances" value="500.000000" _index="4" />
+            </Property>
+            <Property name="MaxRegionRadius" value="3"/>
+            <Property name="MaxImposterRadius" value="99"/>
+            <Property name="FadeOutStartDistance" value="9999.000000"/>
+            <Property name="FadeOutEndDistance" value="9999.000000"/>
+            <Property name="FadeOutOffsetDistance" value="0.000000"/>
+          </Property>
+        </Property>
+        <Property name="Placement" value="{placem}"/>
+        <Property name="PlacementPriority" value="Normal"/>
+        <Property name="AlignToNormal" value="false"/>
+        <Property name="MinScale " value="{minScale}"/>
+        <Property name="MaxScale" value="{maxScale}"/>
+        <Property name="MinScaleY" value="{minScaleY}"/>
+        <Property name="MaxScaleY" value="{maxScaleY}"/>
+        <Property name="SlopeScaling" value="1.000000"/>
+        <Property name="PatchEdgeScaling" value="{patchEdgeSc}"/>
+        <Property name="MaxXZRotation" value="{maxRotation}"/>
+        <Property name="MaxYRotation" value="{maxYRotation}"/>
+        <Property name="MaxRaise" value="{maxRaise}"/>
+        <Property name="MaxLower" value="{maxLower}"/>
+        <Property name="UseMultipleUpgradeRays" value="true"/>
+        <Property name="Order" value="0"/>
+        <Property name="Seed" value="NONE"/>
+        <Property name="LargeObjectCoverage" value="DoNotPlaceClose"/>
+        <Property name="OverlapStyle" value="None"/>
+        <Property name="MinAngle" value="{minAngle}"/>
+        <Property name="MaxAngle" value="{maxAngle}"/>
+        <Property name="MinHeight" value="{minHeight}"/>
+        <Property name="MaxHeight" value="{maxHeight}"/>
+        <Property name="RelativeToSeaLevel" value="true"/>
+        <Property name="MatchGroundColour" value="false"/>
+        <Property name="GroundColourIndex" value="Auto"/>
+        <Property name="SwapPrimaryForSecondaryColour" value="{swapPrimeForSecondColor}"/>
+        <Property name="SwapPrimaryForRandomColour" value="false"/>
+        <Property name="AutoCollision" value="false"/>
+        <Property name="CollideWithPlayer" value="true"/>
+        <Property name="CollideWithPlayerVehicle" value="true"/>
+        <Property name="DestroyedByPlayerVehicle" value="false"/>
+        <Property name="DestroyedByPlayerShip" value="{destroyableByShip}"/>
+        <Property name="DestroyedByTerrainEdit" value="{destroyableByTerrEdit}"/>
+        <Property name="InvisibleToCamera" value="true"/>
+        <Property name="CreaturesCanEat" value="{creatureCanEat}"/>
+        <Property name="ShearWindStrength" value="0.000000"/>
+        <Property name="SupportsScanToReveal" value="false"/>
+        <Property name="MoveToGroundOnUpgrade" value="{moveGrOnUpgr}" />
+        <Property name="IsFloatingIsland" value="{isFloatingIsland}"/>
+        <Property name="DestroyedByVehicleEffect" value="VEHICLECRASH"/>
+        <Property name="AltResources"/>
+        <Property name="ExtraTileTypes"/>
+        <Property name="QualityVariantData" value="GcObjectSpawnDataVariant">
+          <Property name="ID" value="STANDARD"/>
+          <Property name="Coverage" value="{coverage}"/>
+          <Property name="FlatDensity" value="{flatDensity}"/>
+          <Property name="SlopeDensity" value="{slopeDensity}"/>
+          <Property name="SlopeMultiplier" value="{slopeMultiplier}"/>
+          <Property name="LodDistances">
+            <Property name="LodDistances" value="0.000000" _index="0" />
+            <Property name="LodDistances" value="20.000000" _index="1" />
+            <Property name="LodDistances" value="60.000000" _index="2" />
+            <Property name="LodDistances" value="150.000000" _index="3" />
+            <Property name="LodDistances" value="500.000000" _index="4" />
+          </Property>
+          <Property name="MaxRegionRadius" value="9999"/>
+          <Property name="MaxImposterRadius" value="10"/>
+          <Property name="FadeOutStartDistance" value="9999.000000"/>
+          <Property name="FadeOutEndDistance" value="9999.000000"/>
+          <Property name="FadeOutOffsetDistance" value="0.000000"/>
+        </Property>
+      </Property>

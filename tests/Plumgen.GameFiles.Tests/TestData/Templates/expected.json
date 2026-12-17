@@ -1,0 +1,22 @@
+{
+  "test-mod-worlds-part-2": {
+    "rows": 70,
+    "sha256": "ae76cd082d2c2b6b"
+  },
+  "test-mod-next-to-worlds-part-1": {
+    "rows": 70,
+    "sha256": "18d1ddf4010e8457"
+  },
+  "before-next": {
+    "rows": 3,
+    "sha256": "9781448017dd77bf"
+  },
+  "vanilla-worlds-part-2": {
+    "rows": 4091,
+    "sha256": "057c4e36f76fba8d"
+  },
+  "vanilla-next-to-worlds-part-1": {
+    "rows": 4091,
+    "sha256": "6f5497ad65201ae1"
+  }
+}

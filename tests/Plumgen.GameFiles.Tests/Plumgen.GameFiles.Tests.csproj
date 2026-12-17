@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Plumgen.GameFiles\Plumgen.GameFiles.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- copy test fixtures beside the test binaries. -->
+    <None Include="TestData\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

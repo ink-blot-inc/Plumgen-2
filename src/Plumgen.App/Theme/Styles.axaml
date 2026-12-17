@@ -1,0 +1,184 @@
+<!-- override the built-in theme brushes so controls retain their default focus, pointer and keyboard behaviour. -->
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Styles.Resources>
+        <!-- buttons -->
+        <StaticResource x:Key="ButtonBackground" ResourceKey="RaisedBrush" />
+        <StaticResource x:Key="ButtonBackgroundPointerOver" ResourceKey="RaisedHoverBrush" />
+        <StaticResource x:Key="ButtonBackgroundPressed" ResourceKey="RaisedBrush" />
+        <StaticResource x:Key="ButtonBackgroundDisabled" ResourceKey="PanelBrush" />
+        <StaticResource x:Key="ButtonForeground" ResourceKey="TextBrush" />
+        <StaticResource x:Key="ButtonForegroundPointerOver" ResourceKey="TextBrush" />
+        <StaticResource x:Key="ButtonForegroundPressed" ResourceKey="TextBrush" />
+        <StaticResource x:Key="ButtonForegroundDisabled" ResourceKey="DisabledTextBrush" />
+        <StaticResource x:Key="ButtonBorderBrush" ResourceKey="RaisedBrush" />
+        <StaticResource x:Key="ButtonBorderBrushPointerOver" ResourceKey="BorderFocusBrush" />
+        <StaticResource x:Key="ButtonBorderBrushPressed" ResourceKey="BorderFocusBrush" />
+        <StaticResource x:Key="ButtonBorderBrushDisabled" ResourceKey="BorderBrush" />
+        <!-- the accent button: the next step (dark text on lilac) -->
+        <StaticResource x:Key="AccentButtonBackground" ResourceKey="AccentBrush" />
+        <StaticResource x:Key="AccentButtonBackgroundPointerOver" ResourceKey="AccentHoverBrush" />
+        <StaticResource x:Key="AccentButtonBackgroundPressed" ResourceKey="AccentBrush" />
+        <StaticResource x:Key="AccentButtonBackgroundDisabled" ResourceKey="PanelBrush" />
+        <StaticResource x:Key="AccentButtonForeground" ResourceKey="AccentTextBrush" />
+        <StaticResource x:Key="AccentButtonForegroundPointerOver" ResourceKey="AccentTextBrush" />
+        <StaticResource x:Key="AccentButtonForegroundPressed" ResourceKey="AccentTextBrush" />
+        <StaticResource x:Key="AccentButtonForegroundDisabled" ResourceKey="DisabledTextBrush" />
+        <StaticResource x:Key="AccentButtonBorderBrush" ResourceKey="AccentBrush" />
+        <StaticResource x:Key="AccentButtonBorderBrushPointerOver" ResourceKey="AccentHoverBrush" />
+        <StaticResource x:Key="AccentButtonBorderBrushPressed" ResourceKey="AccentBrush" />
+        <!-- highlight focused text fields with a lilac border. -->
+        <StaticResource x:Key="TextControlBackground" ResourceKey="FieldBrush" />
+        <StaticResource x:Key="TextControlBackgroundPointerOver" ResourceKey="FieldBrush" />
+        <StaticResource x:Key="TextControlBackgroundFocused" ResourceKey="FieldBrush" />
+        <StaticResource x:Key="TextControlBorderBrush" ResourceKey="BorderBrush" />
+        <StaticResource x:Key="TextControlBorderBrushPointerOver" ResourceKey="BorderFocusBrush" />
+        <StaticResource x:Key="TextControlBorderBrushFocused" ResourceKey="AccentBrush" />
+        <StaticResource x:Key="TextControlForeground" ResourceKey="TextBrush" />
+        <StaticResource x:Key="TextControlForegroundFocused" ResourceKey="TextBrush" />
+        <StaticResource x:Key="TextControlPlaceholderForeground" ResourceKey="MutedTextBrush" />
+        <StaticResource x:Key="TextControlPlaceholderForegroundFocused" ResourceKey="MutedTextBrush" />
+        <!-- combo boxes -->
+        <StaticResource x:Key="ComboBoxBackground" ResourceKey="FieldBrush" />
+        <StaticResource x:Key="ComboBoxBackgroundPointerOver" ResourceKey="FieldBrush" />
+        <StaticResource x:Key="ComboBoxBorderBrush" ResourceKey="BorderBrush" />
+        <StaticResource x:Key="ComboBoxBorderBrushPointerOver" ResourceKey="BorderFocusBrush" />
+        <StaticResource x:Key="ComboBoxDropDownBackground" ResourceKey="FieldBrush" />
+        <!-- use a muted selection background to keep rating colours legible. -->
+        <StaticResource x:Key="SystemControlHighlightListLowBrush" ResourceKey="RaisedBrush" />
+        <StaticResource x:Key="SystemControlHighlightListAccentLowBrush" ResourceKey="SelectBrush" />
+        <StaticResource x:Key="SystemControlHighlightListAccentMediumBrush" ResourceKey="SelectBrush" />
+        <StaticResource x:Key="SystemControlHighlightListAccentHighBrush" ResourceKey="SelectBrush" />
+        <!-- check boxes: lilac box, dark tick -->
+        <StaticResource x:Key="CheckBoxCheckGlyphForegroundChecked" ResourceKey="AccentTextBrush" />
+        <StaticResource x:Key="CheckBoxCheckGlyphForegroundCheckedPointerOver" ResourceKey="AccentTextBrush" />
+        <StaticResource x:Key="CheckBoxCheckGlyphForegroundCheckedPressed" ResourceKey="AccentTextBrush" />
+        <StaticResource x:Key="CheckBoxCheckBackgroundFillCheckedPointerOver" ResourceKey="AccentHoverBrush" />
+    </Styles.Resources>
+
+    <Style Selector="Window">
+        <Setter Property="Background" Value="{StaticResource WindowBrush}" />
+        <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+    </Style>
+
+    <!-- a panel: a slightly lighter area with a thin border -->
+    <Style Selector="Border.panel">
+        <Setter Property="Background" Value="{StaticResource PanelBrush}" />
+        <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="CornerRadius" Value="3" />
+    </Style>
+
+    <!-- headings: plumgen orbit, slightly spaced for small sizes -->
+    <Style Selector="TextBlock.panelTitle, TextBlock.title, TextBlock.heading">
+        <Setter Property="FontFamily" Value="{StaticResource HeadingFont}" />
+        <Setter Property="FontSize" Value="16" />
+        <Setter Property="FontWeight" Value="Normal" />
+        <Setter Property="LetterSpacing" Value="0.4" />
+        <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+    </Style>
+    <Style Selector="TextBlock.bigHeading">
+        <Setter Property="FontFamily" Value="{StaticResource HeadingFont}" />
+        <Setter Property="FontSize" Value="23" />
+        <Setter Property="LetterSpacing" Value="0.8" />
+    </Style>
+
+    <!-- highlight the active step in lilac. -->
+    <!-- route navigation through the back and next commands so validation runs between steps. -->
+    <Style Selector="TabControl.steps > TabItem">
+        <Setter Property="IsHitTestVisible" Value="False" />
+        <Setter Property="Focusable" Value="False" />
+    </Style>
+    <Style Selector="TabControl.steps > TabItem">
+        <Setter Property="FontFamily" Value="{StaticResource HeadingFont}" />
+        <Setter Property="FontSize" Value="20" />
+        <Setter Property="LetterSpacing" Value="0.4" />
+        <Setter Property="Foreground" Value="{StaticResource MutedTextBrush}" />
+    </Style>
+    <Style Selector="TabControl.steps > TabItem:selected">
+        <Setter Property="Foreground" Value="{StaticResource AccentBrush}" />
+    </Style>
+    <Style Selector="TabControl.steps > TabItem:pointerover /template/ Border#PART_LayoutRoot">
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
+    <Style Selector="TabControl.steps > TabItem:pointerover">
+        <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+    </Style>
+    <Style Selector="TabControl.steps > TabItem:selected:pointerover">
+        <Setter Property="Foreground" Value="{StaticResource AccentHoverBrush}" />
+    </Style>
+
+    <!-- creation actions -->
+    <Style Selector="Button.create /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{StaticResource CreateBrush}" />
+        <Setter Property="BorderBrush" Value="{StaticResource CreateBrush}" />
+        <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+    </Style>
+    <Style Selector="Button.create:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{StaticResource CreateHoverBrush}" />
+        <Setter Property="BorderBrush" Value="{StaticResource CreateHoverBrush}" />
+    </Style>
+    <Style Selector="Button.create:disabled /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{StaticResource PanelBrush}" />
+        <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}" />
+        <Setter Property="Foreground" Value="{StaticResource DisabledTextBrush}" />
+    </Style>
+
+    <!-- destructive actions -->
+    <Style Selector="Button.danger /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{StaticResource DangerBrush}" />
+        <Setter Property="BorderBrush" Value="{StaticResource DangerBrush}" />
+        <Setter Property="Foreground" Value="{StaticResource DangerTextBrush}" />
+    </Style>
+    <Style Selector="Button.danger:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{StaticResource DangerHoverBrush}" />
+        <Setter Property="BorderBrush" Value="{StaticResource DangerHoverBrush}" />
+    </Style>
+    <Style Selector="Button.danger:disabled /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{StaticResource PanelBrush}" />
+        <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}" />
+        <Setter Property="Foreground" Value="{StaticResource DisabledTextBrush}" />
+    </Style>
+
+    <!-- text buttons underline on hover. -->
+    <Style Selector="Button.link">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Padding" Value="6,2" />
+        <Setter Property="Foreground" Value="{StaticResource InfoBrush}" />
+    </Style>
+    <Style Selector="Button.link /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="Foreground" Value="{StaticResource InfoBrush}" />
+    </Style>
+    <Style Selector="Button.link:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="Foreground" Value="{StaticResource InfoBrush}" />
+        <Setter Property="TextElement.FontWeight" Value="Normal" />
+    </Style>
+    <Style Selector="Button.link:pointerover AccessText, Button.link:pointerover TextBlock">
+        <Setter Property="TextDecorations" Value="Underline" />
+    </Style>
+    <Style Selector="Button.link:disabled /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="Foreground" Value="{StaticResource DisabledTextBrush}" />
+    </Style>
+
+    <!-- the status bar's colours -->
+    <Style Selector="TextBlock.status">
+        <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+    </Style>
+    <Style Selector="TextBlock.status.error">
+        <Setter Property="Foreground" Value="{StaticResource ErrorBrush}" />
+    </Style>
+    <!-- section headings within panels. -->
+    <Style Selector="TextBlock.category">
+        <Setter Property="Foreground" Value="{StaticResource AccentBrush}" />
+        <Setter Property="FontWeight" Value="Bold" />
+    </Style>
+
+    <!-- allow horizontal scrolling for long names and file paths. -->
+    <Style Selector="ListBox.hscroll">
+        <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Auto" />
+    </Style>
+</Styles>

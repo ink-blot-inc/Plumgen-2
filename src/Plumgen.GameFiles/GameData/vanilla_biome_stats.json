@@ -1,0 +1,2801 @@
+{
+ "about": "Vanilla biome objects files used as planets' main ground ('Base'): amount per category = sum of FlatDensity x Coverage, load = rough rendering load, scale_gap = the biggest jump in prop height with nothing in between (Resources/PLUMGEN_biome_map.py). model_max: the highest FlatDensity of each model in any vanilla biome file. Made by Resources/PLUMGEN_biome_preview.py",
+ "biomes": [
+  {
+   "amounts": {
+    "DetailObjects": 0.220696,
+    "DistantObjects": 0.005,
+    "Landmarks": 0,
+    "Objects": 0.019035
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 2,
+    "Landmarks": 0,
+    "Objects": 10
+   },
+   "load": 117.13520700000001,
+   "name": "barren/barrenbigpropsobjectsfull",
+   "scale_gap": 3.38
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.07680000000000001,
+    "DistantObjects": 0,
+    "Landmarks": 0.00975,
+    "Objects": 0.10725000000000001
+   },
+   "counts": {
+    "DetailObjects": 9,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 140.6756,
+   "name": "barren/barrencoralobjects",
+   "scale_gap": 1.3
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.54871,
+    "DistantObjects": 0,
+    "Landmarks": 0.02015,
+    "Objects": 0.0106
+   },
+   "counts": {
+    "DetailObjects": 29,
+    "DistantObjects": 0,
+    "Landmarks": 6,
+    "Objects": 5
+   },
+   "load": 864.1548999999998,
+   "name": "barren/barrenhivesobjects",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.76901,
+    "DistantObjects": 0,
+    "Landmarks": 0.0091,
+    "Objects": 0.01435
+   },
+   "counts": {
+    "DetailObjects": 47,
+    "DistantObjects": 0,
+    "Landmarks": 5,
+    "Objects": 5
+   },
+   "load": 1019.1115500000003,
+   "name": "barren/barrenhqobjectsfull",
+   "scale_gap": 1.16
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.54871,
+    "DistantObjects": 0,
+    "Landmarks": 0.01795,
+    "Objects": 0.011600000000000001
+   },
+   "counts": {
+    "DetailObjects": 29,
+    "DistantObjects": 0,
+    "Landmarks": 6,
+    "Objects": 5
+   },
+   "load": 900.5265499999998,
+   "name": "barren/barreninfestedobjects",
+   "scale_gap": 1.07
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.07083,
+    "DistantObjects": 0,
+    "Landmarks": 0.005600000000000001,
+    "Objects": 0.00076
+   },
+   "counts": {
+    "DetailObjects": 13,
+    "DistantObjects": 0,
+    "Landmarks": 1,
+    "Objects": 2
+   },
+   "load": 28.59101,
+   "name": "barren/barrenobjectsdead",
+   "scale_gap": 2.5
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.907825,
+    "DistantObjects": 0,
+    "Landmarks": 0.026529999999999998,
+    "Objects": 0.015338000000000001
+   },
+   "counts": {
+    "DetailObjects": 35,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 7
+   },
+   "load": 371.5785599999998,
+   "name": "barren/barrenobjectsfull",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.31911,
+    "DistantObjects": 0,
+    "Landmarks": 0.011460000000000001,
+    "Objects": 0.016615
+   },
+   "counts": {
+    "DetailObjects": 16,
+    "DistantObjects": 0,
+    "Landmarks": 5,
+    "Objects": 4
+   },
+   "load": 116.21332000000001,
+   "name": "barren/barrenobjectslow",
+   "scale_gap": 1.67
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.51761,
+    "DistantObjects": 0,
+    "Landmarks": 0.00803,
+    "Objects": 0.015695
+   },
+   "counts": {
+    "DetailObjects": 24,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 190.69730999999996,
+   "name": "barren/barrenobjectsmid",
+   "scale_gap": 1.07
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.26687,
+    "DistantObjects": 0,
+    "Landmarks": 0.02425,
+    "Objects": 0.0584
+   },
+   "counts": {
+    "DetailObjects": 15,
+    "DistantObjects": 0,
+    "Landmarks": 6,
+    "Objects": 6
+   },
+   "load": 587.31556,
+   "name": "barren/barrenoceanobjectsa",
+   "scale_gap": 1.8
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.26687,
+    "DistantObjects": 0,
+    "Landmarks": 0.028050000000000002,
+    "Objects": 0.0584
+   },
+   "counts": {
+    "DetailObjects": 15,
+    "DistantObjects": 0,
+    "Landmarks": 6,
+    "Objects": 6
+   },
+   "load": 594.67356,
+   "name": "barren/barrenoceanobjectsb",
+   "scale_gap": 1.8
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.26687,
+    "DistantObjects": 0,
+    "Landmarks": 0.035250000000000004,
+    "Objects": 0.0584
+   },
+   "counts": {
+    "DetailObjects": 15,
+    "DistantObjects": 0,
+    "Landmarks": 6,
+    "Objects": 6
+   },
+   "load": 639.62656,
+   "name": "barren/barrenoceanobjectsc",
+   "scale_gap": 1.8
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.47697,
+    "DistantObjects": 0,
+    "Landmarks": 0.02089,
+    "Objects": 0.05765
+   },
+   "counts": {
+    "DetailObjects": 27,
+    "DistantObjects": 0,
+    "Landmarks": 6,
+    "Objects": 7
+   },
+   "load": 776.3323900000003,
+   "name": "barren/barrenpeacockobjects",
+   "scale_gap": 1.84
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0758,
+    "DistantObjects": 0,
+    "Landmarks": 0.022,
+    "Objects": 0.12300000000000001
+   },
+   "counts": {
+    "DetailObjects": 9,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 4
+   },
+   "load": 194.43600000000004,
+   "name": "barren/barrenrockyobjects",
+   "scale_gap": 1.3
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0758,
+    "DistantObjects": 0,
+    "Landmarks": 0.02275,
+    "Objects": 0.12300000000000001
+   },
+   "counts": {
+    "DetailObjects": 9,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 4
+   },
+   "load": 208.94700000000006,
+   "name": "barren/barrenrockyweirdobjects",
+   "scale_gap": 1.3
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.70501,
+    "DistantObjects": 0.0025,
+    "Landmarks": 0.0049440000000000005,
+    "Objects": 0.013300000000000001
+   },
+   "counts": {
+    "DetailObjects": 45,
+    "DistantObjects": 1,
+    "Landmarks": 6,
+    "Objects": 15
+   },
+   "load": 720.1721380000001,
+   "name": "barren/barrenruinsobjects",
+   "scale_gap": 1.22
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.4245,
+    "DistantObjects": 0.0275,
+    "Landmarks": 0.014143800000000002,
+    "Objects": 0.02396
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 2,
+    "Landmarks": 5,
+    "Objects": 5
+   },
+   "load": 739.4660580000001,
+   "name": "burnt/burntobjectsfull",
+   "scale_gap": 1.83
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.4245,
+    "DistantObjects": 0.01585,
+    "Landmarks": 0.014143800000000002,
+    "Objects": 0.02396
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 2,
+    "Landmarks": 5,
+    "Objects": 5
+   },
+   "load": 575.7773570000002,
+   "name": "burnt/burntremix/burntremixobjectsfull",
+   "scale_gap": 1.87
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0896,
+    "DistantObjects": 0.011750000000000002,
+    "Landmarks": 0,
+    "Objects": 0.003
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 2,
+    "Landmarks": 0,
+    "Objects": 1
+   },
+   "load": 50.181200000000004,
+   "name": "dead/deadbigpropsobjectsfull",
+   "scale_gap": 4.04
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0896,
+    "DistantObjects": 0.00075,
+    "Landmarks": 0,
+    "Objects": 0.003
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 1,
+    "Landmarks": 0,
+    "Objects": 1
+   },
+   "load": 41.38845,
+   "name": "dead/deadbigpropsobjectsvar1",
+   "scale_gap": 22.47
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0896,
+    "DistantObjects": 0.00075,
+    "Landmarks": 0,
+    "Objects": 0.003
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 1,
+    "Landmarks": 0,
+    "Objects": 1
+   },
+   "load": 41.542950000000005,
+   "name": "dead/deadbigpropsobjectsvar2",
+   "scale_gap": 22.42
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0896,
+    "DistantObjects": 0,
+    "Landmarks": 0,
+    "Objects": 0.003
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 0,
+    "Landmarks": 0,
+    "Objects": 1
+   },
+   "load": 40.870200000000004,
+   "name": "dead/deadobjectsdead",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.053895,
+    "DistantObjects": 0,
+    "Landmarks": 0.02275,
+    "Objects": 0.044199999999999996
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 4
+   },
+   "load": 141.4199,
+   "name": "dead/frozendeadobjects",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.030899999999999997,
+    "DistantObjects": 0,
+    "Landmarks": 0.02275,
+    "Objects": 0.043
+   },
+   "counts": {
+    "DetailObjects": 5,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 3
+   },
+   "load": 150.5564,
+   "name": "dead/frozendeadweirdobjects",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.001,
+    "DistantObjects": 0.00011,
+    "Landmarks": 0,
+    "Objects": 0.0001
+   },
+   "counts": {
+    "DetailObjects": 1,
+    "DistantObjects": 1,
+    "Landmarks": 0,
+    "Objects": 1
+   },
+   "load": 1.452,
+   "name": "desolate/desolatevfxobjectsfull",
+   "scale_gap": 5.33
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.35370000000000007,
+    "DistantObjects": 0,
+    "Landmarks": 0.008100000000000001,
+    "Objects": 0.0335
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 5
+   },
+   "load": 441.3653000000001,
+   "name": "floral/floralobjectsgrass",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.4244,
+    "DistantObjects": 0,
+    "Landmarks": 0.006,
+    "Objects": 0.012
+   },
+   "counts": {
+    "DetailObjects": 12,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 4
+   },
+   "load": 477.2127,
+   "name": "frozen/frozenalienobjects",
+   "scale_gap": 2.52
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.135496,
+    "DistantObjects": 0.005,
+    "Landmarks": 0,
+    "Objects": 0.019035
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 2,
+    "Landmarks": 0,
+    "Objects": 10
+   },
+   "load": 106.26280700000001,
+   "name": "frozen/frozenbigpropsobjectsfull",
+   "scale_gap": 3.07
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.36808,
+    "DistantObjects": 0,
+    "Landmarks": 0.03564,
+    "Objects": 0.00372
+   },
+   "counts": {
+    "DetailObjects": 17,
+    "DistantObjects": 0,
+    "Landmarks": 8,
+    "Objects": 2
+   },
+   "load": 854.9802599999999,
+   "name": "frozen/frozenhqobjectsmid",
+   "scale_gap": 1.38
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.36808,
+    "DistantObjects": 0.00086401,
+    "Landmarks": 0,
+    "Objects": 0.0018
+   },
+   "counts": {
+    "DetailObjects": 17,
+    "DistantObjects": 11,
+    "Landmarks": 0,
+    "Objects": 1
+   },
+   "load": 369.42701522,
+   "name": "frozen/frozenislandsobjects",
+   "scale_gap": 2.43
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.07408000000000001,
+    "DistantObjects": 0,
+    "Landmarks": 0.0007800000000000001,
+    "Objects": 0.0050999999999999995
+   },
+   "counts": {
+    "DetailObjects": 15,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 4
+   },
+   "load": 31.694759999999995,
+   "name": "frozen/frozenobjectsdead",
+   "scale_gap": 3.17
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.7784625000000001,
+    "DistantObjects": 0,
+    "Landmarks": 0.040795000000000005,
+    "Objects": 0.00362
+   },
+   "counts": {
+    "DetailObjects": 35,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 5
+   },
+   "load": 524.3265225,
+   "name": "frozen/frozenobjectsfull",
+   "scale_gap": 1.76
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.74881,
+    "DistantObjects": 0,
+    "Landmarks": 0.018770000000000002,
+    "Objects": 0.00228
+   },
+   "counts": {
+    "DetailObjects": 29,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 2
+   },
+   "load": 282.3991000000001,
+   "name": "frozen/frozenobjectslow",
+   "scale_gap": 3.17
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.63186,
+    "DistantObjects": 0,
+    "Landmarks": 0.03501,
+    "Objects": 0.00352
+   },
+   "counts": {
+    "DetailObjects": 27,
+    "DistantObjects": 0,
+    "Landmarks": 7,
+    "Objects": 2
+   },
+   "load": 322.2766,
+   "name": "frozen/frozenobjectsmid",
+   "scale_gap": 1.48
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.6224,
+    "DistantObjects": 0,
+    "Landmarks": 0.006,
+    "Objects": 0.003
+   },
+   "counts": {
+    "DetailObjects": 14,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 1
+   },
+   "load": 267.0467,
+   "name": "frozen/frozenpillarobjects",
+   "scale_gap": 4.4
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.1285,
+    "DistantObjects": 0,
+    "Landmarks": 0.022,
+    "Objects": 0.044199999999999996
+   },
+   "counts": {
+    "DetailObjects": 9,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 4
+   },
+   "load": 196.44070000000005,
+   "name": "frozen/frozenrockyobjects",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.1008,
+    "DistantObjects": 0,
+    "Landmarks": 0.02275,
+    "Objects": 0.044199999999999996
+   },
+   "counts": {
+    "DetailObjects": 9,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 4
+   },
+   "load": 193.03670000000002,
+   "name": "frozen/frozenrockyweirdobjects",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.36808,
+    "DistantObjects": 0.0025,
+    "Landmarks": 0.032304,
+    "Objects": 0.00749
+   },
+   "counts": {
+    "DetailObjects": 17,
+    "DistantObjects": 1,
+    "Landmarks": 9,
+    "Objects": 11
+   },
+   "load": 978.1092179999999,
+   "name": "frozen/frozenruinsobjects",
+   "scale_gap": 1.27
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0933,
+    "DistantObjects": 7.001e-05,
+    "Landmarks": 0.003,
+    "Objects": 0.14940000000000003
+   },
+   "counts": {
+    "DetailObjects": 7,
+    "DistantObjects": 2,
+    "Landmarks": 2,
+    "Objects": 8
+   },
+   "load": 475.76679398000005,
+   "name": "gasgiants/gasgiantstandardobjects",
+   "scale_gap": 4.26
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.7541559999999999,
+    "DistantObjects": 0.018430000000000002,
+    "Landmarks": 0.006,
+    "Objects": 0.020185
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 4,
+    "Landmarks": 1,
+    "Objects": 9
+   },
+   "load": 510.772955,
+   "name": "hugeprops/hugelush/hugelushobjectsfull",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.779596,
+    "DistantObjects": 0.011750000000000002,
+    "Landmarks": 0,
+    "Objects": 0.019035
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 2,
+    "Landmarks": 0,
+    "Objects": 10
+   },
+   "load": 359.514607,
+   "name": "hugeprops/hugering/hugeringobjectsfull",
+   "scale_gap": 1.13
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.135496,
+    "DistantObjects": 0.005,
+    "Landmarks": 0,
+    "Objects": 0.019035
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 2,
+    "Landmarks": 0,
+    "Objects": 10
+   },
+   "load": 106.26280700000001,
+   "name": "hugeprops/hugerock/hugerockobjectsfull",
+   "scale_gap": 3.07
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.255496,
+    "DistantObjects": 0.0106,
+    "Landmarks": 0.008050000000000002,
+    "Objects": 0.019035
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 2,
+    "Landmarks": 1,
+    "Objects": 10
+   },
+   "load": 176.754057,
+   "name": "hugeprops/hugescorched/hugescorchobjectsfull",
+   "scale_gap": 4.58
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.15959600000000002,
+    "DistantObjects": 0.0086,
+    "Landmarks": 0,
+    "Objects": 0.019035
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 2,
+    "Landmarks": 0,
+    "Objects": 10
+   },
+   "load": 117.97020700000002,
+   "name": "hugeprops/hugetoxic/hugetoxicobjectsfull",
+   "scale_gap": 8.33
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.345496,
+    "DistantObjects": 0.007299999999999999,
+    "Landmarks": 0,
+    "Objects": 0.019035
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 2,
+    "Landmarks": 0,
+    "Objects": 10
+   },
+   "load": 189.558807,
+   "name": "hugeprops/hugeuwplant/hugeuwplantobjects",
+   "scale_gap": 3.49
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.4245,
+    "DistantObjects": 0.0275,
+    "Landmarks": 0.014141,
+    "Objects": 0.02396
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 2,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 716.548524,
+   "name": "irradiated/irradiatedobjectsfull",
+   "scale_gap": 1.83
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.4245,
+    "DistantObjects": 0.021849999999999998,
+    "Landmarks": 0.016541,
+    "Objects": 0.02396
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 2,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 878.93168,
+   "name": "irradiated/irradremix/irradremixobjectsfull",
+   "scale_gap": 1.83
+  },
+  {
+   "amounts": {
+    "DetailObjects": 1.0525,
+    "DistantObjects": 0.02125,
+    "Landmarks": 0.014141,
+    "Objects": 0.030959999999999998
+   },
+   "counts": {
+    "DetailObjects": 8,
+    "DistantObjects": 2,
+    "Landmarks": 4,
+    "Objects": 6
+   },
+   "load": 775.2993570000001,
+   "name": "jungle/jungleobjectsfull",
+   "scale_gap": 1.87
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.43485,
+    "DistantObjects": 0.0006250100000000001,
+    "Landmarks": 0,
+    "Objects": 0.01501
+   },
+   "counts": {
+    "DetailObjects": 15,
+    "DistantObjects": 8,
+    "Landmarks": 0,
+    "Objects": 8
+   },
+   "load": 183.80547722000003,
+   "name": "lava/lavaislandsobjectsfull",
+   "scale_gap": 5.64
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.43485,
+    "DistantObjects": 0.00035,
+    "Landmarks": 0.02305,
+    "Objects": 0.01501
+   },
+   "counts": {
+    "DetailObjects": 15,
+    "DistantObjects": 2,
+    "Landmarks": 10,
+    "Objects": 8
+   },
+   "load": 561.5567400000002,
+   "name": "lava/lavaobjectsfull",
+   "scale_gap": 2.41
+  },
+  {
+   "amounts": {
+    "DetailObjects": 1.00444,
+    "DistantObjects": 0.018430000000000002,
+    "Landmarks": 0.006,
+    "Objects": 0.020215
+   },
+   "counts": {
+    "DetailObjects": 25,
+    "DistantObjects": 4,
+    "Landmarks": 1,
+    "Objects": 9
+   },
+   "load": 670.9211750000002,
+   "name": "lush/lushbigpropsobjectsfull",
+   "scale_gap": 1.11
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.78125,
+    "DistantObjects": 0,
+    "Landmarks": 0.01489,
+    "Objects": 0.01214
+   },
+   "counts": {
+    "DetailObjects": 12,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 477.48478,
+   "name": "lush/lushbubbleobjects",
+   "scale_gap": 1.3
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.7672899999999999,
+    "DistantObjects": 0,
+    "Landmarks": 0.018430000000000002,
+    "Objects": 0.022775
+   },
+   "counts": {
+    "DetailObjects": 25,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 9
+   },
+   "load": 416.3438050000001,
+   "name": "lush/lushhqobjectsfull",
+   "scale_gap": 1.3
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.857488,
+    "DistantObjects": 0,
+    "Landmarks": 0.019090000000000003,
+    "Objects": 0.022775
+   },
+   "counts": {
+    "DetailObjects": 25,
+    "DistantObjects": 0,
+    "Landmarks": 5,
+    "Objects": 9
+   },
+   "load": 567.396815,
+   "name": "lush/lushhqtentacleobjectsfull",
+   "scale_gap": 1.56
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.7807379999999999,
+    "DistantObjects": 0,
+    "Landmarks": 0.01892,
+    "Objects": 0.02908
+   },
+   "counts": {
+    "DetailObjects": 14,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 8
+   },
+   "load": 896.3988000000002,
+   "name": "lush/lushinfestedobjects",
+   "scale_gap": 1.17
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.07648,
+    "DistantObjects": 0,
+    "Landmarks": 0.0007800000000000001,
+    "Objects": 0.0027
+   },
+   "counts": {
+    "DetailObjects": 16,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 3
+   },
+   "load": 32.137139999999995,
+   "name": "lush/lushobjectsdead",
+   "scale_gap": 2.55
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.93821,
+    "DistantObjects": 0,
+    "Landmarks": 0.017635,
+    "Objects": 0.020215
+   },
+   "counts": {
+    "DetailObjects": 25,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 9
+   },
+   "load": 600.394955,
+   "name": "lush/lushobjectsfull",
+   "scale_gap": 1.25
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.7873359999999999,
+    "DistantObjects": 0,
+    "Landmarks": 0.0165,
+    "Objects": 0.025830000000000002
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 0,
+    "Landmarks": 1,
+    "Objects": 9
+   },
+   "load": 457.53730199999995,
+   "name": "lush/lushobjectslow",
+   "scale_gap": 1.04
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.779596,
+    "DistantObjects": 0,
+    "Landmarks": 0.01147,
+    "Objects": 0.019035
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 10
+   },
+   "load": 415.317947,
+   "name": "lush/lushobjectsmid",
+   "scale_gap": 1.41
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.5690000000000001,
+    "DistantObjects": 0,
+    "Landmarks": 0.0129,
+    "Objects": 0.143
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 8
+   },
+   "load": 327.986,
+   "name": "lush/lushrockyobjects",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.5690000000000001,
+    "DistantObjects": 0,
+    "Landmarks": 0.0129,
+    "Objects": 0.143
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 8
+   },
+   "load": 335.72520000000003,
+   "name": "lush/lushrockyweirdobjects",
+   "scale_gap": 1.34
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.859938,
+    "DistantObjects": 0,
+    "Landmarks": 0.007300000000000001,
+    "Objects": 0.02255
+   },
+   "counts": {
+    "DetailObjects": 14,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 8
+   },
+   "load": 525.5971400000001,
+   "name": "lush/lushroomaobjects",
+   "scale_gap": 1.25
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.790238,
+    "DistantObjects": 0,
+    "Landmarks": 0.024,
+    "Objects": 0.01691
+   },
+   "counts": {
+    "DetailObjects": 14,
+    "DistantObjects": 0,
+    "Landmarks": 5,
+    "Objects": 9
+   },
+   "load": 723.3633799999999,
+   "name": "lush/lushroombobjects",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.7318899999999999,
+    "DistantObjects": 0.0025,
+    "Landmarks": 0.011394,
+    "Objects": 0.027145
+   },
+   "counts": {
+    "DetailObjects": 17,
+    "DistantObjects": 1,
+    "Landmarks": 6,
+    "Objects": 17
+   },
+   "load": 456.214123,
+   "name": "lush/lushruinsobjects",
+   "scale_gap": 1.3
+  },
+  {
+   "amounts": {
+    "DetailObjects": 1.0,
+    "DistantObjects": 0,
+    "Landmarks": 0.4,
+    "Objects": 0.9
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 9
+   },
+   "load": 4750.4,
+   "name": "lush/lushultraobjects",
+   "scale_gap": 1.85
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.4245,
+    "DistantObjects": 0.0275,
+    "Landmarks": 0.014141,
+    "Objects": 0.02396
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 2,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 705.572004,
+   "name": "noxious/noxiousobjectsfull",
+   "scale_gap": 1.83
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.4245,
+    "DistantObjects": 0.0146,
+    "Landmarks": 0.014141,
+    "Objects": 0.02396
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 2,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 686.349604,
+   "name": "noxious/noxremix/noxremixobjectsfull",
+   "scale_gap": 1.83
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0,
+    "DistantObjects": 0,
+    "Landmarks": 0.013000000000000001,
+    "Objects": 0.03
+   },
+   "counts": {
+    "DetailObjects": 0,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 1
+   },
+   "load": 550.8723,
+   "name": "objects/rare/procsalvage",
+   "scale_gap": 2.29
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.18556,
+    "DistantObjects": 0,
+    "Landmarks": 0.0027,
+    "Objects": 0.0231225
+   },
+   "counts": {
+    "DetailObjects": 13,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 12
+   },
+   "load": 312.33236000000005,
+   "name": "radioactive/radioactivealienobjects",
+   "scale_gap": 2.13
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.33106,
+    "DistantObjects": 0,
+    "Landmarks": 0.006,
+    "Objects": 0.0179225
+   },
+   "counts": {
+    "DetailObjects": 13,
+    "DistantObjects": 0,
+    "Landmarks": 5,
+    "Objects": 12
+   },
+   "load": 516.3387099999999,
+   "name": "radioactive/radioactiveglowobjects",
+   "scale_gap": 1.47
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.42966,
+    "DistantObjects": 0.00086401,
+    "Landmarks": 0,
+    "Objects": 0.0623625
+   },
+   "counts": {
+    "DetailObjects": 23,
+    "DistantObjects": 11,
+    "Landmarks": 0,
+    "Objects": 17
+   },
+   "load": 357.60549522,
+   "name": "radioactive/radioactiveislandsobjects",
+   "scale_gap": 1.47
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.36956,
+    "DistantObjects": 0,
+    "Landmarks": 0.0216,
+    "Objects": 0.05249
+   },
+   "counts": {
+    "DetailObjects": 16,
+    "DistantObjects": 0,
+    "Landmarks": 5,
+    "Objects": 19
+   },
+   "load": 20.122400000000003,
+   "name": "radioactive/radioactiveobjectsdead",
+   "scale_gap": 1.47
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.42966,
+    "DistantObjects": 0,
+    "Landmarks": 0.01884,
+    "Objects": 0.0623625
+   },
+   "counts": {
+    "DetailObjects": 23,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 17
+   },
+   "load": 365.21747,
+   "name": "radioactive/radioactiveobjectsfull",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.42955,
+    "DistantObjects": 0,
+    "Landmarks": 0.00739,
+    "Objects": 0.028649
+   },
+   "counts": {
+    "DetailObjects": 16,
+    "DistantObjects": 0,
+    "Landmarks": 5,
+    "Objects": 16
+   },
+   "load": 267.61044999999996,
+   "name": "radioactive/radioactiveobjectslow",
+   "scale_gap": 1.59
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.27142,
+    "DistantObjects": 0,
+    "Landmarks": 0.01025,
+    "Objects": 0.01646
+   },
+   "counts": {
+    "DetailObjects": 17,
+    "DistantObjects": 0,
+    "Landmarks": 6,
+    "Objects": 9
+   },
+   "load": 103.44402,
+   "name": "radioactive/radioactiveobjectsmid",
+   "scale_gap": 2.03
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.42966,
+    "DistantObjects": 0.0036,
+    "Landmarks": 0.019133999999999998,
+    "Objects": 0.0680625
+   },
+   "counts": {
+    "DetailObjects": 23,
+    "DistantObjects": 1,
+    "Landmarks": 6,
+    "Objects": 27
+   },
+   "load": 442.640148,
+   "name": "radioactive/radioactiveruinsobjects",
+   "scale_gap": 1.11
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.20569600000000002,
+    "DistantObjects": 0.007299999999999999,
+    "Landmarks": 0,
+    "Objects": 0.020795
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 2,
+    "Landmarks": 0,
+    "Objects": 10
+   },
+   "load": 101.184022,
+   "name": "radioactive/radiobigpropsobjects",
+   "scale_gap": 3.49
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.429,
+    "DistantObjects": 0,
+    "Landmarks": 0.011600000000000001,
+    "Objects": 0.014
+   },
+   "counts": {
+    "DetailObjects": 14,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 321.715,
+   "name": "radioactive/radiospikecrystalsobjects",
+   "scale_gap": 1.51
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.303,
+    "DistantObjects": 0,
+    "Landmarks": 0.01085,
+    "Objects": 0.0161
+   },
+   "counts": {
+    "DetailObjects": 14,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 324.41355000000004,
+   "name": "radioactive/radiospikepotatoobjects",
+   "scale_gap": 1.15
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.28265999999999997,
+    "DistantObjects": 0.00086401,
+    "Landmarks": 0.006,
+    "Objects": 0.0235
+   },
+   "counts": {
+    "DetailObjects": 4,
+    "DistantObjects": 11,
+    "Landmarks": 2,
+    "Objects": 5
+   },
+   "load": 183.02469522,
+   "name": "rocky/rockobjectsfull",
+   "scale_gap": 1.47
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.255496,
+    "DistantObjects": 0.0106,
+    "Landmarks": 0.008050000000000002,
+    "Objects": 0.019035
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 2,
+    "Landmarks": 1,
+    "Objects": 10
+   },
+   "load": 176.754057,
+   "name": "scorched/scorchbigpropsobjectsfull",
+   "scale_gap": 4.58
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0966,
+    "DistantObjects": 0,
+    "Landmarks": 0.00975,
+    "Objects": 0.02785
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 149.20700000000002,
+   "name": "scorched/scorchcoralobjects",
+   "scale_gap": 1.46
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.18556,
+    "DistantObjects": 0,
+    "Landmarks": 0.0041,
+    "Objects": 0.0247225
+   },
+   "counts": {
+    "DetailObjects": 13,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 12
+   },
+   "load": 541.9949599999999,
+   "name": "scorched/scorchedalienobjects",
+   "scale_gap": 1.71
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.12137,
+    "DistantObjects": 0,
+    "Landmarks": 0.0075,
+    "Objects": 0.0051
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 0,
+    "Landmarks": 1,
+    "Objects": 3
+   },
+   "load": 64.30112000000001,
+   "name": "scorched/scorchedobjectsdead",
+   "scale_gap": 1.77
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.56165,
+    "DistantObjects": 0,
+    "Landmarks": 0.01999,
+    "Objects": 0.01957
+   },
+   "counts": {
+    "DetailObjects": 18,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 7
+   },
+   "load": 265.73611000000005,
+   "name": "scorched/scorchedobjectsfull",
+   "scale_gap": 1.06
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.3621425,
+    "DistantObjects": 0,
+    "Landmarks": 0.016390000000000002,
+    "Objects": 0.013825
+   },
+   "counts": {
+    "DetailObjects": 16,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 8
+   },
+   "load": 179.14180000000002,
+   "name": "scorched/scorchedobjectslow",
+   "scale_gap": 1.77
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.33747,
+    "DistantObjects": 0,
+    "Landmarks": 0.0178,
+    "Objects": 0.01661
+   },
+   "counts": {
+    "DetailObjects": 22,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 9
+   },
+   "load": 164.78304000000003,
+   "name": "scorched/scorchedobjectsmid",
+   "scale_gap": 1.37
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.56165,
+    "DistantObjects": 0.0025,
+    "Landmarks": 0.020284000000000003,
+    "Objects": 0.02697
+   },
+   "counts": {
+    "DetailObjects": 18,
+    "DistantObjects": 1,
+    "Landmarks": 6,
+    "Objects": 17
+   },
+   "load": 354.19979800000004,
+   "name": "scorched/scorchedruinsobjects",
+   "scale_gap": 1.04
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.55945,
+    "DistantObjects": 0,
+    "Landmarks": 0.0092,
+    "Objects": 0.02257
+   },
+   "counts": {
+    "DetailObjects": 14,
+    "DistantObjects": 0,
+    "Landmarks": 5,
+    "Objects": 8
+   },
+   "load": 726.3031700000001,
+   "name": "scorched/scorchedshieldtreeobjects",
+   "scale_gap": 1.25
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0966,
+    "DistantObjects": 0,
+    "Landmarks": 0.012750000000000001,
+    "Objects": 0.02785
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 258.865,
+   "name": "scorched/scorchoceanobjectsa",
+   "scale_gap": 1.46
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0966,
+    "DistantObjects": 0,
+    "Landmarks": 0.012750000000000001,
+    "Objects": 0.02785
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 216.63150000000005,
+   "name": "scorched/scorchoceanobjectsb",
+   "scale_gap": 1.46
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0966,
+    "DistantObjects": 0,
+    "Landmarks": 0.011600000000000001,
+    "Objects": 0.02785
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 210.53090000000006,
+   "name": "scorched/scorchoceanobjectsc",
+   "scale_gap": 1.46
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.4245,
+    "DistantObjects": 0.0275,
+    "Landmarks": 0.014141,
+    "Objects": 0.02396
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 2,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 665.286564,
+   "name": "subzero/subzeroobjectsfull",
+   "scale_gap": 1.83
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.4245,
+    "DistantObjects": 0.022650000000000003,
+    "Landmarks": 0.014141,
+    "Objects": 0.02396
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 2,
+    "Landmarks": 4,
+    "Objects": 5
+   },
+   "load": 640.0469540000001,
+   "name": "subzero/subzremix/subzremixobjectsfull",
+   "scale_gap": 1.87
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.12047000000000001,
+    "DistantObjects": 0.00809501,
+    "Landmarks": 0,
+    "Objects": 0.010149
+   },
+   "counts": {
+    "DetailObjects": 11,
+    "DistantObjects": 9,
+    "Landmarks": 0,
+    "Objects": 7
+   },
+   "load": 302.0535222200001,
+   "name": "swamp/swampislandsobjectsfull",
+   "scale_gap": 2.53
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.12047000000000001,
+    "DistantObjects": 0.009040000000000001,
+    "Landmarks": 0.07184,
+    "Objects": 0.010149
+   },
+   "counts": {
+    "DetailObjects": 11,
+    "DistantObjects": 3,
+    "Landmarks": 9,
+    "Objects": 7
+   },
+   "load": 446.41770999999994,
+   "name": "swamp/swampobjectsfull",
+   "scale_gap": 1.83
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.8290959999999999,
+    "DistantObjects": 0.0086,
+    "Landmarks": 0,
+    "Objects": 0.019035
+   },
+   "counts": {
+    "DetailObjects": 10,
+    "DistantObjects": 2,
+    "Landmarks": 0,
+    "Objects": 10
+   },
+   "load": 103.46700700000002,
+   "name": "toxic/toxicbigpropsobjectsfull",
+   "scale_gap": 8.33
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.1492,
+    "DistantObjects": 0,
+    "Landmarks": 0.025500000000000002,
+    "Objects": 0.0571
+   },
+   "counts": {
+    "DetailObjects": 15,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 9
+   },
+   "load": 275.9334,
+   "name": "toxic/toxiceggsmoonobjects",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.1366,
+    "DistantObjects": 0,
+    "Landmarks": 0.0053,
+    "Objects": 0.0244
+   },
+   "counts": {
+    "DetailObjects": 15,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 9
+   },
+   "load": 401.9336000000001,
+   "name": "toxic/toxiceggsobjects",
+   "scale_gap": 1.25
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.34725,
+    "DistantObjects": 0,
+    "Landmarks": 0.0334,
+    "Objects": 0.031400000000000004
+   },
+   "counts": {
+    "DetailObjects": 16,
+    "DistantObjects": 0,
+    "Landmarks": 5,
+    "Objects": 7
+   },
+   "load": 1214.3476000000007,
+   "name": "toxic/toxicinfestedobjects",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.55182,
+    "DistantObjects": 0.00086401,
+    "Landmarks": 0,
+    "Objects": 0.059820000000000005
+   },
+   "counts": {
+    "DetailObjects": 25,
+    "DistantObjects": 11,
+    "Landmarks": 0,
+    "Objects": 15
+   },
+   "load": 280.82973522000003,
+   "name": "toxic/toxicislandsobjects",
+   "scale_gap": 1.47
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.07122,
+    "DistantObjects": 0,
+    "Landmarks": 0,
+    "Objects": 0.02562
+   },
+   "counts": {
+    "DetailObjects": 8,
+    "DistantObjects": 0,
+    "Landmarks": 0,
+    "Objects": 6
+   },
+   "load": 37.608380000000004,
+   "name": "toxic/toxicobjectsdead",
+   "scale_gap": 1.25
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.55182,
+    "DistantObjects": 0,
+    "Landmarks": 0.03203,
+    "Objects": 0.059820000000000005
+   },
+   "counts": {
+    "DetailObjects": 25,
+    "DistantObjects": 0,
+    "Landmarks": 5,
+    "Objects": 15
+   },
+   "load": 296.81449,
+   "name": "toxic/toxicobjectsfull",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.569885,
+    "DistantObjects": 0,
+    "Landmarks": 0.01608,
+    "Objects": 0.041940000000000005
+   },
+   "counts": {
+    "DetailObjects": 19,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 15
+   },
+   "load": 276.90144999999995,
+   "name": "toxic/toxicobjectslow",
+   "scale_gap": 1.45
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.2074925,
+    "DistantObjects": 0,
+    "Landmarks": 0.021130000000000003,
+    "Objects": 0.02752
+   },
+   "counts": {
+    "DetailObjects": 20,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 10
+   },
+   "load": 94.93709999999999,
+   "name": "toxic/toxicobjectsmid",
+   "scale_gap": 1.76
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.55182,
+    "DistantObjects": 0,
+    "Landmarks": 0.016520000000000003,
+    "Objects": 0.0313
+   },
+   "counts": {
+    "DetailObjects": 25,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 8
+   },
+   "load": 560.9710800000003,
+   "name": "toxic/toxicoceanobjectsa",
+   "scale_gap": 1.88
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.55182,
+    "DistantObjects": 0,
+    "Landmarks": 0.025,
+    "Objects": 0.03126
+   },
+   "counts": {
+    "DetailObjects": 25,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 8
+   },
+   "load": 589.1628000000001,
+   "name": "toxic/toxicoceanobjectsb",
+   "scale_gap": 2.14
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.55182,
+    "DistantObjects": 0,
+    "Landmarks": 0.025,
+    "Objects": 0.03126
+   },
+   "counts": {
+    "DetailObjects": 25,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 8
+   },
+   "load": 466.01779999999985,
+   "name": "toxic/toxicoceanobjectsc",
+   "scale_gap": 4.6
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.55182,
+    "DistantObjects": 0.0025,
+    "Landmarks": 0.032324,
+    "Objects": 0.06552000000000001
+   },
+   "counts": {
+    "DetailObjects": 25,
+    "DistantObjects": 1,
+    "Landmarks": 7,
+    "Objects": 25
+   },
+   "load": 360.55553799999996,
+   "name": "toxic/toxicruinsobjects",
+   "scale_gap": 1.17
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.41125,
+    "DistantObjects": 0,
+    "Landmarks": 0.0454,
+    "Objects": 0.033400000000000006
+   },
+   "counts": {
+    "DetailObjects": 17,
+    "DistantObjects": 0,
+    "Landmarks": 5,
+    "Objects": 7
+   },
+   "load": 497.22150000000005,
+   "name": "toxic/toxicsporesobjects",
+   "scale_gap": 2.18
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.458,
+    "DistantObjects": 0,
+    "Landmarks": 0.0045000000000000005,
+    "Objects": 0.0171
+   },
+   "counts": {
+    "DetailObjects": 13,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 7
+   },
+   "load": 294.5973,
+   "name": "toxic/toxictentaclesobjects",
+   "scale_gap": 1.4
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.021500000000000005,
+    "DistantObjects": 0,
+    "Landmarks": 0.003,
+    "Objects": 0.01775
+   },
+   "counts": {
+    "DetailObjects": 2,
+    "DistantObjects": 0,
+    "Landmarks": 1,
+    "Objects": 8
+   },
+   "load": 175.50340000000003,
+   "name": "weird/beamstone/beamsobjectsdead",
+   "scale_gap": 2.15
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0834,
+    "DistantObjects": 0,
+    "Landmarks": 0.010799999999999999,
+    "Objects": 0.03255
+   },
+   "counts": {
+    "DetailObjects": 5,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 6
+   },
+   "load": 235.58324999999994,
+   "name": "weird/bonespire/bonespireobjectsdead",
+   "scale_gap": 1.48
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.056,
+    "DistantObjects": 0,
+    "Landmarks": 0.00455,
+    "Objects": 0.00685
+   },
+   "counts": {
+    "DetailObjects": 4,
+    "DistantObjects": 0,
+    "Landmarks": 4,
+    "Objects": 4
+   },
+   "load": 263.75610000000006,
+   "name": "weird/contour/contourobjectsdead",
+   "scale_gap": 11.73
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0074,
+    "DistantObjects": 0,
+    "Landmarks": 0.004865,
+    "Objects": 0.0044
+   },
+   "counts": {
+    "DetailObjects": 3,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 3
+   },
+   "load": 102.79036,
+   "name": "weird/elbubble/elbubbleobjectsdead",
+   "scale_gap": 2.11
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.22719999999999999,
+    "DistantObjects": 0,
+    "Landmarks": 0.007,
+    "Objects": 0.0012499999999999998
+   },
+   "counts": {
+    "DetailObjects": 7,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 2
+   },
+   "load": 183.71,
+   "name": "weird/fractalcube/fractcubeobjectsdead",
+   "scale_gap": 5.09
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.2195,
+    "DistantObjects": 0,
+    "Landmarks": 0.003,
+    "Objects": 0.005450000000000001
+   },
+   "counts": {
+    "DetailObjects": 5,
+    "DistantObjects": 0,
+    "Landmarks": 1,
+    "Objects": 3
+   },
+   "load": 117.5596,
+   "name": "weird/hexagon/hexagonobjectsdead",
+   "scale_gap": 1.99
+  },
+  {
+   "amounts": {
+    "DetailObjects": 1.6,
+    "DistantObjects": 0,
+    "Landmarks": 0.30000000000000004,
+    "Objects": 0.7000000000000001
+   },
+   "counts": {
+    "DetailObjects": 16,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 7
+   },
+   "load": 6061.3,
+   "name": "weird/houdiniprops/houdinipropsobjects",
+   "scale_gap": 2.25
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.5631999999999999,
+    "DistantObjects": 0,
+    "Landmarks": 0.0314,
+    "Objects": 0.025885000000000002
+   },
+   "counts": {
+    "DetailObjects": 6,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 10
+   },
+   "load": 281.79848000000004,
+   "name": "weird/hydrogarden/hydrogardenobjectsdead",
+   "scale_gap": 1.59
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.062,
+    "DistantObjects": 0,
+    "Landmarks": 0.012,
+    "Objects": 0.04635
+   },
+   "counts": {
+    "DetailObjects": 3,
+    "DistantObjects": 0,
+    "Landmarks": 2,
+    "Objects": 4
+   },
+   "load": 250.0936,
+   "name": "weird/irrishells/irrishellsobjectsdead",
+   "scale_gap": 1.83
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.0344,
+    "DistantObjects": 0,
+    "Landmarks": 0.016,
+    "Objects": 0.019299999999999998
+   },
+   "counts": {
+    "DetailObjects": 3,
+    "DistantObjects": 0,
+    "Landmarks": 1,
+    "Objects": 5
+   },
+   "load": 372.7808,
+   "name": "weird/mstructures/mstructobjectsdead",
+   "scale_gap": 1.0
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.2239,
+    "DistantObjects": 0,
+    "Landmarks": 0.0448,
+    "Objects": 0.2455
+   },
+   "counts": {
+    "DetailObjects": 7,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 4
+   },
+   "load": 281.1823999999999,
+   "name": "weird/shards/shardsobjectsdead",
+   "scale_gap": 3.55
+  },
+  {
+   "amounts": {
+    "DetailObjects": 0.014879999999999999,
+    "DistantObjects": 0,
+    "Landmarks": 0.00653,
+    "Objects": 0.016
+   },
+   "counts": {
+    "DetailObjects": 4,
+    "DistantObjects": 0,
+    "Landmarks": 3,
+    "Objects": 5
+   },
+   "load": 778.15243,
+   "name": "weird/wirecells/wirecellsobjectsdead",
+   "scale_gap": 2.65
+  }
+ ],
+ "model_max": {
+  "MODELS/EFFECTS/ENV/BIOLUMINESCENTBITS": 0.001,
+  "MODELS/EFFECTS/ENV/BIOLUMINESCENTCLOUD": 0.001,
+  "MODELS/EFFECTS/ENV/BIOLUMINESCENTCREATURE": 0.001,
+  "MODELS/EFFECTS/ENV/BIOLUMINESCENTTENDRILS": 0.001,
+  "MODELS/EFFECTS/ENV/BIOLUMINESCENTTRAILS": 0.001,
+  "MODELS/EFFECTS/ENV/BURNTSMOKE": 0.001,
+  "MODELS/EFFECTS/ENV/DUSTGROUND": 0.001,
+  "MODELS/EFFECTS/ENV/DUSTPICKUP": 0.001,
+  "MODELS/EFFECTS/ENV/EMBERPICKUP": 0.003,
+  "MODELS/EFFECTS/ENV/FARDUST": 0.001,
+  "MODELS/EFFECTS/ENV/FIREFLIES": 0.001,
+  "MODELS/EFFECTS/ENV/GASGIANTDUSTGROUND": 0.001,
+  "MODELS/EFFECTS/ENV/GASGIANTDUSTPICKUP": 0.003,
+  "MODELS/EFFECTS/ENV/IRRADIATEDDUST": 0.003,
+  "MODELS/EFFECTS/ENV/IRRADIATEDGROUNDMIST": 0.001,
+  "MODELS/EFFECTS/ENV/LUSHFARMIST": 0.001,
+  "MODELS/EFFECTS/ENV/LUSHGROUNDMIST": 0.001,
+  "MODELS/EFFECTS/ENV/SHALLOWUNDERWATERBUBBLES": 0.003,
+  "MODELS/EFFECTS/ENV/SMOKEGROUND": 0.001,
+  "MODELS/EFFECTS/ENV/SNOWGROUNDMIST": 0.001,
+  "MODELS/EFFECTS/ENV/SNOWPICKUP": 0.003,
+  "MODELS/EFFECTS/ENV/TOXICFARMIST": 0.001,
+  "MODELS/EFFECTS/ENV/TOXICGROUNDMIST": 0.001,
+  "MODELS/EFFECTS/ENV/TOXICLOWGROUNDMIST": 0.003,
+  "MODELS/EFFECTS/ENV/UNDERWATERBUBBLES": 0.003,
+  "MODELS/EFFECTS/ENV/UNDERWATEREFFECTAREA": 0.0005,
+  "MODELS/EFFECTS/ENV/UNDERWATERLOWMIST": 0.003,
+  "MODELS/EFFECTS/ENV/UNDERWATERMIST": 0.001,
+  "MODELS/EFFECTS/HEAVYAIR/BUBBLES/BUBBLES": 0.005,
+  "MODELS/EFFECTS/HEAVYAIR/STONEFRAGMENTS/STONEFRAGMENTS": 0.01,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/CACTUS/HQFLOWERCACTUS": 0.025,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/CACTUS/HQFURRYCACTUS": 0.09,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/CORAL/LARGECORALSAND": 0.005,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/CORAL/MEDIUMCORALSAND": 0.01,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/FOLIAGE/BARRENGRASSLARGE": 0.6,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/FOLIAGE/BARRENGRASSPROC": 0.6,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/FOLIAGE/BARRENGRASSSMALL": 0.6,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/FOLIAGE/GROUNDFLOWER": 0.3,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/FOLIAGE/MEDIUMPLANT": 0.05,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/FOLIAGE/PEACOCKPLANT": 0.02,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/FOLIAGE/POOFBUSH": 0.5,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/FOLIAGE/YUKKA": 0.015,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/FOLIAGE/YUKKA02": 0.01,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/GROUNDREVEALROCK01": 0.01,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/LARGEARRANGEDROCK01": 0.013,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/LARGEARRANGEDROCK01NONGROUND": 0.013,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/LARGEARRANGEDROCK02": 0.01,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/LARGEHIVE": 0.01,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/LARGEHIVESINGLE": 0.002,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/MEDIUMBOULDER01": 0.03,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/MEDIUMBOULDER02": 0.5,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/MEDIUMHIVE": 0.03,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/SMALLBOULDER05": 0.5,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/SMALLROCK": 0.5,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/TREES/CACTUSMED": 0.01,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/TREES/CACTUSSML": 0.05,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/TREES/DRACAENA": 0.025,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/TREES/DRACAENACOLOURED": 0.02,
+  "MODELS/PLANETS/BIOMES/BARREN/HQ/TREES/PEACOCKTREE": 0.012,
+  "MODELS/PLANETS/BIOMES/BARREN/LARGEPROPS/LARGEFLAG": 0.0015,
+  "MODELS/PLANETS/BIOMES/BARREN/LARGEPROPS/SANDCOVEREDWEIRDPROP": 0.0025,
+  "MODELS/PLANETS/BIOMES/BARREN/PLANTS/FLUFFBUSH": 0.2,
+  "MODELS/PLANETS/BIOMES/BARREN/PLANTS/GROUNDFLOWER": 0.5,
+  "MODELS/PLANETS/BIOMES/BARREN/PLANTS/LARGECACTUS": 0.02,
+  "MODELS/PLANETS/BIOMES/BARREN/PLANTS/MEDIUMCACTUS": 0.1,
+  "MODELS/PLANETS/BIOMES/BARREN/PLANTS/SCRUBBUSH": 0.5,
+  "MODELS/PLANETS/BIOMES/BARREN/PLANTS/SCRUBGRASS": 0.99,
+  "MODELS/PLANETS/BIOMES/BARREN/PLANTS/SMALLCACTUS": 0.09,
+  "MODELS/PLANETS/BIOMES/BARREN/PLANTS/THINBUSHTREE": 0.014,
+  "MODELS/PLANETS/BIOMES/BARREN/PLANTS/VOLUMEBUSH": 0.5,
+  "MODELS/PLANETS/BIOMES/BARREN/ROCKS/LARGEROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/BARREN/ROCKS/MEDIUMROCK": 0.05,
+  "MODELS/PLANETS/BIOMES/BURNT/BURNTREMIX/BURNTREMIXTALLGRASS": 0.1,
+  "MODELS/PLANETS/BIOMES/BURNT/BURNTREMIX/HUGETREE": 0.12,
+  "MODELS/PLANETS/BIOMES/BURNT/BURNTREMIX/LARGEROCK": 0.032,
+  "MODELS/PLANETS/BIOMES/BURNT/BURNTREMIX/LARGETREE": 0.035,
+  "MODELS/PLANETS/BIOMES/BURNT/BURNTREMIX/MEDIUMPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/BURNT/BURNTREMIX/MEDIUMROCK": 0.016,
+  "MODELS/PLANETS/BIOMES/BURNT/BURNTREMIX/RARE": 0.0005,
+  "MODELS/PLANETS/BIOMES/BURNT/BURNTREMIX/SMALLROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/BURNT/BURNTREMIX/TINYROCKS": 0.07,
+  "MODELS/PLANETS/BIOMES/BURNT/DETAIL/BURNTTALLGRASS": 0.1,
+  "MODELS/PLANETS/BIOMES/BURNT/DETAIL/TINYROCKS": 0.07,
+  "MODELS/PLANETS/BIOMES/BURNT/HUGE/HUGETREE": 0.18,
+  "MODELS/PLANETS/BIOMES/BURNT/LARGE/LARGEPLANT": 0.01,
+  "MODELS/PLANETS/BIOMES/BURNT/LARGE/LARGEROCK": 0.032,
+  "MODELS/PLANETS/BIOMES/BURNT/LARGE/LARGETREE": 0.035,
+  "MODELS/PLANETS/BIOMES/BURNT/MEDIUM/MEDIUMPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/BURNT/MEDIUM/MEDIUMROCK": 0.016,
+  "MODELS/PLANETS/BIOMES/BURNT/RARE/RARELARGE": 0.01,
+  "MODELS/PLANETS/BIOMES/BURNT/SMALL/SMALLROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/CAVE/LARGEPROP/CAVEDRIPVFX": 0.03,
+  "MODELS/PLANETS/BIOMES/CAVE/LARGEPROP/LARGEBOULDER": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/LARGEPROP/LARGEFUNGHI": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/LARGEPROP/LARGEROCKFORMATION": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/LARGEPROP/STALACTITES": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/LARGEPROP/STALAGMITES": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/MEDIUMPROP/HANGINGPLANTS": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/MEDIUMPROP/MEDIUMGLOWPLANT": 0.001,
+  "MODELS/PLANETS/BIOMES/CAVE/MEDIUMPROP/MEDIUMPLANT": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/MEDIUMPROP/MEDIUMROCK": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/MEDIUMPROP/MEDIUMROCKPOOL": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/MEDIUMPROP/MEDIUMSTALAGTITES": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/MEDIUMPROP/MEDIUMTOXIC": 0.14,
+  "MODELS/PLANETS/BIOMES/CAVE/MEDIUMPROP/MEDIUMWALLSHROOM": 0.38,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPLANT/CEILINGPLANT": 0.4,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPLANT/SMALLCAVEBUSH": 0.14,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPROP/BLOBFRAGMENTS": 0.03,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPROP/NEWCROSSGRASS": 0.43,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPROP/SMALLCAVEBUSH": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPROP/SMALLCIELINGPLANT": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPROP/SMALLGLOWPLANT": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPROP/SMALLPLANT": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPROP/SMALLROCKS": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPROP/SMALLSHRUB": 0.5,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPROP/TINYCEILINGROCKS": 0.6,
+  "MODELS/PLANETS/BIOMES/CAVE/SMALLPROP/TINYROCKS": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/CRATE/CRATELAYOUTS": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/CRATE/UNDERGROUNDCRATE": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/DEBRIS/DEBRISLARGE_COMMON": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/HUTS/MOSSHUT": 0.002,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FOLIAGE/BEAMSTONE": 0.004,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FOLIAGE/BONECOLLECT": 0.003,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FOLIAGE/BUBBLECOLLECT": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FOLIAGE/CONTOURPOD": 0.0025,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FOLIAGE/ENGINEORB": 0.0005,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FOLIAGE/HYDROPOD": 0.001,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FOLIAGE/MEDGEOMETRIC": 0.0005,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FOLIAGE/SHARD": 0.035,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FOLIAGE/SHELLWHITE": 0.0035,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FOLIAGE/STARJOINT": 0.004,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FOLIAGE/WEIRDCUBE": 0.0028,
+  "MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/RUINPARTS/WORDSTONE": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/COOKING/ALOEFLESH": 0.002,
+  "MODELS/PLANETS/BIOMES/COMMON/COOKING/FIREBERRY": 0.002,
+  "MODELS/PLANETS/BIOMES/COMMON/COOKING/FROZENTUBERS": 0.002,
+  "MODELS/PLANETS/BIOMES/COMMON/COOKING/GRAHFRUIT": 0.002,
+  "MODELS/PLANETS/BIOMES/COMMON/COOKING/HEPTAWHEAT": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/COOKING/HEXABERRY": 0.002,
+  "MODELS/PLANETS/BIOMES/COMMON/COOKING/IMPULSEBEANS": 0.002,
+  "MODELS/PLANETS/BIOMES/COMMON/COOKING/JADEPEAS": 0.002,
+  "MODELS/PLANETS/BIOMES/COMMON/COOKING/PULPYROOTS": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/COOKING/SWEETROOT": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/LARGE/CRYSTAL_LARGE": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/LARGE/CRYSTAL_LARGE_CAVE": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/LARGE/CRYSTAL_LARGE_MOUNTAIN": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/LARGE/CRYSTAL_LARGE_UNDERWATER": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/MEDIUM/CRYSTAL_MEDIUM": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/MEDIUM/CRYSTAL_MEDIUM_CAVE": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/MEDIUM/CRYSTAL_MEDIUM_MOUNTAIN": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/MEDIUM/CRYSTAL_MEDIUM_UNDERWATER": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/SMALL/CRYSTAL_FRAGMENT": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/SMALL/CRYSTAL_FRAGMENT_CAVE": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/SMALL/CRYSTAL_FRAGMENT_MOUNTAIN": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/SMALL/CRYSTAL_FRAGMENT_UNDERWATER": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/SMALL/CRYSTAL_SMALL": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/SMALL/CRYSTAL_SMALL_CAVE": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/SMALL/CRYSTAL_SMALL_MOUNTAIN": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/CRYSTALS/SMALL/CRYSTAL_SMALL_UNDERWATER": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/FLOWERS/BUTTERCUP": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/FLOWERS/SCABIOUS": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/FLOWERS/YARROW": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/GRASS/BUBBLELUSHGRASS": 0.7,
+  "MODELS/PLANETS/BIOMES/COMMON/GRASS/GRASSVARIATION01": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/GRASS/LONGALTGRASS": 0.01,
+  "MODELS/PLANETS/BIOMES/COMMON/GRASS/NEWCROSSGRASS": 0.8,
+  "MODELS/PLANETS/BIOMES/COMMON/GRASS/NEWLUSHGRASS": 0.7,
+  "MODELS/PLANETS/BIOMES/COMMON/GRASS/NEWSCRUBGRASS": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/GRASS/TALLGRASSBILLBOARD": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVE/SPOREVENT": 0.001,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/BIOMESPECPLANTS/BARRENPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/BIOMESPECPLANTS/LUSHPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/BIOMESPECPLANTS/RADIOACTIVEPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/BIOMESPECPLANTS/SCORCHEDPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/BIOMESPECPLANTS/SNOWPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/BIOMESPECPLANTS/TOXICPLANT": 0.025,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/COMMODITYPLANT": 0.25,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMRADIOACTIVE": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMSCORCHED": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMSNOW": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMTOXIC": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FLOATINGPLANTS": 0.035,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FUELPLANT": 0.25,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/HAZARDPLANTSPIKEY": 0.001,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/PROXIMITYPLANT": 0.03,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/ROLLINGPLANT": 0.03,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/TECHPLANT": 0.002,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/TENTACLEPLANT": 0.001,
+  "MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/VENUSFLYTRAP": 0.001,
+  "MODELS/PLANETS/BIOMES/COMMON/PLANTS/FERN": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/PLANTS/FERNLARGE": 0.003,
+  "MODELS/PLANETS/BIOMES/COMMON/PLANTS/FERNLARGEALT": 0.05,
+  "MODELS/PLANETS/BIOMES/COMMON/PLANTS/FERNLIGHT": 0.07,
+  "MODELS/PLANETS/BIOMES/COMMON/PLANTS/LARGEPLANT": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/PLANTS/MEDIUMBUSH": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/PLANTS/MEDIUMPLANT": 0.08,
+  "MODELS/PLANETS/BIOMES/COMMON/PLANTS/SMALLFLOWERS": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/PLANTS/SMALLPLANT": 0.07,
+  "MODELS/PLANETS/BIOMES/COMMON/PLANTS/SPRIGBUSH": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/CAVE/EGGRESOURCE": 0.03,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/CAVE/METALCUBE": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/CRYSTALS/GEMCRYSTALS": 0.035,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/CRYSTALS/NPCROBOTCRYSTALS": 0.001,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/CRYSTALS/SEAGLASSCRYSTAL": 0.0025,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/CRYSTALS/SENTINELCRYSTAL": 0.00083,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/CRYSTALS/SENTINELCRYSTALDRONE": 0.00083,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/CRYSTALS/SENTINELCRYSTALDRONESMALL": 0.001,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/CRYSTALS/SENTINELCRYSTALSMALL": 0.005,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/CRYSTALS/STORMCRYSTALS": 0.03,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/CRYSTALS/UNDERGROUNDCRYSTALS": 0.12,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/FREQTEST/HAZCLUMP": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/FREQTEST/RARE1": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/CLAMSHELL": 0.04,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/CORRUPTDRONEPILLAR": 0.0005,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/CRYSTALALTAR": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/FIENDEGG": 0.005,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/FOSSIL_BODY": 0.007,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/FOSSIL_LIMBS": 0.007,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/FOSSIL_SKULL": 0.007,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/FOSSIL_TAIL": 0.007,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/GROUNDRESOURCE": 0.04,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/GROUNDWORM": 0.04,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/HAZARDSTEAM": 0.2,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/LITTLEWRECKS": 0.01,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/METALFORMATION": 0.035,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/RARE2": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/RARE3": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/ROBOTHEADS": 0.001,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/SCRAPHEAP": 0.0001,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/SPOREBAG": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/UNDERGROUNDLUMP": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/UNDERGROUNDPROP": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/GROUND/UNDERGROUNDSWARM": 0.007,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/INAIR/FLOATINGGASBAGS": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/UNDERWATER/METALSPHERE": 0.001,
+  "MODELS/PLANETS/BIOMES/COMMON/RARERESOURCE/UNDERWATER/SEAURCHIN": 0.03,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/GRAVELPATCHSHINY": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/GRAVELPATCHSHINYNOCOL": 0.03,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/LARGE/LARGEROCK": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/LARGE/PROCSHAPE1": 0.05,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/MEDIUM/MEDIUMROCK": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SMALL/FRAGMENTS": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SMALL/SMALLROCK": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SMALL/SMALLSHARP02": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SMALL/TINYSLATE01": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SURFACEBLEND/GRAVELPATCHMOSSBLEND": 0.5,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SURFACEBLEND/GRAVELPATCHSANDBLEND": 0.1,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SURFACEBLEND/GRAVELPATCHSNOWBLEND": 0.12,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SURFACEBLEND/LARGEMOSSBLENDROCK": 0.1,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SURFACEBLEND/LARGESANDBLENDROCK": 0.075,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SURFACEBLEND/LARGESNOWBLENDROCK": 0.075,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SURFACEBLEND/MEDIUMMOSSBLENDROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SURFACEBLEND/MEDIUMSANDBLENDROCK": 0.065,
+  "MODELS/PLANETS/BIOMES/COMMON/ROCKS/SURFACEBLEND/MEDIUMSNOWBLENDROCK": 0.065,
+  "MODELS/PLANETS/BIOMES/DESOLATE/DETAIL/DESOLATETALLGRASS": 0.1,
+  "MODELS/PLANETS/BIOMES/DESOLATE/DETAIL/TINYPLANTS": 0.07,
+  "MODELS/PLANETS/BIOMES/DESOLATE/DETAIL/TINYROCKS": 0.07,
+  "MODELS/PLANETS/BIOMES/DESOLATE/HUGE/HUGETREE": 0.15,
+  "MODELS/PLANETS/BIOMES/DESOLATE/LARGE/LARGEPLANT": 0.001,
+  "MODELS/PLANETS/BIOMES/DESOLATE/LARGE/LARGEROCK": 0.032,
+  "MODELS/PLANETS/BIOMES/DESOLATE/LARGE/LARGETREE": 0.035,
+  "MODELS/PLANETS/BIOMES/DESOLATE/MEDIUM/MEDIUMPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/DESOLATE/MEDIUM/MEDIUMROCK": 0.016,
+  "MODELS/PLANETS/BIOMES/DESOLATE/RARE/RARELARGE": 0.0005,
+  "MODELS/PLANETS/BIOMES/DESOLATE/SMALL/SMALLPLANT": 0.02,
+  "MODELS/PLANETS/BIOMES/DESOLATE/SMALL/SMALLROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/FLORAL/LARGEPLANT/FLORALTREE01": 0.025,
+  "MODELS/PLANETS/BIOMES/FLORAL/MEDIUMPLANT/FLYINGFERN": 0.01,
+  "MODELS/PLANETS/BIOMES/FLORAL/MEDIUMPLANT/FOXGLOVE": 0.04,
+  "MODELS/PLANETS/BIOMES/FLORAL/SMALLPLANT/FLORALPLANTSMALL": 0.02,
+  "MODELS/PLANETS/BIOMES/FLORAL/SMALLPLANT/FLORALPLANTSMALL02": 0.018,
+  "MODELS/PLANETS/BIOMES/FLORAL/SMALLPLANT/FOXGLOVEBUDS": 0.05,
+  "MODELS/PLANETS/BIOMES/FROZEN/LARGEPROPS/LARGEROCKS": 0.008,
+  "MODELS/PLANETS/BIOMES/FROZEN/LARGEPROPS/LARGETREE": 0.06,
+  "MODELS/PLANETS/BIOMES/FROZEN/LARGEPROPS/LARGETREEBARE": 0.16,
+  "MODELS/PLANETS/BIOMES/FROZEN/LARGEPROPS/SNOWCOVEREDWEIRDPROP": 0.0025,
+  "MODELS/PLANETS/BIOMES/FROZEN/MEDIUMPROPS/MEDIUMPLANT": 0.1,
+  "MODELS/PLANETS/BIOMES/FROZEN/MEDIUMPROPS/MEDIUMROCK": 0.0125,
+  "MODELS/PLANETS/BIOMES/FROZEN/SMALLPROPS/SMALLPLANT": 0.09,
+  "MODELS/PLANETS/BIOMES/FROZEN/SMALLPROPS/SMALLROCKS": 0.03,
+  "MODELS/PLANETS/BIOMES/FROZEN/SMALLPROPS/SMALLROCKSSHARDS": 0.03,
+  "MODELS/PLANETS/BIOMES/FROZEN/SMALLPROPS/SNOWFRAGMENTS": 0.012,
+  "MODELS/PLANETS/BIOMES/FROZENPILLARS/LARGEPILLAR": 0.5,
+  "MODELS/PLANETS/BIOMES/FROZENPILLARS/MEDIUMPILLAR": 0.015,
+  "MODELS/PLANETS/BIOMES/FROZENPILLARS/SMALLPILLARSTUMP": 0.015,
+  "MODELS/PLANETS/BIOMES/GAS/CLOUDVERTCOLOUR": 0.6,
+  "MODELS/PLANETS/BIOMES/GAS/CRASHEDSHIPS_PROC": 1.0,
+  "MODELS/PLANETS/BIOMES/GAS/CRATER_LIQUID": 0.25,
+  "MODELS/PLANETS/BIOMES/GAS/CRATER_SMALL": 0.5,
+  "MODELS/PLANETS/BIOMES/GAS/FLOATING_PUSHROCK": 0.01,
+  "MODELS/PLANETS/BIOMES/GAS/GRAVELPATCHBLEND": 0.07,
+  "MODELS/PLANETS/BIOMES/GAS/GROUNDCRYSTALLARGE": 0.005,
+  "MODELS/PLANETS/BIOMES/GAS/GROUNDCRYSTALS": 0.07,
+  "MODELS/PLANETS/BIOMES/GAS/LARGECRYSTALBLENDROCK": 0.075,
+  "MODELS/PLANETS/BIOMES/GAS/LIGHTNINGCLOUD": 0.1,
+  "MODELS/PLANETS/BIOMES/GAS/MEDIUMSTEAMER": 0.01,
+  "MODELS/PLANETS/BIOMES/GAS/SKYROCK": 0.2,
+  "MODELS/PLANETS/BIOMES/GAS/SMALLROCKFLOATING": 0.5,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/FOLIAGE/FROZENBUSHYGRASS": 0.8,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/FOLIAGE/FROZENGRASSLARGE": 0.6,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/FOLIAGE/LARGETREEBARE": 0.13,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/LARGEPROPS/LARGEICEROCK_1": 0.007,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/LARGEPROPS/LARGEROCKSTACK_1": 0.008,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/LARGEPROPS/LARGEROCK_1": 0.007,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/MEDIUMPROPS/MEDIUMROCKS": 0.018,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/SMALLPROPS/ROCKSCREE": 0.012,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/SMALLPROPS/SMALLROCK": 0.024,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/SMALLPROPS/SMALLROCKCLUMPS": 0.03,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/SMALLPROPS/SMALLSNOWCLUMPS": 0.02,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/SMALLPROPS/SNOWCLUMP": 0.03,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/TREES/HEROPINE": 0.001,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/TREES/SKINNYPINE": 0.06,
+  "MODELS/PLANETS/BIOMES/HQFROZEN/TREES/TALLPINE": 0.029,
+  "MODELS/PLANETS/BIOMES/HQLUSH/HQTREES/HQTREEREF": 0.5,
+  "MODELS/PLANETS/BIOMES/HQLUSH/HQTREES/PARTS/HQTREE10": 0.025,
+  "MODELS/PLANETS/BIOMES/HQLUSH/HQTREES/PARTS/HQTREE17": 0.006,
+  "MODELS/PLANETS/BIOMES/HQLUSH/HQTREES/PARTS/HQTREE21": 0.02,
+  "MODELS/PLANETS/BIOMES/HQLUSH/HQTREES/PARTS/HQTREE63": 0.004,
+  "MODELS/PLANETS/BIOMES/HQLUSH/LARGEPROPS/MOSSCOVEREDWEIRDPROP": 0.002,
+  "MODELS/PLANETS/BIOMES/HQLUSH/LARGEPROPS/MOUNTAINROCK_1": 0.5,
+  "MODELS/PLANETS/BIOMES/HQLUSH/MEDIUMPROPS/MEDIUMBOULDER01": 0.5,
+  "MODELS/PLANETS/BIOMES/HQLUSH/MEDIUMPROPS/MEDIUMBOULDER02": 0.5,
+  "MODELS/PLANETS/BIOMES/HQLUSH/SMALLPROPS/SMALLBOULDER": 0.5,
+  "MODELS/PLANETS/BIOMES/HQLUSH/SMALLPROPS/SMALLROCK": 0.5,
+  "MODELS/PLANETS/BIOMES/HQLUSHULTRA/DECORATIVEFERN": 0.5,
+  "MODELS/PLANETS/BIOMES/HQLUSHULTRA/DECORATIVEGRAVELPATCH": 0.15,
+  "MODELS/PLANETS/BIOMES/HQLUSHULTRA/DECORATIVESMALLFLOWERS": 0.5,
+  "MODELS/PLANETS/BIOMES/HUGEPROPS/HUGERING/HUGERINGTREE": 0.055,
+  "MODELS/PLANETS/BIOMES/HUGEPROPS/HUGERING/HUGEROCKRING": 0.5,
+  "MODELS/PLANETS/BIOMES/HUGEPROPS/HUGEROCK/HUGEPLATFORMROCK": 0.055,
+  "MODELS/PLANETS/BIOMES/HUGEPROPS/HUGEROCK/HUGESPIKEROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/HUGEPROPS/HUGESCORCHED/HUGESPIRE": 0.04,
+  "MODELS/PLANETS/BIOMES/HUGEPROPS/HUGETOXIC/HUGEFUNGUS": 0.03,
+  "MODELS/PLANETS/BIOMES/HUGEPROPS/HUGETOXIC/HUGETENDRIL": 0.02,
+  "MODELS/PLANETS/BIOMES/HUGEPROPS/HUGEUW/HUGESTRANDS": 0.02,
+  "MODELS/PLANETS/BIOMES/HUGEPROPS/HUGEUW/HUGESWIRLPLANT": 0.022,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/DETAIL/IRRADIATEDTALLGRASS": 0.1,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/DETAIL/TINYROCKS": 0.07,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/HUGE/HUGETREE": 0.18,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/LARGE/LARGEPLANT": 0.001,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/LARGE/LARGEROCK": 0.032,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/LARGE/LARGETREE": 0.035,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/MEDIUM/MEDIUMPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/MEDIUM/MEDIUMROCK": 0.016,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/RARE/RARELARGE": 0.01,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/REMIX/HUGETREE": 0.12,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/REMIX/LARGEROCK": 0.032,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/REMIX/MEDIUMPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/REMIX/MEDIUMROCK": 0.016,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/REMIX/SMALLROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/REMIX/TINYROCKS": 0.07,
+  "MODELS/PLANETS/BIOMES/IRRADIATED/SMALL/SMALLROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/JUNGLE/DETAIL/JUNGLETALLGRASS": 0.1,
+  "MODELS/PLANETS/BIOMES/JUNGLE/DETAIL/TINYPLANTS": 0.07,
+  "MODELS/PLANETS/BIOMES/JUNGLE/DETAIL/TINYROCKS": 0.07,
+  "MODELS/PLANETS/BIOMES/JUNGLE/HUGE/HUGETREE": 0.15,
+  "MODELS/PLANETS/BIOMES/JUNGLE/LARGE/LARGEPLANT": 0.001,
+  "MODELS/PLANETS/BIOMES/JUNGLE/LARGE/LARGEROCK": 0.032,
+  "MODELS/PLANETS/BIOMES/JUNGLE/LARGE/LARGETREE": 0.035,
+  "MODELS/PLANETS/BIOMES/JUNGLE/MEDIUM/MEDIUMPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/JUNGLE/MEDIUM/MEDIUMROCK": 0.016,
+  "MODELS/PLANETS/BIOMES/JUNGLE/RARE/RARELARGE": 0.0005,
+  "MODELS/PLANETS/BIOMES/JUNGLE/SMALL/SMALLPLANT": 0.02,
+  "MODELS/PLANETS/BIOMES/JUNGLE/SMALL/SMALLROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/LAVA/LARGEPROPS/DEADTREE": 0.029,
+  "MODELS/PLANETS/BIOMES/LAVA/LARGEPROPS/DEADTREEFLAMING": 0.001,
+  "MODELS/PLANETS/BIOMES/LAVA/LARGEPROPS/LARGESHARDINACTIVE01": 0.017,
+  "MODELS/PLANETS/BIOMES/LAVA/LARGEPROPS/LARGESHARDINACTIVE02": 0.001,
+  "MODELS/PLANETS/BIOMES/LAVA/LARGEPROPS/LARGEVOLCANO": 0.0002,
+  "MODELS/PLANETS/BIOMES/LAVA/MEDIUMPROPS/COMET01": 0.0008,
+  "MODELS/PLANETS/BIOMES/LAVA/MEDIUMPROPS/MEDIUMDEADTREE01": 0.034,
+  "MODELS/PLANETS/BIOMES/LAVA/MEDIUMPROPS/MEDIUMVOLCANICROCKS": 0.0002,
+  "MODELS/PLANETS/BIOMES/LAVA/MEDIUMPROPS/MEDSHARDINACTIVE01": 0.003,
+  "MODELS/PLANETS/BIOMES/LAVA/SMALLPROPS/LAVACLUMP": 0.012,
+  "MODELS/PLANETS/BIOMES/LAVA/SMALLPROPS/LAVAGEMS": 0.015,
+  "MODELS/PLANETS/BIOMES/LAVA/SMALLPROPS/SMALLCOMET01": 0.003,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/ARRAYSHELLSAND": 0.025,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/ARRAYTWIST": 0.008,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/BIOTANK": 0.05,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/FLAMESPLINTER": 0.012,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/FROZENUMBRELLA": 0.015,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/LARGEEGG": 0.003,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/LARGEEGGHOLDER": 0.005,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/LARGESUMMEREGG": 0.01,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/LOWUMBRELLA": 0.015,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/SINGLESUMMER": 0.01,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/SINGLEUMBRELLA": 0.015,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/LARGE/SUMMERUMBRELLA": 0.007,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/MEDIUM/ARRAYSHELL": 0.002,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/MEDIUM/CURLYTENDRILS": 0.01,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/MEDIUM/FROZENSPIKE": 0.015,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/MEDIUM/HOTROCK": 0.007,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/MEDIUM/HOTROCKLIFTED": 0.007,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/MEDIUM/HOTTENDRILS": 0.09,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/MEDIUM/MEDIUMPLANT": 0.07,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/MEDIUM/SPINDLEEGG": 0.015,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/MEDIUM/SPINDLESUMMER": 0.075,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/MEDIUM/SUMMERSPIKE": 0.05,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/SMALL/GLOWGRASS": 0.3,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/SMALL/SMALLDETAILPLANT": 0.05,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/SMALL/SMALLERODEPLANT": 0.03,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/SMALL/SMALLPLANT": 0.007,
+  "MODELS/PLANETS/BIOMES/LIVINGSHIP/SMALL/SMALLTENDRIL": 0.055,
+  "MODELS/PLANETS/BIOMES/LUSHROOM/COLOURFANSHROOM": 0.01,
+  "MODELS/PLANETS/BIOMES/LUSHROOM/LARGEBLUESHROOM": 0.04,
+  "MODELS/PLANETS/BIOMES/LUSHROOM/LARGEBLUESHROOMSINGLE": 0.01,
+  "MODELS/PLANETS/BIOMES/LUSHROOM/LARGEFANSHROOM": 0.012,
+  "MODELS/PLANETS/BIOMES/LUSHROOM/LARGEFANSHROOMSINGLE": 0.01,
+  "MODELS/PLANETS/BIOMES/LUSHROOM/MEDIUMBLUESHROOM": 0.01,
+  "MODELS/PLANETS/BIOMES/LUSHROOM/MEDIUMSHROOM": 0.03,
+  "MODELS/PLANETS/BIOMES/LUSHROOM/SMALLBLUESHROOMS": 0.5,
+  "MODELS/PLANETS/BIOMES/LUSHROOM/SMALLSHROOMCLUSTER": 0.06,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/DETAIL/NOXIOUSGRASS": 1.0,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/DETAIL/NOXIOUSTALLGRASS": 0.1,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/DETAIL/TINYROCKS": 0.07,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/HUGE/HUGETREE": 0.18,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/LARGE/LARGEPLANT": 0.001,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/LARGE/LARGEROCK": 0.032,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/LARGE/LARGETREE": 0.035,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/MEDIUM/MEDIUMPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/MEDIUM/MEDIUMROCK": 0.016,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/NOXREMIX/HUGETREE": 0.12,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/NOXREMIX/MEDIUMPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/NOXREMIX/RARE": 0.0005,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/RARE/RARELARGE": 0.01,
+  "MODELS/PLANETS/BIOMES/NOXIOUS/SMALL/SMALLROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/RADIOACTIVE/LARGE/CURVEDROCK": 0.04,
+  "MODELS/PLANETS/BIOMES/RADIOACTIVE/LARGE/LARGEGLOWPLANT": 0.005,
+  "MODELS/PLANETS/BIOMES/RADIOACTIVE/LARGE/LARGEGLOWPLANTSINGLE": 0.003,
+  "MODELS/PLANETS/BIOMES/RADIOACTIVE/LARGE/RADIOACTIVETREE": 0.06,
+  "MODELS/PLANETS/BIOMES/RADIOACTIVE/MEDIUM/CURVEDMEDIUM": 0.05,
+  "MODELS/PLANETS/BIOMES/RADIOACTIVE/MEDIUM/MEDIUMGLOWPLANT": 0.005,
+  "MODELS/PLANETS/BIOMES/RADIOACTIVE/MEDIUM/MEDIUMGLOWROCK": 0.007,
+  "MODELS/PLANETS/BIOMES/RADIOACTIVE/MEDIUM/MEDIUMGLOWROCKSINGLE": 0.002,
+  "MODELS/PLANETS/BIOMES/RADIOACTIVE/MEDIUM/MEDIUMSTEAMER": 0.0018,
+  "MODELS/PLANETS/BIOMES/RADIOACTIVE/SMALL/CURVEDSMALL": 0.09,
+  "MODELS/PLANETS/BIOMES/RADIOACTIVE/SMALL/CURVEFRAGMENT": 0.09,
+  "MODELS/PLANETS/BIOMES/RAINFOREST/SMALLPLANT/SMALLFLOWER01": 0.02,
+  "MODELS/PLANETS/BIOMES/ROCKY/ISLANDSPIKEHUGE": 0.04,
+  "MODELS/PLANETS/BIOMES/ROCKY/LARGEPROPS/ISLANDLARGE": 0.05,
+  "MODELS/PLANETS/BIOMES/ROCKY/LARGEPROPS/ISLANDLARGEBARE": 0.05,
+  "MODELS/PLANETS/BIOMES/ROCKY/MEDIUMPROPS/ISLANDMEDIUMBARE": 0.05,
+  "MODELS/PLANETS/BIOMES/ROCKY/SWATERFALLSPIKEY": 0.05,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN01WALLBARREN": 0.002,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN02MONUMENTBARREN": 0.002,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN03WALLCURVEDBARREN": 0.005,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN04PILLARBARREN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN05ARCHHALFBARREN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN06ARCHBARREN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN07STATUEBARREN": 0.0008,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN08CIRCLEBARREN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN09GAZEBOBARREN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN10BLOCKROUNDBARREN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN11LARGEARCHBARREN": 0.01,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUIN12BLOCKBARREN": 0.0015,
+  "MODELS/PLANETS/BIOMES/RUINS/BARREN/RUINRESOURCEBARREN": 0.0001,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN01WALLFROZEN": 0.002,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN02MONUMENTFROZEN": 0.002,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN03WALLCURVEDFROZEN": 0.005,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN04PILLARFROZEN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN05ARCHHALFFROZEN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN06ARCHFROZEN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN07STATUEFROZEN": 0.0008,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN08CIRCLEFROZEN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN09GAZEBOFROZEN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN10BLOCKROUNDFROZEN": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN11LARGEARCHFROZEN": 0.01,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUIN12BLOCKFROZEN": 0.0015,
+  "MODELS/PLANETS/BIOMES/RUINS/FROZEN/RUINRESOURCEFROZEN": 0.0001,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN01WALLLUSH": 0.002,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN02MONUMENTLUSH": 0.002,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN03WALLCURVEDLUSH": 0.005,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN04PILLARLUSH": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN05ARCHHALFLUSH": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN06ARCHLUSH": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN07STATUELUSH": 0.0008,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN08CIRCLELUSH": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN09GAZEBOLUSH": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN10BLOCKROUNDLUSH": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN11LARGEARCHLUSH": 0.01,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUIN12BLOCKLUSH": 0.0015,
+  "MODELS/PLANETS/BIOMES/RUINS/LUSH/RUINRESOURCELUSH": 0.0001,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN01WALL": 0.002,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN02MONUMENT": 0.002,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN03WALLCURVED": 0.005,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN04PILLAR": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN05ARCHHALF": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN06ARCH": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN07STATUE": 0.0008,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN08CIRCLE": 0.008,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN09GAZEBO": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN10BLOCKROUND": 0.001,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN11LARGEARCH": 0.012,
+  "MODELS/PLANETS/BIOMES/RUINS/RUIN12BLOCK": 0.0015,
+  "MODELS/PLANETS/BIOMES/RUINS/RUINRESOURCE": 0.0001,
+  "MODELS/PLANETS/BIOMES/SCORCHED/LARGE/LARGEROCK": 0.015,
+  "MODELS/PLANETS/BIOMES/SCORCHED/LARGE/LARGESHIELDTREE": 0.02,
+  "MODELS/PLANETS/BIOMES/SCORCHED/LARGE/LARGESHIELDTREESINGLE": 0.001,
+  "MODELS/PLANETS/BIOMES/SCORCHED/LARGE/LARGESPIRE": 0.05,
+  "MODELS/PLANETS/BIOMES/SCORCHED/MEDIUM/MEDIUMROCK": 0.06,
+  "MODELS/PLANETS/BIOMES/SCORCHED/MEDIUM/MEDIUMSPIRE": 0.15,
+  "MODELS/PLANETS/BIOMES/SCORCHED/MEDIUM/SCORCHSEED": 0.04,
+  "MODELS/PLANETS/BIOMES/SCORCHED/MEDIUM/VOLCANICPLANT": 0.02,
+  "MODELS/PLANETS/BIOMES/SCORCHED/SMALL/LEAFDROPLET": 0.07,
+  "MODELS/PLANETS/BIOMES/SCORCHED/SMALL/SMALLROCK": 0.04,
+  "MODELS/PLANETS/BIOMES/SCORCHED/SMALL/SMALLSPIRE": 0.09,
+  "MODELS/PLANETS/BIOMES/SUBZERO/DETAIL/SUBZEROTALLGRASS": 0.1,
+  "MODELS/PLANETS/BIOMES/SUBZERO/DETAIL/TINYROCKS": 0.07,
+  "MODELS/PLANETS/BIOMES/SUBZERO/HUGE/HUGETREE": 0.18,
+  "MODELS/PLANETS/BIOMES/SUBZERO/LARGE/LARGEPLANT": 0.001,
+  "MODELS/PLANETS/BIOMES/SUBZERO/LARGE/LARGEROCK": 0.032,
+  "MODELS/PLANETS/BIOMES/SUBZERO/LARGE/LARGETREE": 0.035,
+  "MODELS/PLANETS/BIOMES/SUBZERO/MEDIUM/MEDIUMPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/SUBZERO/MEDIUM/MEDIUMROCK": 0.016,
+  "MODELS/PLANETS/BIOMES/SUBZERO/RARE/RARELARGE": 0.01,
+  "MODELS/PLANETS/BIOMES/SUBZERO/REMIX/HUGETREE": 0.16,
+  "MODELS/PLANETS/BIOMES/SUBZERO/REMIX/LARGEPLANT": 0.001,
+  "MODELS/PLANETS/BIOMES/SUBZERO/REMIX/LARGEROCK": 0.032,
+  "MODELS/PLANETS/BIOMES/SUBZERO/REMIX/LARGETREE": 0.035,
+  "MODELS/PLANETS/BIOMES/SUBZERO/REMIX/MEDIUMPLANT": 0.04,
+  "MODELS/PLANETS/BIOMES/SUBZERO/REMIX/MEDIUMROCK": 0.016,
+  "MODELS/PLANETS/BIOMES/SUBZERO/REMIX/RARE": 0.0005,
+  "MODELS/PLANETS/BIOMES/SUBZERO/REMIX/SMALLROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/SUBZERO/REMIX/SUBZREMIXTALLGRASS": 0.1,
+  "MODELS/PLANETS/BIOMES/SUBZERO/REMIX/TINYROCKS": 0.07,
+  "MODELS/PLANETS/BIOMES/SUBZERO/SMALL/SMALLROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/SWAMP/LARGEPLANT/DEADTREE": 0.029,
+  "MODELS/PLANETS/BIOMES/SWAMP/LARGEPLANT/MANGROVELARGE": 0.005,
+  "MODELS/PLANETS/BIOMES/SWAMP/LARGEPLANT/MANGROVELARGEFULL": 0.001,
+  "MODELS/PLANETS/BIOMES/SWAMP/LARGEPROP/GROUNDREVEALROCK01": 0.01,
+  "MODELS/PLANETS/BIOMES/SWAMP/LARGEPROP/LARGEMOSSROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/SWAMP/MEDIUMPLANT/YUKKA": 0.05,
+  "MODELS/PLANETS/BIOMES/TOXIC/HOUDINIPROPS/LARGETENTACLE": 0.015,
+  "MODELS/PLANETS/BIOMES/TOXIC/HOUDINIPROPS/MEDIUMTENTACLEBLOB": 0.004,
+  "MODELS/PLANETS/BIOMES/TOXIC/LARGE/FUNGALTREE": 0.08,
+  "MODELS/PLANETS/BIOMES/TOXIC/LARGE/LARGEBLOB": 0.05,
+  "MODELS/PLANETS/BIOMES/TOXIC/LARGE/LARGETOXICEGG": 0.015,
+  "MODELS/PLANETS/BIOMES/TOXIC/LARGE/LARGETOXICEGGSINGLE": 0.008,
+  "MODELS/PLANETS/BIOMES/TOXIC/LARGE/SPONGE": 0.06,
+  "MODELS/PLANETS/BIOMES/TOXIC/LARGE/SPORETREE": 0.01,
+  "MODELS/PLANETS/BIOMES/TOXIC/LARGE/SPORETREESINGLE": 0.007,
+  "MODELS/PLANETS/BIOMES/TOXIC/LARGE/TENDRIL": 0.07,
+  "MODELS/PLANETS/BIOMES/TOXIC/MEDIUM/MEDIUMPLANT": 0.07,
+  "MODELS/PLANETS/BIOMES/TOXIC/MEDIUM/MEDIUMROCK": 0.04,
+  "MODELS/PLANETS/BIOMES/TOXIC/MEDIUM/MEDIUMTOXICEGG": 0.015,
+  "MODELS/PLANETS/BIOMES/TOXIC/MEDIUM/SPORETENDRIL": 0.02,
+  "MODELS/PLANETS/BIOMES/TOXIC/MEDIUM/SPORETUBE": 0.05,
+  "MODELS/PLANETS/BIOMES/TOXIC/MEDIUM/TOXICEGGCLUSTER": 0.02,
+  "MODELS/PLANETS/BIOMES/TOXIC/SMALL/BLOBFRAGMENTS": 0.09,
+  "MODELS/PLANETS/BIOMES/TOXIC/SMALL/SMALLROCK": 0.5,
+  "MODELS/PLANETS/BIOMES/TOXIC/SMALL/SMALLTOXICEGG": 0.025,
+  "MODELS/PLANETS/BIOMES/TOXIC/SMALL/SPOREBARNACLE": 0.03,
+  "MODELS/PLANETS/BIOMES/TOXIC/SMALL/SPORETUBESMALL": 0.5,
+  "MODELS/PLANETS/BIOMES/TOXIC/SMALL/TOXICGRASS": 0.78,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/LARGE/ANEMPLANT": 0.002,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/LARGE/ANEMSTALK": 0.0015,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/LARGE/GLOBPLANT": 0.005,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/LARGE/PAGODAFLAP": 0.006,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/LARGE/STEMCORAL": 0.008,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/LARGE/TWISTPETAL": 0.02,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/MEDIUM/DEEPCRYSTAL": 0.05,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/MEDIUM/DEEPCRYSTALFLOATING": 0.015,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/MEDIUM/DEEPMOUTHROCK": 0.02,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/MEDIUM/MEDIUMFLESHYTUBEHOLO": 0.006,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/MEDIUM/PUFFERBALL": 0.01,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/MEDIUM/WATERLIGHT": 0.001,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/SMALL/DEEPFLOATGLOWGRASS": 0.03,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/SMALL/DEEPGLOWGRASS": 0.07,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/SMALL/SMALLFLESHYTUBE": 0.005,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/SMALL/SMALLFLESHYTUBEHOLO": 0.007,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/DEEPWATER/SMALL/SMALLKELP": 0.08,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/INTERACTIVE/FISHFIENDROCK": 0.0005,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/INTERACTIVE/STEAMVENT": 0.005,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LANDVERSIONS/ANEMPLANTLAND": 0.05,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LANDVERSIONS/ANEMSTALKLAND": 0.04,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LANDVERSIONS/LARGESTEMPLANTLAND": 0.1,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LANDVERSIONS/PAGODAFLAPLAND": 0.05,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LANDVERSIONS/STEMCORALLAND": 0.1,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LANDVERSIONS/TWISTPETALLAND": 0.05,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPLANTS/LARGEKELP": 0.01,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPLANTS/LARGESTEMPLANT": 0.01,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPLANTS/LARGESTRANDS": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPLANTS/UNDERWATERTREE": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPROP/LARGECORALTWIST": 0.016,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPROP/LARGECREEPYPROP": 0.005,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPROP/LARGECURVEPROP": 0.016,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPROP/LARGELUMP": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPROP/LARGEPLATFORMROCK": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPROP/LARGEPROP": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPROP/LARGESPIKEROCK": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPROP/LARGESWIRLPLANT": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/LARGEPROP/LARGETUBEROCK": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/MEDIUMPLANTS/MEDIUIMGLOWPLANT": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/MEDIUMPLANTS/MEDIUMJELLYPLANT": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/MEDIUMPLANTS/MEDIUMSEAPLANT": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/MEDIUMPROP/FLESHYTUBE": 0.07,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/MEDIUMPROP/HAIRYGLOWTENTACLE": 0.008,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/MEDIUMPROP/MEDIUMGROWTHS": 0.15,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/MEDIUMPROP/MEDIUMLUMPS": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/MEDIUMPROP/MEDIUMROCKWATER": 0.05,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/MEDIUMPROP/SEAURCHIN": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/SMALLPLANTS/SEABUSH": 0.5,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/ANENOMESHAPE": 0.05,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/CORALLIGHT": 0.007,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/CORALLIGHTINST": 0.01,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/CORALTRUMPET": 0.005,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/CRYSTALSSHAPE": 0.0025,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/CRYSTALSSHAPELARGE": 0.0025,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/CUCUMBERSHAPE": 0.0015,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/CURVECORAL": 0.001,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/GASBAGS": 0.004,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/HEXMONOLITH": 0.15,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/LAMPSHAPE": 0.016,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/MONOLITH": 0.02,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/SMALLMONOLITH": 0.05,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/TALLKELP": 0.004,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/UNDERWATERCONTOURPOD": 0.0005,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/UNDERWATERSHELLWHITE": 0.014,
+  "MODELS/PLANETS/BIOMES/UNDERWATER/UPDATEPROPS/UNDERWATERSPORE": 0.01,
+  "MODELS/PLANETS/BIOMES/WEIRD/BEAMSTONE/BEAMSTONE": 0.005,
+  "MODELS/PLANETS/BIOMES/WEIRD/BEAMSTONE/BURST": 0.02,
+  "MODELS/PLANETS/BIOMES/WEIRD/BEAMSTONE/BURSTB": 0.011,
+  "MODELS/PLANETS/BIOMES/WEIRD/BEAMSTONE/BURSTC": 0.021,
+  "MODELS/PLANETS/BIOMES/WEIRD/BEAMSTONE/HOVERING": 0.005,
+  "MODELS/PLANETS/BIOMES/WEIRD/BEAMSTONE/HOVERINGINST": 0.015,
+  "MODELS/PLANETS/BIOMES/WEIRD/BEAMSTONE/HUGEBEAM": 0.03,
+  "MODELS/PLANETS/BIOMES/WEIRD/BEAMSTONE/SMALLSTONE": 0.1,
+  "MODELS/PLANETS/BIOMES/WEIRD/BONESPIRE/BONEBLOBS": 0.1,
+  "MODELS/PLANETS/BIOMES/WEIRD/BONESPIRE/BONEFIN": 0.015,
+  "MODELS/PLANETS/BIOMES/WEIRD/BONESPIRE/BONEFRUIT": 0.02,
+  "MODELS/PLANETS/BIOMES/WEIRD/BONESPIRE/BONEGRASS": 0.03,
+  "MODELS/PLANETS/BIOMES/WEIRD/BONESPIRE/BONESPINE": 0.02,
+  "MODELS/PLANETS/BIOMES/WEIRD/BONESPIRE/BONESPORE2": 0.015,
+  "MODELS/PLANETS/BIOMES/WEIRD/BONESPIRE/BONETREE": 0.03,
+  "MODELS/PLANETS/BIOMES/WEIRD/BONESPIRE/BONETREEBIGGLOW": 0.015,
+  "MODELS/PLANETS/BIOMES/WEIRD/BONESPIRE/BONETREEDAMAGED": 0.03,
+  "MODELS/PLANETS/BIOMES/WEIRD/CONTOUR/CONTOURDETAIL": 0.12,
+  "MODELS/PLANETS/BIOMES/WEIRD/CONTOUR/CONTOUROBJECT": 0.02,
+  "MODELS/PLANETS/BIOMES/WEIRD/CONTOUR/CONTOURPOD": 0.005,
+  "MODELS/PLANETS/BIOMES/WEIRD/CONTOUR/CONTOURTOWER": 0.02,
+  "MODELS/PLANETS/BIOMES/WEIRD/ELBUBBLE/DEADBUBBLE": 0.035,
+  "MODELS/PLANETS/BIOMES/WEIRD/ELBUBBLE/DETAILBUBBLE": 0.01,
+  "MODELS/PLANETS/BIOMES/WEIRD/ELBUBBLE/ELBUBBLE": 0.015,
+  "MODELS/PLANETS/BIOMES/WEIRD/ELBUBBLE/SMALLBUBBLE": 0.065,
+  "MODELS/PLANETS/BIOMES/WEIRD/FRACTALCUBE/CYLINDER": 0.04,
+  "MODELS/PLANETS/BIOMES/WEIRD/FRACTALCUBE/FLAP": 0.02,
+  "MODELS/PLANETS/BIOMES/WEIRD/FRACTALCUBE/SHAPE1": 0.06,
+  "MODELS/PLANETS/BIOMES/WEIRD/FRACTALCUBE/SHAPE1FLOAT": 0.01,
+  "MODELS/PLANETS/BIOMES/WEIRD/HEXAGON/DETAILSHAPE": 0.3,
+  "MODELS/PLANETS/BIOMES/WEIRD/HEXAGON/DETAILSHAPEB": 0.04,
+  "MODELS/PLANETS/BIOMES/WEIRD/HEXAGON/GEOMETRIC": 0.005,
+  "MODELS/PLANETS/BIOMES/WEIRD/HEXAGON/HOVERINGDETAIL": 0.02,
+  "MODELS/PLANETS/BIOMES/WEIRD/HEXAGON/HUGEOBJECT": 0.03,
+  "MODELS/PLANETS/BIOMES/WEIRD/HEXAGON/MEDGEOMETRIC": 0.015,
+  "MODELS/PLANETS/BIOMES/WEIRD/HEXAGON/ROTATINGDETAIL": 0.01,
+  "MODELS/PLANETS/BIOMES/WEIRD/HOUDINIPROPS/CRYSTAL": 0.5,
+  "MODELS/PLANETS/BIOMES/WEIRD/HOUDINIPROPS/CRYSTALTINY": 0.5,
+  "MODELS/PLANETS/BIOMES/WEIRD/HOUDINIPROPS/LARGECRYSTAL": 0.01,
+  "MODELS/PLANETS/BIOMES/WEIRD/HOUDINIPROPS/LARGECRYSTALBROKEN": 0.5,
+  "MODELS/PLANETS/BIOMES/WEIRD/HOUDINIPROPS/LARGECRYSTALSINGLE": 0.01,
+  "MODELS/PLANETS/BIOMES/WEIRD/HOUDINIPROPS/SMALLCRYSTAL": 0.5,
+  "MODELS/PLANETS/BIOMES/WEIRD/HOUDINIPROPS/SPIKYPOTATO": 0.5,
+  "MODELS/PLANETS/BIOMES/WEIRD/HOUDINIPROPS/VORONOITREE": 0.007,
+  "MODELS/PLANETS/BIOMES/WEIRD/HYDROGARDEN/HYDROPOD": 0.015,
+  "MODELS/PLANETS/BIOMES/WEIRD/HYDROGARDEN/HYDROPODDEAD": 0.01,
+  "MODELS/PLANETS/BIOMES/WEIRD/HYDROGARDEN/HYDROPODFLOAT": 0.008,
+  "MODELS/PLANETS/BIOMES/WEIRD/HYDROGARDEN/HYDROPODFLOATDEAD": 0.008,
+  "MODELS/PLANETS/BIOMES/WEIRD/HYDROGARDEN/HYDROPODGROWING": 0.0025,
+  "MODELS/PLANETS/BIOMES/WEIRD/HYDROGARDEN/HYDROPODGROWINGDEAD": 0.005,
+  "MODELS/PLANETS/BIOMES/WEIRD/HYDROGARDEN/HYDROPODOFF": 0.035,
+  "MODELS/PLANETS/BIOMES/WEIRD/HYDROGARDEN/LARGEMUSHROOM": 0.003,
+  "MODELS/PLANETS/BIOMES/WEIRD/HYDROGARDEN/LARGEMUSHROOMDEAD": 0.004,
+  "MODELS/PLANETS/BIOMES/WEIRD/HYDROGARDEN/WEIRDMEDIUMBUSH": 0.02,
+  "MODELS/PLANETS/BIOMES/WEIRD/IRRISHELLS/SHELLCRYSTALSLICES": 0.06,
+  "MODELS/PLANETS/BIOMES/WEIRD/IRRISHELLS/SHELLGRASS": 0.1,
+  "MODELS/PLANETS/BIOMES/WEIRD/IRRISHELLS/SHELLHUSK": 0.1,
+  "MODELS/PLANETS/BIOMES/WEIRD/IRRISHELLS/SHELLSAIL": 0.08,
+  "MODELS/PLANETS/BIOMES/WEIRD/IRRISHELLS/SHELLSHARD": 0.04,
+  "MODELS/PLANETS/BIOMES/WEIRD/IRRISHELLS/SHELLSHELF": 0.12,
+  "MODELS/PLANETS/BIOMES/WEIRD/IRRISHELLS/SHELLWHITE": 0.1,
+  "MODELS/PLANETS/BIOMES/WEIRD/MSTRUCTURES/FLOATJOINT": 0.08,
+  "MODELS/PLANETS/BIOMES/WEIRD/MSTRUCTURES/MSTRUCTURE": 0.04,
+  "MODELS/PLANETS/BIOMES/WEIRD/MSTRUCTURES/SINGLEJOINT": 0.01,
+  "MODELS/PLANETS/BIOMES/WEIRD/MSTRUCTURES/SMALLJOINT": 0.12,
+  "MODELS/PLANETS/BIOMES/WEIRD/SHARDS/FLOORPIECES": 0.6,
+  "MODELS/PLANETS/BIOMES/WEIRD/SHARDS/FLOORSHARD": 0.3,
+  "MODELS/PLANETS/BIOMES/WEIRD/SHARDS/SHARD": 0.18,
+  "MODELS/PLANETS/BIOMES/WEIRD/SHARDS/SHARDALT": 0.22,
+  "MODELS/PLANETS/BIOMES/WEIRD/SHARDS/SINGLESHARD": 0.25,
+  "MODELS/PLANETS/BIOMES/WEIRD/SHARDS/TALLSHARD": 0.01,
+  "MODELS/PLANETS/BIOMES/WEIRD/WIRECELLS/WIRECELLBLOCK": 0.01,
+  "MODELS/PLANETS/BIOMES/WEIRD/WIRECELLS/WIRECELLFLOATCUBE": 0.08,
+  "MODELS/PLANETS/BIOMES/WEIRD/WIRECELLS/WIRECELLFRAGMENTS": 0.02,
+  "MODELS/PLANETS/BIOMES/WEIRD/WIRECELLS/WIRECELLGRASS": 0.02,
+  "MODELS/PLANETS/BIOMES/WEIRD/WIRECELLS/WIRECELLMEGATREE": 0.016,
+  "MODELS/PLANETS/BIOMES/WEIRD/WIRECELLS/WIRECELLSMALLBUSH": 0.018,
+  "MODELS/PLANETS/COMMON/PHYSICSPROPS/JUNK/SPAWNERS/JUNKPILESMALL0": 0.003,
+  "MODELS/PLANETS/COMMON/PHYSICSPROPS/JUNK/SPAWNERS/SWARMDRONE_CRASHED": 0.0035,
+  "MODELS/PLANETS/CREATURES/ARTHROPOD/ARTHROPODGRUB": 0.0035,
+  "MODELS/PLANETS/CREATURES/FISH/CLAM": 0.005,
+  "MODELS/PLANETS/CREATURES/FISH/GRABBYPLANT": 0.007,
+  "MODELS/PLANETS/CREATURES/SANDWORMMINI/GROUNDWORMSPAWNER": 0.025,
+  "MODELS/PLANETS/ENEMIES/GOLEM/GOLEMCORE": 0.04
+ }
+}

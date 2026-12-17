@@ -1,0 +1,61 @@
+<!-- avalonia views and view models grouped by editor step. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>PLUMGEN</AssemblyName>
+    <RootNamespace>Plumgen.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\plumgen.ico</ApplicationIcon>
+
+    <!-- publish the windows runtime alongside the app. -->
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <!-- use consistent number and date formats across locales. -->
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\**" />
+    <!-- shown in 'about' -->
+    <EmbeddedResource Include="..\..\THIRD-PARTY-NOTICES.txt" LogicalName="THIRD-PARTY-NOTICES.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Avalonia.Desktop" />
+    <PackageReference Include="Avalonia.Themes.Fluent" />
+    <PackageReference Include="Avalonia.Fonts.Inter" />
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+    <!-- avalonia's developer tools (f12 in a debug build); left out of release builds -->
+    <PackageReference Include="AvaloniaUI.DiagnosticsSupport">
+      <IncludeAssets Condition="'$(Configuration)' != 'Debug'">None</IncludeAssets>
+      <PrivateAssets>All</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Plumgen.GameFiles\Plumgen.GameFiles.csproj" />
+    <ProjectReference Include="..\Plumgen.Core\Plumgen.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- expose internal controls to the ui tests. -->
+    <InternalsVisibleTo Include="Plumgen.App.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\Content\_Presets\*.json" Link="Content\_Presets\%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\Content\_Biome Templates\*.csv" Link="Content\_Biome Templates\%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\LICENSE;..\..\THIRD-PARTY-NOTICES.txt;..\..\Getting Started.txt"
+             Link="%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <!-- resolve the app dll relative to the windows host so launching from another directory works. -->
+  <Target Name="CreatePackageHost" AfterTargets="Publish" Condition="'$(OrganizePackage)' == 'true'">
+    <CreateAppHost AppHostSourcePath="$(AppHostSourcePath)"
+                   AppHostDestinationPath="$(PublishDir)PackageHost.exe"
+                   AppBinaryName="App/$(AssemblyName)$(TargetExt)"
+                   IntermediateAssembly="@(IntermediateAssembly->'%(FullPath)')"
+                   WindowsGraphicalUserInterface="true" />
+  </Target>
+</Project>

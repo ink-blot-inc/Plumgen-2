@@ -1,0 +1,33 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="Plumgen.App.App"
+             RequestedThemeVariant="Dark">
+
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <!-- plumgen's colours and fonts -->
+                <ResourceInclude Source="avares://PLUMGEN/Theme/Colors.axaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+
+    <Application.Styles>
+        <FluentTheme>
+            <FluentTheme.Palettes>
+                <!-- map the built-in theme resources to the editor palette for windows, panels, text and list
+                     rows. -->
+                <ColorPaletteResources x:Key="Dark" Accent="#bba5fa"
+                                       AltHigh="#161d26" AltLow="#161d26" AltMedium="#161d26" AltMediumHigh="#161d26" AltMediumLow="#161d26"
+                                       RegionColor="#161d26"
+                                       BaseHigh="#ebe7dc" BaseMediumHigh="#c9ccce" BaseMedium="#9aa5b0" BaseMediumLow="#5b6d80" BaseLow="#34404d"
+                                       ChromeAltLow="#ebe7dc" ChromeWhite="#ebe7dc" ChromeGray="#8f9ba7" ChromeHigh="#4a5866"
+                                       ChromeMedium="#1f2832" ChromeMediumLow="#1c242e" ChromeLow="#1a222b"
+                                       ChromeDisabledHigh="#34404d" ChromeDisabledLow="#77838f"
+                                       ChromeBlackHigh="#000000" ChromeBlackMedium="#000000" ChromeBlackMediumLow="#000000" ChromeBlackLow="#000000"
+                                       ListLow="#2a3542" ListMedium="#34414f" ErrorText="#ff8f80" />
+            </FluentTheme.Palettes>
+        </FluentTheme>
+        <StyleInclude Source="avares://PLUMGEN/Theme/Styles.axaml" />
+    </Application.Styles>
+</Application>

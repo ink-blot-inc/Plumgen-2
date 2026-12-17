@@ -1,0 +1,4 @@
+
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="{index}">
+      <Property name="Biome" value="{biomeType}" />
+    </Property>

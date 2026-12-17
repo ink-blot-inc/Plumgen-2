@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Plumgen.App/Plumgen.App.csproj" />
+    <Project Path="src/Plumgen.Core/Plumgen.Core.csproj" />
+    <Project Path="src/Plumgen.GameFiles/Plumgen.GameFiles.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Plumgen.App.Tests/Plumgen.App.Tests.csproj" />
+    <Project Path="tests/Plumgen.Core.Tests/Plumgen.Core.Tests.csproj" />
+    <Project Path="tests/Plumgen.GameFiles.Tests/Plumgen.GameFiles.Tests.csproj" />
+  </Folder>
+</Solution>

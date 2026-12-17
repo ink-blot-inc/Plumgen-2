@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Data>
+  <Property name="ExternalObjectLists">
+    <Property name="ExternalObjectLists" value="GcExternalObjectListOptions" _index="0">
+      <Property name="Name" value="MAIN" />
+      <Property name="ResourceHint" value="" />
+      <Property name="ResourceHintIcon" value="" />
+      <Property name="Probability" value="1.000000" />
+      <Property name="SeasonalProbabilityOverride" value="1.000000" />
+      <Property name="TileType" value="GcTerrainTileType">
+        <Property name="TileType" value="Base" />
+      </Property>
+      <Property name="AllowLimiting" value="true" />
+      <Property name="AddToFilenameHashmapWhenOptional" value="false" />
+      <Property name="ChooseUsingLifeLevel" value="true" />
+      <Property name="Options">
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOBJECTSDEAD.MBIN" _index="0" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOBJECTSLOW.MBIN" _index="1" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOBJECTSMID.MBIN" _index="2" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOBJECTSFULL.MBIN" _index="3" />
+      </Property>
+      <Property name="Order" value="0" />
+      <Property name="SuppressSpawn" value="false" />
+    </Property>
+    <Property name="ExternalObjectLists" value="GcExternalObjectListOptions" _index="1">
+      <Property name="Name" value="PLANT" />
+      <Property name="ResourceHint" value="" />
+      <Property name="ResourceHintIcon" value="" />
+      <Property name="Probability" value="1.000000" />
+      <Property name="SeasonalProbabilityOverride" value="1.000000" />
+      <Property name="TileType" value="GcTerrainTileType">
+        <Property name="TileType" value="Base" />
+      </Property>
+      <Property name="AllowLimiting" value="false" />
+      <Property name="AddToFilenameHashmapWhenOptional" value="false" />
+      <Property name="ChooseUsingLifeLevel" value="false" />
+      <Property name="Options">
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN" _index="0" />
+      </Property>
+      <Property name="Order" value="0" />
+      <Property name="SuppressSpawn" value="false" />
+    </Property>
+    <Property name="ExternalObjectLists" value="GcExternalObjectListOptions" _index="2">
+      <Property name="Name" value="LEVELONEOBJECTS" />
+      <Property name="ResourceHint" value="" />
+      <Property name="ResourceHintIcon" value="" />
+      <Property name="Probability" value="1.000000" />
+      <Property name="SeasonalProbabilityOverride" value="1.000000" />
+      <Property name="TileType" value="GcTerrainTileType">
+        <Property name="TileType" value="Base" />
+      </Property>
+      <Property name="AllowLimiting" value="false" />
+      <Property name="AddToFilenameHashmapWhenOptional" value="false" />
+      <Property name="ChooseUsingLifeLevel" value="false" />
+      <Property name="Options">
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN" _index="0" />
+      </Property>
+      <Property name="Order" value="0" />
+      <Property name="SuppressSpawn" value="false" />
+    </Property>
+    <Property name="ExternalObjectLists" value="GcExternalObjectListOptions" _index="3">
+      <Property name="Name" value="CRYSTALS" />
+      <Property name="ResourceHint" value="" />
+      <Property name="ResourceHintIcon" value="" />
+      <Property name="Probability" value="1.000000" />
+      <Property name="SeasonalProbabilityOverride" value="1.000000" />
+      <Property name="TileType" value="GcTerrainTileType">
+        <Property name="TileType" value="Base" />
+      </Property>
+      <Property name="AllowLimiting" value="false" />
+      <Property name="AddToFilenameHashmapWhenOptional" value="false" />
+      <Property name="ChooseUsingLifeLevel" value="false" />
+      <Property name="Options">
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN" _index="0" />
+      </Property>
+      <Property name="Order" value="0" />
+      <Property name="SuppressSpawn" value="false" />
+    </Property>
+    <Property name="ExternalObjectLists" value="GcExternalObjectListOptions" _index="4">
+      <Property name="Name" value="HAZPLANTS" />
+      <Property name="ResourceHint" value="" />
+      <Property name="ResourceHintIcon" value="" />
+      <Property name="Probability" value="1.000000" />
+      <Property name="SeasonalProbabilityOverride" value="1.000000" />
+      <Property name="TileType" value="GcTerrainTileType">
+        <Property name="TileType" value="Base" />
+      </Property>
+      <Property name="AllowLimiting" value="false" />
+      <Property name="AddToFilenameHashmapWhenOptional" value="false" />
+      <Property name="ChooseUsingLifeLevel" value="false" />
+      <Property name="Options">
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN" _index="0" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN" _index="1" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN" _index="2" />
+      </Property>
+      <Property name="Order" value="0" />
+      <Property name="SuppressSpawn" value="true" />
+    </Property>
+  </Property>
+</Data>

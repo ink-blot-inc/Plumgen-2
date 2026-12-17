@@ -1,0 +1,15 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Plumgen.App.Dialogs.TextInputWindow"
+        SizeToContent="WidthAndHeight" CanResize="False" ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner" MinWidth="420">
+    <StackPanel Margin="20" Spacing="12" MaxWidth="560">
+        <!-- use fixed-width text to align examples. -->
+        <TextBlock x:Name="MessageText" TextWrapping="Wrap" FontFamily="Consolas, DejaVu Sans Mono, monospace" />
+        <TextBox x:Name="Answer" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+            <Button x:Name="OkButton" Classes="accent" IsDefault="True" />
+            <Button x:Name="CancelButton" Content="Cancel" IsCancel="True" />
+        </StackPanel>
+    </StackPanel>
+</Window>

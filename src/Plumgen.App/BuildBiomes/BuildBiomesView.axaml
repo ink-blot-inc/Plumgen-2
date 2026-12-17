@@ -1,0 +1,495 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="using:Plumgen.App.BuildBiomes"
+             x:Class="Plumgen.App.BuildBiomes.BuildBiomesView"
+             x:DataType="local:BuildBiomesViewModel">
+
+    <UserControl.Styles>
+        <!-- a numbered panel: "1  biomes", ... -->
+        <Style Selector="Border.panel">
+            <Setter Property="Padding" Value="8" />
+        </Style>
+        <Style Selector="TextBlock.panelTitle">
+            <Setter Property="Margin" Value="0,0,0,8" />
+        </Style>
+        <Style Selector="TextBlock.hint">
+            <Setter Property="Opacity" Value="0.65" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+        <!-- keep the current selection visible when the search filter excludes it. -->
+        <Style Selector="StackPanel.dimmed">
+            <Setter Property="Opacity" Value="0.45" />
+        </Style>
+        <!-- use a contrasting row background as a second cue for the two highest performance ratings. -->
+        <Style Selector="StackPanel.heavy">
+            <Setter Property="Background" Value="{StaticResource RatingHeavyBackBrush}" />
+        </Style>
+        <Style Selector="StackPanel.heavy > TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource RatingHeavyBrush}" />
+        </Style>
+        <Style Selector="StackPanel.high">
+            <Setter Property="Background" Value="{StaticResource RatingHighBackBrush}" />
+        </Style>
+        <Style Selector="StackPanel.high > TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource RatingHighBrush}" />
+        </Style>
+        <Style Selector="StackPanel.warnings > TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource RatingWarningsBrush}" />
+        </Style>
+        <Style Selector="StackPanel.light > TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource RatingLightBrush}" />
+        </Style>
+        <Style Selector="StackPanel.veryLight > TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource RatingVeryLightBrush}" />
+        </Style>
+        <!-- compact tabs for tools within a panel. -->
+        <Style Selector="TabControl.small > TabItem">
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="MinHeight" Value="30" />
+            <Setter Property="Padding" Value="8,2" />
+        </Style>
+        <!-- only the two main tools in the right panel use this treatment. -->
+        <Style Selector="TabControl.panelTabs > TabItem">
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="Padding" Value="10,6" />
+            <Setter Property="Margin" Value="0,0,4,0" />
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+            <Setter Property="Background" Value="{StaticResource RaisedBrush}" />
+            <Setter Property="CornerRadius" Value="5" />
+        </Style>
+        <Style Selector="TabControl.panelTabs > TabItem:pointerover /template/ Border#PART_LayoutRoot">
+            <Setter Property="Background" Value="{StaticResource RaisedHoverBrush}" />
+        </Style>
+        <Style Selector="TabControl.panelTabs > TabItem:selected /template/ Border#PART_LayoutRoot">
+            <Setter Property="Background" Value="{StaticResource CreateBrush}" />
+        </Style>
+        <Style Selector="TabControl.panelTabs > TabItem:selected:pointerover /template/ Border#PART_LayoutRoot">
+            <Setter Property="Background" Value="{StaticResource CreateHoverBrush}" />
+        </Style>
+        <Style Selector="TabControl.panelTabs > TabItem:selected">
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+        </Style>
+        <Style Selector="TextBlock.legend">
+            <Setter Property="FontSize" Value="11" />
+            <Setter Property="Padding" Value="4,1" />
+            <Setter Property="Margin" Value="0,0,4,2" />
+        </Style>
+        <Style Selector="TextBlock.danger">
+            <Setter Property="Foreground" Value="{StaticResource ErrorBrush}" />
+            <Setter Property="Opacity" Value="1" />
+        </Style>
+        <Style Selector="ListBox">
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+        <!-- pulse the validation checkbox after cancellation. animate only colour and scale to avoid layout
+             changes. -->
+        <Style Selector="Border.attentionFrame">
+            <Setter Property="RenderTransform">
+                <ScaleTransform />
+            </Setter>
+            <Setter Property="CornerRadius" Value="4" />
+            <Setter Property="Padding" Value="6,0" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+        </Style>
+        <Style Selector="Border.attentionFrame.attention">
+            <Setter Property="BorderBrush" Value="{StaticResource AccentBrush}" />
+            <Style.Animations>
+                <Animation Duration="0:0:0.9" IterationCount="Infinite" PlaybackDirection="Alternate" Easing="SineEaseInOut">
+                    <KeyFrame Cue="0%">
+                        <Setter Property="ScaleTransform.ScaleX" Value="1" />
+                        <Setter Property="ScaleTransform.ScaleY" Value="1" />
+                        <Setter Property="Background" Value="#00BBA5FA" />
+                    </KeyFrame>
+                    <KeyFrame Cue="100%">
+                        <Setter Property="ScaleTransform.ScaleX" Value="1.1" />
+                        <Setter Property="ScaleTransform.ScaleY" Value="1.1" />
+                        <Setter Property="Background" Value="#55BBA5FA" />
+                    </KeyFrame>
+                </Animation>
+            </Style.Animations>
+        </Style>
+        <!-- a framed group of related controls (the top bar's 'import' and 'biome template') -->
+        <Style Selector="Border.group">
+            <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="6" />
+            <Setter Property="Padding" Value="8,6" />
+        </Style>
+        <Style Selector="ListBoxItem">
+            <Setter Property="Padding" Value="6,3" />
+            <Setter Property="MinHeight" Value="0" />
+        </Style>
+    </UserControl.Styles>
+
+    <Grid Margin="4,8,4,4" RowDefinitions="*,Auto">
+        <!-- undo and redo labels describe the pending edit beside the navigation controls. -->
+        <DockPanel Grid.Row="1" Margin="0,6,0,0">
+            <Button DockPanel.Dock="Right" x:Name="NextButton" Content="Next: Spawner ▶" Classes.accent="{Binding Biomes.HasBiomes}" Command="{Binding NextCommand}"
+                    ToolTip.Tip="Step 2: choose which planet types your biomes spawn on" />
+            <!-- stop the pulse when the user toggles validation. -->
+            <Border DockPanel.Dock="Right" x:Name="ValidateOnNextFrame" IsVisible="{Binding Biomes.HasBiomes}" Classes="attentionFrame" Classes.attention="{Binding Validation.NeedsAttention}" Margin="0,0,12,0">
+                <CheckBox x:Name="ValidateOnNext" Content="Validate all biomes" IsChecked="{Binding Validation.ValidateOnNext}"
+                          ToolTip.Tip="Choose fixes before opening Spawner. Crash fixes always run. Press Ctrl+Z in the editor to undo validation." />
+            </Border>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Spacing="4" Margin="0,0,12,0">
+                <Button x:Name="UndoButton" Classes="link" Content="{Binding UndoLabel}" Command="{Binding UndoCommand}"
+                        IsVisible="{Binding CanUndo}" ToolTip.Tip="Press Ctrl+Z to undo." />
+                <Button x:Name="RedoButton" Classes="link" Content="{Binding RedoLabel}" Command="{Binding RedoCommand}"
+                        IsVisible="{Binding CanRedo}" ToolTip.Tip="Ctrl+Y" />
+            </StackPanel>
+        </DockPanel>
+
+        <local:StartView />
+
+        <!-- row 0: the import group (above panel 1) and the biome template group (above panel 5); panels 2-4 use the
+             whole height -->
+        <Grid x:Name="EditorGrid" RowDefinitions="Auto,*" IsVisible="{Binding Biomes.HasBiomes}">
+            <!-- reserve enough width for the buttons in the first two panels. -->
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1.7*" MinWidth="236" />
+                <ColumnDefinition Width="8" />
+                <ColumnDefinition Width="1.8*" MinWidth="250" />
+                <ColumnDefinition Width="8" />
+                <ColumnDefinition Width="1.7*" />
+                <ColumnDefinition Width="8" />
+                <ColumnDefinition Width="1.7*" />
+                <ColumnDefinition Width="8" />
+                <ColumnDefinition Width="2.6*" />
+            </Grid.ColumnDefinitions>
+            <!-- importing, above panel 1 -->
+            <Border Grid.Row="0" Grid.Column="0" Classes="group" Margin="0,0,0,8">
+                <StackPanel Spacing="6">
+                    <WrapPanel ItemSpacing="8" LineSpacing="6">
+                        <Button x:Name="ImportButton" Classes="accent" Content="Import BIOMES Folder" Command="{Binding ImportCommand}"
+                                ToolTip.Tip="{Binding ImportFolderPath, StringFormat='Reads the mod in {0}. Ctrl+I'}" />
+                        <Button x:Name="OpenImportFolderButton" Classes="link" Content="Open folder" Command="{Binding OpenImportFolderCommand}"
+                                VerticalAlignment="Center" ToolTip.Tip="{Binding ImportFolderPath, StringFormat='Opens {0}: copy in a mod folder or .pak file, then import'}" />
+                    </WrapPanel>
+                    <Button Classes="link" Content="Choose folders…" Command="{Binding ChooseFoldersCommand}"
+                            ToolTip.Tip="Select specific folders in Imports before importing." />
+                    <Button x:Name="UpdateSeveralModsButton" Classes="link" Command="{Binding UpdateSeveralModsCommand}"
+                            ToolTip.Tip="Update each folder or .pak in Imports as a separate mod. This leaves your current project unchanged.">
+                        <TextBlock Text="Advanced: Bulk import &amp; update" TextWrapping="Wrap" />
+                    </Button>
+                </StackPanel>
+            </Border>
+
+            <!-- 1 biomes: search, rename, the list, duplicate/delete -->
+            <Border Grid.Row="1" Grid.Column="0" Classes="panel">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top" Classes="panelTitle" Text="1  Biomes" />
+                    <TextBox DockPanel.Dock="Top" x:Name="SearchBox" Text="{Binding Biomes.SearchText}" PlaceholderText="Search props, e.g. volcano"
+                             ToolTip.Tip="Search model paths across all biomes (Ctrl+F). Press Enter for the next match." Margin="0,0,0,6">
+                        <TextBox.KeyBindings>
+                            <KeyBinding Gesture="Enter" Command="{Binding Biomes.NextMatchCommand}" />
+                        </TextBox.KeyBindings>
+                    </TextBox>
+                    <Grid DockPanel.Dock="Top" ColumnDefinitions="*,Auto" Margin="0,0,0,6">
+                        <TextBox x:Name="RenameBox" Text="{Binding Biomes.RenameText}" ToolTip.Tip="The biome name determines its file path. Press F2 to rename it and Enter to save.">
+                            <TextBox.KeyBindings>
+                                <KeyBinding Gesture="Enter" Command="{Binding Biomes.RenameCommand}" />
+                            </TextBox.KeyBindings>
+                        </TextBox>
+                        <Button Grid.Column="1" x:Name="RenameButton" Content="Rename" Command="{Binding Biomes.RenameCommand}" Margin="4,0,0,0" />
+                    </Grid>
+                    <UniformGrid DockPanel.Dock="Bottom" Columns="2" Margin="0,4,0,0">
+                        <Button x:Name="AutoRenameButton" Content="Auto-Rename" Command="{Binding Biomes.AutoRenameCommand}"
+                                HorizontalAlignment="Stretch" Margin="0,0,2,0"
+                                ToolTip.Tip="Append the two most common prop tags to each biome name, as in Biome 4_Lush_Frozen." />
+                        <Button x:Name="ResetRenamesButton" Content="Reset Names" Command="{Binding Biomes.ResetRenamesCommand}"
+                                HorizontalAlignment="Stretch" Margin="2,0,0,0"
+                                ToolTip.Tip="Remove the first underscore and everything after it from each name. Press Ctrl+Z to undo." />
+                    </UniformGrid>
+                    <UniformGrid DockPanel.Dock="Bottom" Columns="2" Margin="0,4,0,0">
+                        <Button x:Name="SavePresetButton" Content="Save Preset" Command="{Binding Presets.SaveCommand}"
+                                HorizontalAlignment="Stretch" Margin="0,0,2,0" ToolTip.Tip="Save this biome as a preset for other projects." />
+                        <Button x:Name="LoadPresetButton" Content="Load Preset..." Command="{Binding Presets.LoadCommand}"
+                                HorizontalAlignment="Stretch" Margin="2,0,0,0" ToolTip.Tip="Adds saved presets to the end of the biome list" />
+                    </UniformGrid>
+                    <UniformGrid DockPanel.Dock="Bottom" Columns="2" Margin="0,4,0,0">
+                        <Button x:Name="GenerateSeveralButton" Content="Several..." Command="{Binding Generation.GenerateSeveralCommand}"
+                                HorizontalAlignment="Stretch" Margin="0,0,2,0" ToolTip.Tip="Generates several new biomes at once (optionally in Blend Mode)" />
+                        <Button x:Name="ConfigureGenerationButton" Content="Configure..." Command="{Binding Generation.ConfigureCommand}"
+                                HorizontalAlignment="Stretch" Margin="2,0,0,0" ToolTip.Tip="Choose a density or set the chance of each prop appearing." />
+                    </UniformGrid>
+                    <Button DockPanel.Dock="Bottom" x:Name="NewBiomeButton" Content="{Binding Generation.NewBiomeText}" Command="{Binding Generation.NewBiomeCommand}"
+                            HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Margin="0,6,0,0" Classes="create"
+                            ToolTip.Tip="Generate a biome with a random theme. Press Ctrl+Z to undo." />
+                    <UniformGrid DockPanel.Dock="Bottom" Columns="2" Margin="0,4,0,0">
+                        <Button x:Name="DuplicateBiomeButton" Content="Duplicate" Command="{Binding Biomes.DuplicateCommand}"
+                                HorizontalAlignment="Stretch" Margin="0,0,2,0" ToolTip.Tip="A copy of the selected biome, with all its props (Ctrl+D)" />
+                        <Button x:Name="DeleteBiomeButton" Content="Delete" Classes="danger" Command="{Binding Biomes.DeleteCommand}"
+                                HorizontalAlignment="Stretch" Margin="2,0,0,0" ToolTip.Tip="Delete the selected biome. Press Ctrl+Z to undo." />
+                    </UniformGrid>
+                    <ListBox x:Name="BiomeList" Classes="hscroll" ItemsSource="{Binding Biomes.Rows}" SelectedItem="{Binding Biomes.SelectedRow}">
+                        <ListBox.KeyBindings>
+                            <KeyBinding Gesture="Delete" Command="{Binding Biomes.DeleteCommand}" />
+                        </ListBox.KeyBindings>
+                        <ListBox.ItemTemplate>
+                            <DataTemplate x:DataType="local:BiomeRow">
+                                <StackPanel Classes.dimmed="{Binding IsDimmed}" Classes.heavy="{Binding IsHeavy}" Classes.high="{Binding IsHigh}"
+                                            Classes.warnings="{Binding HasWarnings}" Classes.light="{Binding IsLight}" Classes.veryLight="{Binding IsVeryLight}">
+                                    <TextBlock Text="{Binding Name}" ToolTip.Tip="{Binding Name}" />
+                                    <TextBlock Text="{Binding PropCountText}" FontSize="11" Opacity="0.6" />
+                                </StackPanel>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </DockPanel>
+            </Border>
+
+            <!-- 2 props: the 4 lists -->
+            <Border Grid.Column="2" Grid.RowSpan="2" Classes="panel">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top" Classes="panelTitle" Text="2  Props" />
+                    <UniformGrid DockPanel.Dock="Bottom" Columns="2" Margin="0,6,0,0">
+                        <Button x:Name="DuplicatePropButton" Content="Duplicate Prop" Command="{Binding DuplicatePropCommand}"
+                                HorizontalAlignment="Stretch" Margin="0,0,2,0" ToolTip.Tip="A copy of the selected prop, at the end of its list" />
+                        <Button x:Name="DeletePropButton" Content="Delete Prop" Classes="danger" Command="{Binding DeletePropCommand}"
+                                HorizontalAlignment="Stretch" Margin="2,0,0,0" ToolTip.Tip="Delete the selected prop. Press Ctrl+Z to undo." />
+                    </UniformGrid>
+                    <CheckBox DockPanel.Dock="Bottom" x:Name="AddMatchesTheme" Content="'+ Add' fits the biome's theme" IsChecked="{Binding Generation.AddMatchesTheme}"
+                              Margin="0,4,0,0" ToolTip.Tip="Match new props to the biome’s theme. Clear this to pick randomly from the full list." />
+                    <ItemsControl x:Name="PropLists" ItemsSource="{Binding PropLists}">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <UniformGrid Columns="1" />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate x:DataType="local:PropListViewModel">
+                                <DockPanel Margin="0,0,0,6">
+                                    <DockPanel DockPanel.Dock="Top">
+                                        <Button DockPanel.Dock="Right" Classes="link" Content="to all" Command="{Binding AddToAllCommand}"
+                                                ToolTip.Tip="{Binding OneProp, StringFormat='Add a new {0} to every biome after confirmation. Press Ctrl+Z to undo.'}" />
+                                        <Button DockPanel.Dock="Right" Classes="link" x:Name="AddPropButton"
+                                                Content="{Binding $parent[ItemsControl].((local:BuildBiomesViewModel)DataContext).Generation.AddText}"
+                                                Command="{Binding AddCommand}" ToolTip.Tip="{Binding OneProp, StringFormat='Adds a new {0} to the selected biome'}" />
+                                        <TextBlock Text="{Binding Header}" Classes="category" ToolTip.Tip="{Binding Hint}" VerticalAlignment="Center" />
+                                    </DockPanel>
+                                    <ListBox Classes="hscroll" ItemsSource="{Binding Rows}" SelectedItem="{Binding SelectedRow}">
+                                        <ListBox.KeyBindings>
+                                            <!-- only one prop can be selected across the four lists. -->
+                                            <KeyBinding Gesture="Delete"
+                                                        Command="{Binding $parent[ItemsControl].((local:BuildBiomesViewModel)DataContext).DeletePropCommand}" />
+                                        </ListBox.KeyBindings>
+                                        <ListBox.ItemTemplate>
+                                            <DataTemplate x:DataType="local:PropRow">
+                                                <StackPanel Orientation="Horizontal" Spacing="6">
+                                                    <TextBlock Text="{Binding Label}" ToolTip.Tip="{Binding Prop.ModelPath}" />
+                                                    <TextBlock Text="{Binding SuggestionsText}" FontSize="11" Opacity="0.6" VerticalAlignment="Center" />
+                                                </StackPanel>
+                                            </DataTemplate>
+                                        </ListBox.ItemTemplate>
+                                    </ListBox>
+                                </DockPanel>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </DockPanel>
+            </Border>
+
+            <!-- 3 attributes -->
+            <Border Grid.Column="4" Grid.RowSpan="2" Classes="panel">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top" Classes="panelTitle" Text="3  Attributes" />
+                    <Panel>
+                        <TextBlock Classes="hint" Text="Select a prop in panel 2 to see its attributes." IsVisible="{Binding !Editor.HasProp}" />
+                        <ListBox x:Name="AttributeList" Classes="hscroll" Grid.IsSharedSizeScope="True" ItemsSource="{Binding Editor.Attributes}"
+                                 SelectedItem="{Binding Editor.SelectedAttribute}" IsVisible="{Binding Editor.HasProp}">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate x:DataType="local:AttributeRow">
+                                    <!-- align values after the widest attribute name and allow horizontal
+                                         scrolling for paths. -->
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" SharedSizeGroup="AttributeName" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock Text="{Binding Name}" />
+                                        <TextBlock Grid.Column="1" Text="{Binding Value}" Margin="12,0,0,0" ToolTip.Tip="{Binding Value}" />
+                                    </Grid>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                    </Panel>
+                </DockPanel>
+            </Border>
+
+            <!-- 4 edit value, bulk edit, and the placement list -->
+            <Border Grid.Column="6" Grid.RowSpan="2" Classes="panel">
+                <Grid RowDefinitions="Auto,Auto,*">
+                    <StackPanel Spacing="8" DataContext="{Binding Editor}" x:DataType="local:PropEditorViewModel">
+                        <TextBlock Classes="panelTitle" Text="4  Edit Value" />
+                        <TextBlock Text="{Binding EditingWhat}" FontWeight="SemiBold" TextWrapping="Wrap" />
+                        <Grid ColumnDefinitions="*,Auto,Auto,Auto">
+                            <TextBox x:Name="ValueBox" MinWidth="0" Text="{Binding EditText}" IsEnabled="{Binding CanType}">
+                                <TextBox.KeyBindings>
+                                    <KeyBinding Gesture="Enter" Command="{Binding SaveCommand}" />
+                                    <KeyBinding Gesture="Up" Command="{Binding NudgeUpCommand}" />
+                                    <KeyBinding Gesture="Down" Command="{Binding NudgeDownCommand}" />
+                                </TextBox.KeyBindings>
+                            </TextBox>
+                            <Button Grid.Column="1" Content="&#x25B2;" Command="{Binding NudgeUpCommand}" Margin="4,0,0,0" ToolTip.Tip="One step up (or the Up key)" />
+                            <Button Grid.Column="2" Content="&#x25BC;" Command="{Binding NudgeDownCommand}" Margin="4,0,0,0" ToolTip.Tip="One step down (or the Down key)" />
+                            <Button Grid.Column="3" x:Name="SaveButton" Content="Save" Command="{Binding SaveCommand}" Margin="4,0,0,0" ToolTip.Tip="Use this value (or press Enter)" />
+                        </Grid>
+                        <TextBlock Text="{Binding KindHint}" Classes="hint" />
+                        <TextBlock Text="{Binding Description}" TextWrapping="Wrap" MaxHeight="200" />
+                    </StackPanel>
+
+                    <Button Grid.Row="1" x:Name="BulkEditButton" Content="Apply to Many Props..." Padding="5,5" HorizontalContentAlignment="Center" Command="{Binding Bulk.ApplyCommand}"
+                            HorizontalAlignment="Stretch" Margin="0,8,0,0"
+                            ToolTip.Tip="Apply the current value, model or placement to multiple props (Ctrl+B). Enter 1*2 to double each value." />
+
+                    <DockPanel Grid.Row="2" Margin="0,12,0,0" DataContext="{Binding Editor.Placements}" x:DataType="local:PlacementPickerViewModel">
+                        <TextBlock DockPanel.Dock="Top" Text="{Binding Title}" Classes="category" TextWrapping="Wrap" />
+                        <Button DockPanel.Dock="Bottom" x:Name="UsePlacementButton" Content="Use Selected Placement" FontSize="13" Padding="2,5" HorizontalContentAlignment="Center" Command="{Binding UseCommand}"
+                                HorizontalAlignment="Stretch" Margin="0,6,0,0" />
+                        <TextBlock DockPanel.Dock="Bottom" x:Name="PlacementInfo" Text="{Binding Info}" TextWrapping="Wrap" Margin="0,6,0,0" />
+                        <ListBox x:Name="PlacementList" Classes="hscroll" ItemsSource="{Binding Placements}" SelectedItem="{Binding SelectedPlacement}"
+                                 DoubleTapped="PlacementList_DoubleTapped" />
+                    </DockPanel>
+                </Grid>
+            </Border>
+
+            <!-- template selection and csv creation. -->
+            <Border Grid.Row="0" Grid.Column="8" Classes="group" Margin="0,0,0,8">
+                <StackPanel Spacing="6">
+                    <!-- wrap the picker below its label on narrow windows. -->
+                    <WrapPanel ItemSpacing="8" LineSpacing="4">
+                        <TextBlock Text="Biome template (csv):" VerticalAlignment="Center" Opacity="0.7" />
+                        <StackPanel Orientation="Horizontal" Spacing="12">
+                            <ComboBox x:Name="TemplateChoice" ItemsSource="{Binding Template.Templates}" SelectedItem="{Binding Template.SelectedTemplate}"
+                                      Width="170"
+                                      ToolTip.Tip="Choose a CSV file from Templates to supply suggested props." />
+                            <Button x:Name="MakeTemplateButton" Classes="link" Content="Make CSV" Command="{Binding MakeTemplate.MakeCommand}"
+                                    VerticalAlignment="Center"
+                                    ToolTip.Tip="Create a CSV template from the props in Imports." />
+                        </StackPanel>
+                    </WrapPanel>
+                    <WrapPanel ItemSpacing="12" LineSpacing="4">
+                        <CheckBox x:Name="GenerateFromTemplate" Content="Generate from selected csv" IsChecked="{Binding Template.GenerateFromTemplate}"
+                                  ToolTip.Tip="Limit new biomes and props to models in the selected CSV." />
+                        <Button x:Name="RefreshSuggestionsButton" Content="Refresh Suggested Props" Command="{Binding Template.RefreshSuggestionsCommand}"
+                                ToolTip.Tip="Refresh suggestions for every biome using matching model paths in the selected CSV." />
+                        <CheckBox x:Name="ListTemplateModels" Content="List csv models/placements" IsChecked="{Binding Template.ListTemplateModels}"
+                                  ToolTip.Tip="Show only the models and placements listed in the selected CSV." />
+                    </WrapPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- preview and model selection tabs. -->
+            <Border Grid.Row="1" Grid.Column="8" Classes="panel">
+                <TabControl x:Name="RightTabs" Classes="small panelTabs" Padding="0,6,0,0" SelectedIndex="{Binding RightTabIndex}">
+                    <TabItem Header="Preview">
+                        <ScrollViewer DataContext="{Binding Preview}" x:DataType="local:PreviewViewModel" HorizontalScrollBarVisibility="Disabled">
+                            <StackPanel Spacing="6" Margin="0,0,10,0">
+                                <TextBlock x:Name="PreviewBiomeText" Text="{Binding BiomeText}" Foreground="{StaticResource InfoBrush}" TextWrapping="Wrap" />
+                                <WrapPanel>
+                                    <CheckBox Content="Colour biomes" IsChecked="{Binding ColourBiomes}" Margin="0,0,10,0"
+                                              ToolTip.Tip="Color each biome by its estimated performance impact." />
+                                    <CheckBox Content="Ignore detail warnings" IsChecked="{Binding IgnoreDetailWarnings}"
+                                              ToolTip.Tip="Ignore detail warnings when assigning colors. Detail objects still count toward total load." />
+                                </WrapPanel>
+                                <WrapPanel x:Name="RatingLegend">
+                                    <TextBlock Text="Heavy" Foreground="{StaticResource RatingHeavyBrush}" Background="{StaticResource RatingHeavyBackBrush}" Classes="legend" />
+                                    <TextBlock Text="High" Foreground="{StaticResource RatingHighBrush}" Background="{StaticResource RatingHighBackBrush}" Classes="legend" />
+                                    <TextBlock Text="Warnings" Foreground="{StaticResource RatingWarningsBrush}" Classes="legend" />
+                                    <TextBlock Text="Normal" Classes="legend" />
+                                    <TextBlock Text="Light" Foreground="{StaticResource RatingLightBrush}" Classes="legend" />
+                                    <TextBlock Text="Very light" Foreground="{StaticResource RatingVeryLightBrush}" Classes="legend" />
+                                </WrapPanel>
+
+                                <TabControl Classes="small" Padding="0,6,0,0">
+                                    <TabItem Header="Map">
+                                        <StackPanel Spacing="6">
+                                            <Grid ColumnDefinitions="3*,6,2*">
+                                                <local:MapControl x:Name="MainMap" Map="{Binding Map}" Highlight="{Binding Highlight}" ShowPlayer="True" />
+                                                <local:SideViewControl Grid.Column="2" x:Name="SideView" Heights="{Binding Heights}" Gap="{Binding Gap}"
+                                                                       Highlight="{Binding Highlight}" Height="{Binding #MainMap.Bounds.Height}" />
+                                            </Grid>
+                                            <StackPanel Orientation="Horizontal" Spacing="6">
+                                                <Button Content="&#x2212;" Command="{Binding ZoomOutCommand}" ToolTip.Tip="Zoom out (or the mouse wheel): see rare props" />
+                                                <TextBlock Text="{Binding ExtentText}" VerticalAlignment="Center" MinWidth="80" TextAlignment="Center" />
+                                                <Button Content="+" Command="{Binding ZoomInCommand}" ToolTip.Tip="Zoom in: see small props" />
+                                            </StackPanel>
+                                            <Grid ColumnDefinitions="96,10,*">
+                                                <local:MapControl x:Name="DetailMap" Map="{Binding Detail}" Highlight="{Binding Highlight}" Width="96" Height="96" VerticalAlignment="Top" />
+                                                <StackPanel Grid.Column="2" Spacing="1">
+                                                    <TextBlock><Run Text="&#x25CF; " Foreground="#8ea4ff" /><Run Text="{Binding Counts[0]}" /></TextBlock>
+                                                    <TextBlock><Run Text="&#x25CF; " Foreground="#ef99c2" /><Run Text="{Binding Counts[1]}" /></TextBlock>
+                                                    <TextBlock><Run Text="&#x25CF; " Foreground="#5cc98a" /><Run Text="{Binding Counts[2]}" /></TextBlock>
+                                                    <TextBlock><Run Text="&#x25CF; " Foreground="{StaticResource InfoBrush}" /><Run Text="{Binding Counts[3]}" /></TextBlock>
+                                                    <TextBlock x:Name="PreviewNote" Text="{Binding Note}" Classes="hint" Margin="0,2,0,0" />
+                                                </StackPanel>
+                                            </Grid>
+                                            <TextBlock Text="{Binding PerformanceText}" TextWrapping="Wrap" />
+                                            <TextBlock x:Name="PreviewWarnings" Text="{Binding WarningsText}" TextWrapping="Wrap" Classes.danger="{Binding HasHeavyProps}" Classes="hint" />
+                                            <Button Classes="link" Content="{Binding DetailsText}" Command="{Binding ShowDetailsCommand}" IsVisible="{Binding DetailsText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+                                        </StackPanel>
+                                    </TabItem>
+                                    <TabItem Header="vs Vanilla">
+                                        <StackPanel Spacing="4">
+                                            <TextBlock Text="{Binding ComparisonIntro}" Classes="hint" />
+                                            <ItemsControl ItemsSource="{Binding Comparison}">
+                                                <ItemsControl.ItemTemplate>
+                                                    <DataTemplate x:DataType="local:ComparisonRow">
+                                                        <StackPanel Margin="0,6,0,0">
+                                                            <TextBlock Text="{Binding Title}" Classes="category" />
+                                                            <local:ComparisonBar VanillaAmounts="{Binding VanillaAmounts}" Amount="{Binding Amount}" />
+                                                            <TextBlock Text="{Binding Description}" TextWrapping="Wrap" />
+                                                        </StackPanel>
+                                                    </DataTemplate>
+                                                </ItemsControl.ItemTemplate>
+                                            </ItemsControl>
+                                            <TextBlock Text="{Binding ClosestText}" TextWrapping="Wrap" Margin="0,8,0,0" />
+                                            <TextBlock Classes="hint" Margin="0,8,0,0"
+                                                       Text="The dot marks your biome. The line marks a typical vanilla biome. Gray covers the middle 80% of vanilla values and light gray covers the middle 50%. Each bar uses a log scale. The total adds up density × coverage for each prop." />
+                                        </StackPanel>
+                                    </TabItem>
+                                </TabControl>
+                            </StackPanel>
+                        </ScrollViewer>
+                    </TabItem>
+                    <TabItem Header="Models &amp; Suggested">
+                        <Grid RowDefinitions="Auto,*,Auto,Auto,Auto,*,Auto" DataContext="{Binding Editor}" x:DataType="local:PropEditorViewModel">
+                            <TextBlock Classes="panelTitle" Text="{Binding Models.Title}" />
+                            <Panel Grid.Row="1">
+                                <TextBlock Classes="hint" Text="Select a prop in panel 2 to pick its model." IsVisible="{Binding !Models.HasProp}" />
+                                <ListBox x:Name="ModelList" Classes="hscroll" ItemsSource="{Binding Models.Models}" SelectedItem="{Binding Models.SelectedModel}"
+                                         DoubleTapped="ModelList_DoubleTapped">
+                                    <ListBox.ItemTemplate>
+                                        <DataTemplate x:DataType="local:ModelChoice">
+                                            <TextBlock Text="{Binding Label}" ToolTip.Tip="{Binding Path}" />
+                                        </DataTemplate>
+                                    </ListBox.ItemTemplate>
+                                </ListBox>
+                            </Panel>
+                            <Button Grid.Row="2" x:Name="UseModelButton" Content="Use Selected Model" Command="{Binding Models.UseCommand}"
+                                    HorizontalAlignment="Stretch" Margin="0,6,0,0" ToolTip.Tip="Double-click a model to switch without changing other prop settings." />
+
+                            <TextBlock Grid.Row="3" Text="Suggested Props" Classes="category" Margin="0,12,0,0" />
+                            <TextBlock Grid.Row="4" Classes="hint" Text="{Binding Suggestions.Hint}" />
+                            <ListBox Grid.Row="5" x:Name="SuggestionList" Classes="hscroll" ItemsSource="{Binding Suggestions.Suggestions}"
+                                     SelectedItem="{Binding Suggestions.SelectedSuggestion}" DoubleTapped="SuggestionList_DoubleTapped">
+                                <ListBox.ItemTemplate>
+                                    <DataTemplate x:DataType="local:SuggestionRow">
+                                        <StackPanel Orientation="Horizontal" Spacing="6">
+                                            <TextBlock Text="{Binding Label}" ToolTip.Tip="{Binding Label}" />
+                                            <TextBlock Text="{Binding CurrentMark}" FontSize="11" Opacity="0.6" VerticalAlignment="Center" />
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </ListBox.ItemTemplate>
+                            </ListBox>
+                            <Button Grid.Row="6" x:Name="UseSuggestionButton" Content="Replace Prop with Suggestion" Command="{Binding Suggestions.UseCommand}"
+                                    HorizontalAlignment="Stretch" Margin="0,6,0,0" ToolTip.Tip="Double-click a suggestion to replace the prop and all its settings." />
+                        </Grid>
+                    </TabItem>
+                </TabControl>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

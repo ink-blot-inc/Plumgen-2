@@ -1,0 +1,77 @@
+<!-- lilac marks navigation and primary actions. green creates, red removes, cyan links.
+     keep placement warnings visually distinct from actions and preview categories. -->
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- surfaces, darkest to lightest -->
+    <Color x:Key="WindowColor">#0e1217</Color>
+    <Color x:Key="PanelColor">#151b22</Color>
+    <Color x:Key="FieldColor">#1b232c</Color>
+    <Color x:Key="RaisedColor">#242e39</Color>
+    <Color x:Key="RaisedHoverColor">#303c49</Color>
+    <Color x:Key="BorderColor">#2c3743</Color>
+    <Color x:Key="BorderFocusColor">#56677a</Color>
+
+    <!-- text -->
+    <Color x:Key="TextColor">#ebe7dc</Color>
+    <Color x:Key="MutedTextColor">#8f9ba7</Color>
+    <Color x:Key="DisabledTextColor">#77838f</Color>
+
+    <!-- meanings -->
+    <Color x:Key="AccentColor">#bba5fa</Color>
+    <Color x:Key="AccentHoverColor">#d0bfff</Color>
+    <Color x:Key="AccentTextColor">#19142b</Color>
+    <Color x:Key="InfoColor">#62cbd2</Color>
+    <Color x:Key="CreateColor">#24785a</Color>
+    <Color x:Key="CreateHoverColor">#2d916d</Color>
+    <Color x:Key="DangerColor">#3b2226</Color>
+    <Color x:Key="DangerHoverColor">#58292f</Color>
+    <Color x:Key="DangerTextColor">#ffa596</Color>
+    <Color x:Key="SelectColor">#352c4e</Color>
+    <Color x:Key="SelectTextColor">#ddd1ff</Color>
+    <Color x:Key="OkColor">#86d7a0</Color>
+    <Color x:Key="WarnColor">#ffb89b</Color>
+    <Color x:Key="ErrorColor">#ff8f80</Color>
+
+    <!-- expand the scrollbar on hover. -->
+    <x:Double x:Key="ScrollBarSize">12</x:Double>
+
+    <SolidColorBrush x:Key="WindowBrush" Color="{StaticResource WindowColor}" />
+    <SolidColorBrush x:Key="PanelBrush" Color="{StaticResource PanelColor}" />
+    <SolidColorBrush x:Key="FieldBrush" Color="{StaticResource FieldColor}" />
+    <SolidColorBrush x:Key="RaisedBrush" Color="{StaticResource RaisedColor}" />
+    <SolidColorBrush x:Key="RaisedHoverBrush" Color="{StaticResource RaisedHoverColor}" />
+    <SolidColorBrush x:Key="BorderBrush" Color="{StaticResource BorderColor}" />
+    <SolidColorBrush x:Key="BorderFocusBrush" Color="{StaticResource BorderFocusColor}" />
+    <SolidColorBrush x:Key="TextBrush" Color="{StaticResource TextColor}" />
+    <SolidColorBrush x:Key="MutedTextBrush" Color="{StaticResource MutedTextColor}" />
+    <SolidColorBrush x:Key="DisabledTextBrush" Color="{StaticResource DisabledTextColor}" />
+    <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource AccentColor}" />
+    <SolidColorBrush x:Key="AccentHoverBrush" Color="{StaticResource AccentHoverColor}" />
+    <SolidColorBrush x:Key="AccentTextBrush" Color="{StaticResource AccentTextColor}" />
+    <SolidColorBrush x:Key="InfoBrush" Color="{StaticResource InfoColor}" />
+    <SolidColorBrush x:Key="CreateBrush" Color="{StaticResource CreateColor}" />
+    <SolidColorBrush x:Key="CreateHoverBrush" Color="{StaticResource CreateHoverColor}" />
+    <SolidColorBrush x:Key="DangerBrush" Color="{StaticResource DangerColor}" />
+    <SolidColorBrush x:Key="DangerHoverBrush" Color="{StaticResource DangerHoverColor}" />
+    <SolidColorBrush x:Key="DangerTextBrush" Color="{StaticResource DangerTextColor}" />
+    <SolidColorBrush x:Key="SelectBrush" Color="{StaticResource SelectColor}" />
+    <SolidColorBrush x:Key="SelectTextBrush" Color="{StaticResource SelectTextColor}" />
+    <SolidColorBrush x:Key="OkBrush" Color="{StaticResource OkColor}" />
+    <SolidColorBrush x:Key="WarnBrush" Color="{StaticResource WarnColor}" />
+    <SolidColorBrush x:Key="ErrorBrush" Color="{StaticResource ErrorColor}" />
+
+    <!-- biome ratings (panel 1, the preview legend): text, and a row background for the 2 worst -->
+    <SolidColorBrush x:Key="RatingHeavyBrush" Color="#f25c5c" />
+    <SolidColorBrush x:Key="RatingHeavyBackBrush" Color="#3b2226" />
+    <SolidColorBrush x:Key="RatingHighBrush" Color="#ff967b" />
+    <SolidColorBrush x:Key="RatingHighBackBrush" Color="#382631" />
+    <SolidColorBrush x:Key="RatingWarningsBrush" Color="#efadd5" />
+    <SolidColorBrush x:Key="RatingLightBrush" Color="#8d98a4" />
+    <SolidColorBrush x:Key="RatingVeryLightBrush" Color="#8fbd4b" />
+
+    <!-- original geometric title face. body text uses inter. -->
+    <FontFamily x:Key="HeadingFont">avares://PLUMGEN/Assets/Fonts#Plumgen Orbit</FontFamily>
+
+    <CornerRadius x:Key="ControlCornerRadius">2</CornerRadius>
+    <CornerRadius x:Key="OverlayCornerRadius">3</CornerRadius>
+</ResourceDictionary>

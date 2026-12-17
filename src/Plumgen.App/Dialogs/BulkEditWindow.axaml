@@ -1,0 +1,26 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Plumgen.App.Dialogs.BulkEditWindow"
+        SizeToContent="WidthAndHeight" CanResize="False" ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner" MinWidth="420">
+    <StackPanel Margin="20" Spacing="10" MaxWidth="560">
+        <TextBlock x:Name="Heading" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" />
+        <TextBlock x:Name="ChangeText" TextWrapping="Wrap" />
+
+        <TextBlock Text="1. In which biomes?" Classes="category" Margin="0,8,0,0" />
+        <RadioButton x:Name="SelectedBiomeOnly" GroupName="Where" IsChecked="True" />
+        <RadioButton x:Name="AllBiomes" GroupName="Where" />
+
+        <TextBlock Text="2. In which prop lists?" Classes="category" Margin="0,8,0,0" />
+        <CheckBox x:Name="DistantObjects" Content="Distant Objects" />
+        <CheckBox x:Name="Landmarks" Content="Landmarks" />
+        <CheckBox x:Name="Objects" Content="Objects" />
+        <CheckBox x:Name="DetailObjects" Content="Detail Objects" />
+
+        <TextBlock Text="Press Ctrl+Z to undo." Opacity="0.65" Margin="0,8,0,0" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+            <Button x:Name="ApplyButton" Content="Apply Bulk Edit" IsDefault="True" MinWidth="80" />
+            <Button x:Name="CancelButton" Content="Cancel" IsCancel="True" MinWidth="80" />
+        </StackPanel>
+    </StackPanel>
+</Window>

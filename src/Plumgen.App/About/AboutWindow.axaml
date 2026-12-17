@@ -1,0 +1,68 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="using:Plumgen.App.About"
+        x:Class="Plumgen.App.About.AboutWindow"
+        x:DataType="local:AboutViewModel"
+        Title="About PLUMGEN" Icon="/Assets/plumgen.ico"
+        Width="760" Height="640" MinWidth="560" MinHeight="420" ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner">
+    <Window.Styles>
+        <Style Selector="TextBlock.hint">
+            <Setter Property="Opacity" Value="0.7" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+        <Style Selector="TextBlock.title">
+            <Setter Property="Margin" Value="0,14,0,6" />
+        </Style>
+    </Window.Styles>
+
+    <DockPanel Margin="20">
+        <Button DockPanel.Dock="Bottom" x:Name="CloseButton" Content="Close" IsCancel="True" IsDefault="True"
+                HorizontalAlignment="Right" Margin="0,12,0,0" MinWidth="90" HorizontalContentAlignment="Center" />
+
+        <ScrollViewer>
+            <StackPanel Spacing="2">
+                <TextBlock x:Name="TitleText" Text="{Binding Title}" Classes="bigHeading" />
+                <TextBlock Text="A biome editor for No Man's Sky." Classes="hint" />
+                <TextBlock Text="{Binding Author}" Margin="0,8,0,0" />
+                <Button Classes="link" Content="Source code (GPL-3.0)" Command="{Binding OpenWebsiteCommand}" />
+                <TextBlock Text="Download new versions of PLUMGEN from Nexus Mods." Classes="hint" Margin="0,6,0,0" />
+                <TextBlock x:Name="DisclaimerText" Text="{Binding Disclaimer}" Classes="hint" Margin="0,6,0,0" />
+
+                <TextBlock Classes="title" Text="Folders" />
+                <Grid ColumnDefinitions="Auto,*,Auto" RowDefinitions="Auto,Auto">
+                    <TextBlock Text="Your files:" Classes="hint" VerticalAlignment="Center" Margin="0,0,10,0" />
+                    <SelectableTextBlock Grid.Column="1" Text="{Binding UserFilesFolder}" VerticalAlignment="Center"
+                                         ToolTip.Tip="The folder to import from, exported mods, presets, biome templates (csv)" />
+                    <Button Grid.Column="2" x:Name="OpenUserFilesButton" Classes="link" Content="Open" Command="{Binding OpenUserFilesCommand}" />
+                    <TextBlock Grid.Row="1" Text="PLUMGEN's data:" Classes="hint" VerticalAlignment="Center" Margin="0,0,10,0" />
+                    <SelectableTextBlock Grid.Row="1" Grid.Column="1" Text="{Binding AppDataFolder}" VerticalAlignment="Center"
+                                         ToolTip.Tip="Settings and local logs" />
+                    <Button Grid.Row="1" Grid.Column="2" x:Name="OpenAppDataButton" Classes="link" Content="Open" Command="{Binding OpenAppDataCommand}" />
+                </Grid>
+                <WrapPanel Margin="0,6">
+                    <Button Classes="link" Margin="0,0,14,0" Content="Imports" Command="{Binding OpenFolderCommand}" CommandParameter="Imports" />
+                    <Button Classes="link" Margin="0,0,14,0" Content="Exports" Command="{Binding OpenFolderCommand}" CommandParameter="Exports" />
+                    <Button Classes="link" Margin="0,0,14,0" Content="Presets" Command="{Binding OpenFolderCommand}" CommandParameter="Presets" />
+                    <Button Classes="link" Margin="0,0,14,0" Content="Templates" Command="{Binding OpenFolderCommand}" CommandParameter="Templates" />
+                    <Button Classes="link" Margin="0,0,14,0" Content="Vanilla biomes" Command="{Binding OpenFolderCommand}" CommandParameter="Biomes" />
+                    <Button Classes="link" Margin="0,0,14,0" Content="Vanilla models" Command="{Binding OpenFolderCommand}" CommandParameter="Models" />
+                </WrapPanel>
+                <StackPanel>
+                    <Button x:Name="CopyFromOldButton" Content="Copy from an Older PLUMGEN..." Command="{Binding CopyFromOldPlumgenCommand}"
+                            ToolTip.Tip="Copies the presets, biome templates (csv) and game folder of an older PLUMGEN (e.g. the Python version)" />
+                </StackPanel>
+                <TextBlock x:Name="MessageText" Text="{Binding Message}" TextWrapping="Wrap" Margin="0,6,0,0"
+                           IsVisible="{Binding Message, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+
+                <TextBlock Classes="title" Text="Third-party software" />
+                <Border Height="220" BorderThickness="1" BorderBrush="{StaticResource BorderBrush}" Background="{StaticResource FieldBrush}" CornerRadius="4">
+                    <ScrollViewer HorizontalScrollBarVisibility="Auto">
+                        <SelectableTextBlock x:Name="NoticesText" Text="{Binding Notices}" Margin="8" FontSize="11"
+                                             FontFamily="Consolas, DejaVu Sans Mono, monospace" />
+                    </ScrollViewer>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </DockPanel>
+</Window>

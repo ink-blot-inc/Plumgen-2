@@ -1,0 +1,118 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="using:Plumgen.App.BuildBiomes"
+             x:Class="Plumgen.App.BuildBiomes.StartView"
+             x:DataType="local:BuildBiomesViewModel">
+    <UserControl.Styles>
+        <Style Selector="Button.start">
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+            <Setter Property="Padding" Value="18,14" />
+            <Setter Property="CornerRadius" Value="5" />
+        </Style>
+        <Style Selector="TextBlock.action">
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="FontSize" Value="16" />
+        </Style>
+        <Style Selector="TextBlock.detail">
+            <Setter Property="Opacity" Value="0.86" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+        <Style Selector="Button.link">
+            <Setter Property="Padding" Value="0,4" />
+        </Style>
+    </UserControl.Styles>
+
+    <Border x:Name="GetStarted" IsVisible="{Binding !Biomes.HasBiomes}" MaxWidth="1020" VerticalAlignment="Center">
+        <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+            <StackPanel Spacing="22" Margin="12">
+                <Grid ColumnDefinitions="*,Auto">
+                    <StackPanel VerticalAlignment="Center" Spacing="9">
+                        <TextBlock Classes="bigHeading" Text="PLUMGEN" FontSize="30" LetterSpacing="3" />
+                        <TextBlock Text="Build a biome, choose where it appears, then export your No Man’s Sky mod."
+                                   FontSize="15" TextWrapping="Wrap" Opacity="0.85" />
+                    </StackPanel>
+                    <!-- an original landscape drawn with the same palette as the editor. -->
+                    <Canvas Grid.Column="1" Width="360" Height="98" ClipToBounds="True" IsHitTestVisible="False">
+                        <Ellipse Canvas.Left="205" Canvas.Top="6" Width="82" Height="82" Fill="{StaticResource AccentBrush}" />
+                        <Ellipse Canvas.Left="173" Canvas.Top="18" Width="10" Height="10" Fill="{StaticResource InfoBrush}" />
+                        <Path Stroke="#879CAB" Data="M70,35 h4 m-2,-2 v4 M139,12 h2 M312,27 h5 m-2.5,-2.5 v5 M189,45 h3 M332,15 h2 M104,24 h2" />
+                        <Path Fill="#36616D" Data="M24,98 L109,48 122,53 149,39 193,64 248,30 265,45 277,43 357,98 Z" />
+                        <Path Fill="#83C6CA" Data="M205,57 L248,30 265,45 250,38 246,45 243,40 Z M121,54 L149,39 168,50 150,45 144,50 144,46 Z" />
+                        <Path Fill="#203C49" Data="M65,98 L126,65 135,67 155,56 214,81 282,57 299,61 337,48 360,61 360,98 Z" />
+                        <Path Fill="#14272F" Data="M0,98 L81,74 90,75 104,71 126,80 177,78 218,93 260,83 273,86 331,72 360,78 360,98 Z" />
+                        <Path Fill="#0E161C" Data="M0,98 L64,88 77,89 68,89 76,73 72,73 80,57 87,73 84,73 92,88 91,88 112,90 102,90 111,68 106,68 115,47 124,68 119,68 128,90 194,98 Z M227,98 L293,87 300,74 296,74 303,58 310,74 307,74 313,85 320,84 312,84 325,62 318,62 331,34 343,62 337,62 347,82 360,79 360,98 Z" />
+                    </Canvas>
+                </Grid>
+
+                <Grid ColumnDefinitions="1.5*,*" ColumnSpacing="28">
+                    <StackPanel Spacing="12">
+                        <TextBlock Classes="heading" Text="GET STARTED" />
+                        <Button x:Name="StartNewBiome" Classes="start create" Command="{Binding Generation.NewBiomeCommand}"
+                                AutomationProperties.Name="Generate a new biome">
+                            <Grid ColumnDefinitions="34,*">
+                                <PathIcon Width="18" Height="18" Data="M9 1 h2 v8 h8 v2 h-8 v8 h-2 v-8 h-8 v-2 h8 Z" />
+                                <StackPanel Grid.Column="1" Spacing="4">
+                                    <TextBlock Classes="action" Text="Generate a new biome" />
+                                    <TextBlock Classes="detail" Text="Start with a mix of trees, rocks and other props you can edit." />
+                                </StackPanel>
+                            </Grid>
+                        </Button>
+                        <Button x:Name="StartPreset" Classes="start" Command="{Binding Presets.LoadCommand}"
+                                AutomationProperties.Name="Load presets">
+                            <Grid ColumnDefinitions="34,*">
+                                <PathIcon Width="18" Height="18" Data="M0 5 L10 0 20 5 10 10 Z M0 9 L2 8 10 12 18 8 20 9 10 14 Z M0 13 L2 12 10 16 18 12 20 13 10 18 Z" />
+                                <StackPanel Grid.Column="1" Spacing="4">
+                                    <TextBlock Classes="action" Text="Load presets" />
+                                    <TextBlock Classes="detail" Text="Choose from the included biomes or ones you’ve saved." />
+                                </StackPanel>
+                            </Grid>
+                        </Button>
+                        <Button x:Name="StartImport" Classes="start" Command="{Binding ImportCommand}"
+                                AutomationProperties.Name="Import BIOMES folder">
+                            <Grid ColumnDefinitions="34,*">
+                                <PathIcon Width="18" Height="18" Data="M9 0 H11 V9 L15 5 16.5 6.5 10 13 3.5 6.5 5 5 9 9 Z M1 12 H3 V16 H17 V12 H19 V18 H1 Z" />
+                                <StackPanel Grid.Column="1" Spacing="4">
+                                    <TextBlock Classes="action" Text="Import BIOMES folder" />
+                                    <TextBlock Classes="detail" Text="Copy a BIOMES folder, mod folder or .pak file into Imports." />
+                                </StackPanel>
+                            </Grid>
+                        </Button>
+                        <WrapPanel ItemSpacing="18">
+                            <Button Classes="link" Content="Open Imports folder" Command="{Binding OpenImportFolderCommand}"
+                                    ToolTip.Tip="{Binding ImportFolderPath}" />
+                            <Button Classes="link" Content="Choose folders…" Command="{Binding ChooseFoldersCommand}"
+                                    ToolTip.Tip="Review folders before importing, even for a single BIOMES folder." />
+                        </WrapPanel>
+                    </StackPanel>
+
+                    <Border Grid.Column="1" Classes="panel" Padding="22,18">
+                        <StackPanel Spacing="10">
+                            <TextBlock Classes="heading" Text="GENERATION OPTIONS" />
+                            <TextBlock Classes="detail" Text="You can change these settings later in the editor." />
+                            <StackPanel Orientation="Horizontal" Spacing="20">
+                                <Button Classes="link" Content="Configure density" Command="{Binding Generation.ConfigureCommand}" />
+                                <Button Classes="link" Content="Generate several…" Command="{Binding Generation.GenerateSeveralCommand}" />
+                            </StackPanel>
+                            <TextBlock Text="Biome template (CSV)" />
+                            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="14">
+                                <ComboBox x:Name="StartTemplate" ItemsSource="{Binding Template.Templates}" SelectedItem="{Binding Template.SelectedTemplate}" PlaceholderText="Choose a CSV…"
+                                          HorizontalAlignment="Stretch" AutomationProperties.Name="Biome template" />
+                                <Button Grid.Column="1" Classes="link" Content="Make CSV" Command="{Binding MakeTemplate.MakeCommand}"
+                                        ToolTip.Tip="Create a template from a mod in the Imports folder." />
+                            </Grid>
+                            <CheckBox Content="Only use models from this template" IsChecked="{Binding Template.GenerateFromTemplate}" />
+                            <Separator Margin="0,4" />
+                            <Button Classes="link" Content="Bulk import &amp; update…" Command="{Binding UpdateSeveralModsCommand}"
+                                    ToolTip.Tip="Update each mod in Imports separately for the current game." />
+                        </StackPanel>
+                    </Border>
+                </Grid>
+                <DockPanel>
+                    <Button DockPanel.Dock="Right" Classes="link" Content="Quick Start guide (F1)" Command="{Binding QuickStartCommand}" />
+                    <TextBlock VerticalAlignment="Center" Text="Save biomes as presets or export your mod before closing. PLUMGEN doesn’t autosave." Opacity="0.8" />
+                </DockPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Border>
+</UserControl>

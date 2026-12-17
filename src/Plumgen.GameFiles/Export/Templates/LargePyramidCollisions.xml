@@ -1,0 +1,95 @@
+
+    <Property value="TkSceneNodeData">
+      <Property name="Name" value="CHILD1" />
+      <Property name="NameHash" value="182068161" />
+      <Property name="Type" value="LOCATOR" />
+      <Property name="Transform" value="TkTransformData">
+        <Property name="TransX" value="0" />
+        <Property name="TransY" value="0" />
+        <Property name="TransZ" value="0" />
+        <Property name="RotX" value="0" />
+        <Property name="RotY" value="0" />
+        <Property name="RotZ" value="0" />
+        <Property name="ScaleX" value="1" />
+        <Property name="ScaleY" value="1" />
+        <Property name="ScaleZ" value="1" />
+      </Property>
+      <Property name="Attributes">
+        <Property value="TkSceneNodeAttributeData">
+          <Property name="Name" value="ATTACHMENT" />
+          <Property name="Value" value="MODELS\PLANETS\BIOMES\COMMON\BUILDINGS\PARTS\BUILDABLEPARTS\SHAREDDATA\ENTITIES\PHYSICS.ENTITY.MBIN" />
+        </Property>
+      </Property>
+      <Property name="Children">
+        <Property value="TkSceneNodeData">
+          <Property name="Name" value="CUSTOMMODELS\TREESPINE\DOESNTMATTER" />
+          <Property name="NameHash" value="793066182" />
+          <Property name="Type" value="COLLISION" />
+          <Property name="Transform" value="TkTransformData">
+            <Property name="TransX" value="0" />
+            <Property name="TransY" value="-1.18213" />
+            <Property name="TransZ" value="1.81038" />
+            <Property name="RotX" value="-0.000003" />
+            <Property name="RotY" value="-0.000008" />
+            <Property name="RotZ" value="43.2926" />
+            <Property name="ScaleX" value="25.036" />
+            <Property name="ScaleY" value="17.2584" />
+            <Property name="ScaleZ" value="29.1401" />
+          </Property>
+          <Property name="Attributes">
+            <Property value="TkSceneNodeAttributeData">
+              <Property name="Name" value="TYPE" />
+              <Property name="Value" value="Box" />
+            </Property>
+            <Property value="TkSceneNodeAttributeData">
+              <Property name="Name" value="WIDTH" />
+              <Property name="Value" value="25.036" />
+            </Property>
+            <Property value="TkSceneNodeAttributeData">
+              <Property name="Name" value="HEIGHT" />
+              <Property name="Value" value="17.2584" />
+            </Property>
+            <Property value="TkSceneNodeAttributeData">
+              <Property name="Name" value="DEPTH" />
+              <Property name="Value" value="29.1401" />
+            </Property>
+          </Property>
+          <Property name="Children" />
+        </Property>
+        <Property value="TkSceneNodeData">
+          <Property name="Name" value="CUSTOMMODELS\TREESPINE\DOESNTMATTER" />
+          <Property name="NameHash" value="793066182" />
+          <Property name="Type" value="COLLISION" />
+          <Property name="Transform" value="TkTransformData">
+            <Property name="TransX" value="-0.000004" />
+            <Property name="TransY" value="-0.000009" />
+            <Property name="TransZ" value="-1.97872" />
+            <Property name="RotX" value="0" />
+            <Property name="RotY" value="0" />
+            <Property name="RotZ" value="50.8707" />
+            <Property name="ScaleX" value="25.293" />
+            <Property name="ScaleY" value="11.5588" />
+            <Property name="ScaleZ" value="12.9888" />
+          </Property>
+          <Property name="Attributes">
+            <Property value="TkSceneNodeAttributeData">
+              <Property name="Name" value="TYPE" />
+              <Property name="Value" value="Box" />
+            </Property>
+            <Property value="TkSceneNodeAttributeData">
+              <Property name="Name" value="WIDTH" />
+              <Property name="Value" value="25.293" />
+            </Property>
+            <Property value="TkSceneNodeAttributeData">
+              <Property name="Name" value="HEIGHT" />
+              <Property name="Value" value="11.5588" />
+            </Property>
+            <Property value="TkSceneNodeAttributeData">
+              <Property name="Name" value="DEPTH" />
+              <Property name="Value" value="12.9888" />
+            </Property>
+          </Property>
+          <Property name="Children" />
+        </Property>
+      </Property>
+    </Property>

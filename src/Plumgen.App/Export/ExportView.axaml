@@ -1,0 +1,147 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="using:Plumgen.App.Export"
+             x:Class="Plumgen.App.Export.ExportView"
+             x:DataType="local:ExportViewModel">
+    <UserControl.Styles>
+        <Style Selector="Border.panel">
+            <Setter Property="Padding" Value="16,12" />
+        </Style>
+        <Style Selector="TextBlock.title">
+            <Setter Property="Margin" Value="0,0,0,10" />
+        </Style>
+        <Style Selector="TextBlock.hint">
+            <Setter Property="Opacity" Value="0.7" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+        <Style Selector="TextBlock.ok">
+            <Setter Property="Foreground" Value="{StaticResource OkBrush}" />
+        </Style>
+        <Style Selector="TextBlock.problem">
+            <Setter Property="Foreground" Value="{StaticResource WarnBrush}" />
+        </Style>
+        <!-- mark crash risks in red. -->
+        <Style Selector="TextBlock.serious">
+            <Setter Property="Foreground" Value="{StaticResource ErrorBrush}" />
+        </Style>
+        <Style Selector="TextBlock.label">
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="HorizontalAlignment" Value="Right" />
+            <Setter Property="Margin" Value="0,0,10,0" />
+        </Style>
+    </UserControl.Styles>
+
+    <Grid Margin="6,8,6,6" RowDefinitions="Auto,*,Auto">
+        <!-- live feedback stays in view even when a checklist or the settings need scrolling. -->
+        <Border x:Name="ProgressPanel" Classes="panel" Margin="0,0,0,12" IsVisible="{Binding IsExporting}">
+            <Grid RowDefinitions="Auto,8,Auto" ColumnDefinitions="Auto,*,Auto">
+                <TextBlock x:Name="StepText" FontWeight="SemiBold" Foreground="{StaticResource InfoBrush}"
+                           Text="{Binding StepText}" ToolTip.Tip="{Binding StepText}" MaxWidth="520" TextTrimming="CharacterEllipsis" />
+                <TextBlock Grid.Column="1" x:Name="WorkText" Text="{Binding WorkText}" Margin="16,0"
+                           TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding WorkText}" />
+                <TextBlock Grid.Column="2" Text="{Binding ProgressCount}" />
+                <ProgressBar Grid.Row="2" Grid.ColumnSpan="3" x:Name="ExportProgress" Minimum="0"
+                             Maximum="{Binding ProgressMaximum}" Value="{Binding ProgressValue}"
+                             IsIndeterminate="{Binding ProgressUnknown}" Foreground="{StaticResource AccentBrush}" Height="8" />
+            </Grid>
+        </Border>
+
+        <Border x:Name="ResultPanel" Classes="panel" Margin="0,0,0,12" IsVisible="{Binding ShowResult}">
+            <Grid ColumnDefinitions="Auto,*,Auto">
+                <TextBlock Classes="heading" Text="LAST EXPORT" Margin="0,2,18,0" />
+                <ScrollViewer Grid.Column="1" MaxHeight="76" Margin="0,0,16,0">
+                    <SelectableTextBlock x:Name="ResultText" Text="{Binding ResultText}" TextWrapping="Wrap" Margin="0,0,12,0" />
+                </ScrollViewer>
+                <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                    <Button x:Name="OpenFolderButton" Content="Open export folder" Command="{Binding OpenFolderCommand}" />
+                    <Button x:Name="SourceButton" Content="Source Files" Command="{Binding OpenSourceCommand}"
+                            IsVisible="{Binding SourceFolder, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"
+                            ToolTip.Tip="Open the editable files from this export." />
+                    <Button x:Name="InstallButton" Classes="create" Content="Ready to Install" Command="{Binding OpenInstallCommand}"
+                            IsVisible="{Binding InstallFolder, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"
+                            ToolTip.Tip="Open the folders to copy into GAMEDATA/MODS. Nothing is installed automatically." />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" x:Name="SettingsScroll">
+            <Grid ColumnDefinitions="*,12,*" RowDefinitions="Auto,12,Auto" VerticalAlignment="Top" IsEnabled="{Binding !IsExporting}">
+                <Border Classes="panel">
+                    <StackPanel>
+                        <TextBlock Classes="title" Text="NAME YOUR MOD" />
+                        <TextBlock Classes="hint" Margin="0,0,0,10"
+                                   Text="The Biomes folder contains your props. The Spawner folder controls where they appear. Give both folders the same name to combine them." />
+                        <Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,6,Auto,6,Auto"
+                              ToolTip.Tip="Use letters, numbers, spaces, underscores, hyphens and periods.">
+                            <TextBlock Classes="label" Text="Author (optional)" />
+                            <TextBox Grid.Column="1" x:Name="AuthorBox" Text="{Binding Author}" />
+                            <TextBlock Grid.Row="2" Classes="label" Text="Biomes folder" />
+                            <TextBox Grid.Row="2" Grid.Column="1" x:Name="BiomesNameBox" Text="{Binding BiomesName}" />
+                            <TextBlock Grid.Row="4" Classes="label" Text="Spawner folder" />
+                            <TextBox Grid.Row="4" Grid.Column="1" x:Name="SpawnerNameBox" Text="{Binding SpawnerName}" />
+                        </Grid>
+                        <TextBlock x:Name="NameError" Margin="0,10,0,0" Classes="serious" Text="{Binding NameProblem}"
+                                   TextWrapping="Wrap" IsVisible="{Binding NameProblem, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+                        <TextBlock x:Name="PreviewText" Margin="0,10,0,0" Text="{Binding Preview}" IsVisible="{Binding !#NameError.IsVisible}"
+                                   TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Preview}" Foreground="{StaticResource InfoBrush}" />
+                        <TextBlock Classes="hint" Margin="0,4,0,0" Text="PLUMGEN saves each export in a separate dated folder." />
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Column="2" Classes="panel">
+                    <DockPanel>
+                        <TextBlock DockPanel.Dock="Top" Classes="title" Text="BEFORE YOU EXPORT" />
+                        <ScrollViewer x:Name="ChecklistScroll" MaxHeight="200" VerticalAlignment="Top">
+                            <ItemsControl x:Name="Checklist" ItemsSource="{Binding Checklist}">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate x:DataType="local:ChecklistItem">
+                                        <Grid ColumnDefinitions="22,*,Auto" Margin="0,2">
+                                            <TextBlock Text="{Binding Mark}" Classes.ok="{Binding IsOk}" Classes.problem="{Binding IsWarning}" Classes.serious="{Binding IsSerious}" FontWeight="Bold" />
+                                            <TextBlock Grid.Column="1" Text="{Binding Text}" TextWrapping="Wrap" Classes.serious="{Binding IsSerious}" />
+                                            <Button Grid.Column="2" Classes="link" Content="{Binding StepLink}" IsVisible="{Binding HasStep}" Margin="8,0,0,0"
+                                                    Command="{Binding $parent[UserControl].((local:ExportViewModel)DataContext).GoToStepCommand}"
+                                                    CommandParameter="{Binding Step}" VerticalAlignment="Top" />
+                                            <Button Grid.Column="2" Classes="link" Content="Get it" IsVisible="{Binding HasUrl}" Margin="8,0,0,0"
+                                                    Command="{Binding $parent[UserControl].((local:ExportViewModel)DataContext).OpenLinkCommand}"
+                                                    CommandParameter="{Binding Url}" VerticalAlignment="Top" ToolTip.Tip="{Binding Url}" />
+                                        </Grid>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </DockPanel>
+                </Border>
+
+                <Border Grid.Row="2" Classes="panel">
+                    <StackPanel>
+                        <TextBlock Classes="title" Text="MODELS" />
+                        <CheckBox x:Name="UpdatedModelsBox" Content="Export updated models" IsChecked="{Binding UpdatedModels}" />
+                        <TextBlock Classes="hint" Margin="28,0,0,8" Text="Includes collision fixes for older trees, buildings and other props." />
+                        <CheckBox x:Name="CustomHqTreesBox" Content="Export custom HQ trees" IsChecked="{Binding CustomHqTrees}" />
+                        <TextBlock Classes="hint" Margin="28,0,0,0" Text="Builds colorful and leafless tree variants from your game files." />
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Row="2" Grid.Column="2" Classes="panel">
+                    <StackPanel>
+                        <TextBlock Classes="title" Text="MBINCOMPILER" />
+                        <DockPanel Margin="0,0,0,6">
+                            <Button DockPanel.Dock="Right" x:Name="CheckCompilerButton" Content="Check now"
+                                    Command="{Binding CheckCompilerCommand}" Margin="10,0,0,0" />
+                            <TextBlock VerticalAlignment="Center" TextWrapping="Wrap" Text="{Binding CompilerStatus}" />
+                        </DockPanel>
+                        <CheckBox x:Name="AutoCheckCompilerBox" IsChecked="{Binding CheckCompilerAutomatically, Mode=TwoWay}"
+                                  Content="Check GitHub on the first export each session" />
+                        <TextBlock Classes="hint" Margin="28,0,0,0" Text="Use Check now for a manual check. Downloads always require your approval." />
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </ScrollViewer>
+
+        <Grid Grid.Row="2" Margin="0,8,0,0">
+            <Button x:Name="BackButton" Content="◀ Back to Spawner" Command="{Binding BackCommand}" HorizontalAlignment="Left" />
+            <Button x:Name="ExportButton" Content="Export Mod" Classes="accent" MinWidth="140"
+                    HorizontalContentAlignment="Center" HorizontalAlignment="Right" Command="{Binding ExportCommand}" />
+        </Grid>
+    </Grid>
+</UserControl>

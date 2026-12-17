@@ -1,0 +1,62 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:build="using:Plumgen.App.BuildBiomes"
+        x:Class="Plumgen.App.Dialogs.ValidateWindow"
+        x:DataType="build:ValidateOptionsViewModel"
+        Title="Validate All Biomes" Width="940" MinWidth="920" Height="630" MinHeight="460"
+        ShowInTaskbar="False" WindowStartupLocation="CenterOwner">
+    <Window.Styles>
+        <Style Selector="TextBlock.groupTitle">
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Foreground" Value="{StaticResource InfoBrush}" />
+        </Style>
+    </Window.Styles>
+    <Window.DataTemplates>
+        <!-- one group: its title, 'select all', and its checkboxes -->
+        <DataTemplate x:DataType="build:OptionGroup">
+            <StackPanel Margin="0,0,0,8">
+                <StackPanel Orientation="Horizontal" Spacing="10" Margin="0,0,0,2">
+                    <TextBlock Classes="groupTitle" Text="{Binding Title}" />
+                    <Button Classes="link" Content="{Binding ToggleText}" Command="{Binding ToggleCommand}" IsVisible="{Binding HasToggle}" Padding="0" />
+                </StackPanel>
+                <ItemsControl ItemsSource="{Binding Options}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="build:OptionChoice">
+                            <StackPanel Margin="12,0,0,0">
+                                <CheckBox Content="{Binding Label}" IsChecked="{Binding IsChecked}" IsEnabled="{Binding IsEnabled}"
+                                          PointerEntered="OnOptionPointerEntered" MinHeight="27" Padding="6,0,0,0" />
+                                <TextBlock Text="{Binding Option.Help}" IsVisible="{Binding ShowsHelp}" TextWrapping="Wrap" Opacity="0.7"
+                                           Margin="28,0,0,4" MaxWidth="380" HorizontalAlignment="Left" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+        </DataTemplate>
+    </Window.DataTemplates>
+
+    <Grid Margin="20,14" RowDefinitions="Auto,*,Auto,Auto" RowSpacing="8">
+        <TextBlock Text="{Binding Intro}" Opacity="0.7" TextWrapping="Wrap" />
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <Grid ColumnDefinitions="*,24,*" Margin="0,6,12,0">
+                <ItemsControl ItemsSource="{Binding FixesColumns[0]}" />
+                <ItemsControl Grid.Column="2" ItemsSource="{Binding FixesColumns[1]}" />
+            </Grid>
+        </ScrollViewer>
+
+        <!-- reserve a fixed height so changing the hover text cannot resize the dialog. -->
+        <Border Grid.Row="2" Height="78" Padding="10,6" CornerRadius="4" Background="{StaticResource FieldBrush}">
+            <TextBlock x:Name="HelpText" Text="{Binding HelpText}" TextWrapping="Wrap" />
+        </Border>
+
+        <DockPanel Grid.Row="3" Margin="0,6,0,0">
+            <Button DockPanel.Dock="Right" x:Name="CancelButton" Content="Cancel" IsCancel="True" />
+            <Button DockPanel.Dock="Right" x:Name="ValidateButton" Content="Validate All Biomes" Classes="accent" IsDefault="True" Margin="0,0,8,0" />
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <Button x:Name="ResetButton" Content="Reset to Defaults" Command="{Binding ResetToDefaultsCommand}" />
+                <Button x:Name="AdvancedButton" Content="Advanced Settings..." Command="{Binding AdvancedCommand}" />
+                <TextBlock Text="{Binding AdvancedText}" Foreground="{StaticResource InfoBrush}" VerticalAlignment="Center" />
+            </StackPanel>
+        </DockPanel>
+    </Grid>
+</Window>

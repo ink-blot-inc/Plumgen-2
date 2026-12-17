@@ -1,0 +1,2400 @@
+[
+{
+"preset": "AtlasRises_Lushobjectsfull.json",
+"name": "Biomes/Test/AtlasRises_Lushobjectsfull",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "AtlasRises_Lushobjectsfull.json",
+"name": "Biomes/Test/AtlasRises_Lushobjectsfull_Lush",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "AtlasRises_Lushobjectsfull.json",
+"name": "Biomes/Test/AtlasRises_Lushobjectsfull_Hot_Coral",
+"words": [
+"coral",
+"hot",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "AtlasRises_Lushobjectsfull.json",
+"name": "Biomes/Test/AtlasRises_Lushobjectsfull_Frozen_Dead",
+"words": [
+"dead",
+"frozen",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "AtlasRises_Lushobjectsfull.json",
+"name": "Biomes/Test/AtlasRises_Lushobjectsfull_Industrial",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "AtlasRises_Lushobjectsfull.json",
+"name": "Biomes/Test/AtlasRises_Lushobjectsfull_Big_Biome",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Barrenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Barrenobjectsfull",
+"words": [
+"barren",
+"hot"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhivesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barreninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenpeacockbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Barrenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Barrenobjectsfull_Lush",
+"words": [
+"barren",
+"hot",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhivesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barreninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenpeacockbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Barrenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Barrenobjectsfull_Hot_Coral",
+"words": [
+"barren",
+"coral",
+"hot"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhivesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barreninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenpeacockbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Barrenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Barrenobjectsfull_Frozen_Dead",
+"words": [
+"barren",
+"dead",
+"frozen",
+"hot"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhivesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barreninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenpeacockbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Barrenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Barrenobjectsfull_Industrial",
+"words": [
+"barren",
+"hot"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhivesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barreninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenpeacockbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Barrenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Barrenobjectsfull_Big_Biome",
+"words": [
+"barren",
+"hot"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhivesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barreninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenpeacockbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Cavebiomefull.json",
+"name": "Biomes/Test/Foundation_Cavebiomefull",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Foundation_Cavebiomefull.json",
+"name": "Biomes/Test/Foundation_Cavebiomefull_Lush",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Cavebiomefull.json",
+"name": "Biomes/Test/Foundation_Cavebiomefull_Hot_Coral",
+"words": [
+"coral",
+"hot"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Cavebiomefull.json",
+"name": "Biomes/Test/Foundation_Cavebiomefull_Frozen_Dead",
+"words": [
+"dead",
+"frozen"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Cavebiomefull.json",
+"name": "Biomes/Test/Foundation_Cavebiomefull_Industrial",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Foundation_Cavebiomefull.json",
+"name": "Biomes/Test/Foundation_Cavebiomefull_Big_Biome",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Foundation_Frozenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Frozenobjectsfull",
+"words": [
+"frozen"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Frozenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Frozenobjectsfull_Lush",
+"words": [
+"frozen",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Frozenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Frozenobjectsfull_Hot_Coral",
+"words": [
+"coral",
+"frozen",
+"hot"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Frozenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Frozenobjectsfull_Frozen_Dead",
+"words": [
+"dead",
+"frozen"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Frozenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Frozenobjectsfull_Industrial",
+"words": [
+"frozen"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Frozenobjectsfull.json",
+"name": "Biomes/Test/Foundation_Frozenobjectsfull_Big_Biome",
+"words": [
+"frozen"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsdead.json",
+"name": "Biomes/Test/Foundation_Lushobjectsdead",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Foundation_Lushobjectsdead.json",
+"name": "Biomes/Test/Foundation_Lushobjectsdead_Lush",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsdead.json",
+"name": "Biomes/Test/Foundation_Lushobjectsdead_Hot_Coral",
+"words": [
+"coral",
+"hot"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsdead.json",
+"name": "Biomes/Test/Foundation_Lushobjectsdead_Frozen_Dead",
+"words": [
+"dead",
+"frozen"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsdead.json",
+"name": "Biomes/Test/Foundation_Lushobjectsdead_Industrial",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Foundation_Lushobjectsdead.json",
+"name": "Biomes/Test/Foundation_Lushobjectsdead_Big_Biome",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Foundation_Lushobjectsfull.json",
+"name": "Biomes/Test/Foundation_Lushobjectsfull",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsfull.json",
+"name": "Biomes/Test/Foundation_Lushobjectsfull_Lush",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsfull.json",
+"name": "Biomes/Test/Foundation_Lushobjectsfull_Hot_Coral",
+"words": [
+"coral",
+"hot",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsfull.json",
+"name": "Biomes/Test/Foundation_Lushobjectsfull_Frozen_Dead",
+"words": [
+"dead",
+"frozen",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsfull.json",
+"name": "Biomes/Test/Foundation_Lushobjectsfull_Industrial",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsfull.json",
+"name": "Biomes/Test/Foundation_Lushobjectsfull_Big_Biome",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectslow.json",
+"name": "Biomes/Test/Foundation_Lushobjectslow",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Foundation_Lushobjectslow.json",
+"name": "Biomes/Test/Foundation_Lushobjectslow_Lush",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectslow.json",
+"name": "Biomes/Test/Foundation_Lushobjectslow_Hot_Coral",
+"words": [
+"coral",
+"hot"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectslow.json",
+"name": "Biomes/Test/Foundation_Lushobjectslow_Frozen_Dead",
+"words": [
+"dead",
+"frozen"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectslow.json",
+"name": "Biomes/Test/Foundation_Lushobjectslow_Industrial",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Foundation_Lushobjectslow.json",
+"name": "Biomes/Test/Foundation_Lushobjectslow_Big_Biome",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Foundation_Lushobjectsmid.json",
+"name": "Biomes/Test/Foundation_Lushobjectsmid",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsmid.json",
+"name": "Biomes/Test/Foundation_Lushobjectsmid_Lush",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsmid.json",
+"name": "Biomes/Test/Foundation_Lushobjectsmid_Hot_Coral",
+"words": [
+"coral",
+"hot",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsmid.json",
+"name": "Biomes/Test/Foundation_Lushobjectsmid_Frozen_Dead",
+"words": [
+"dead",
+"frozen",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsmid.json",
+"name": "Biomes/Test/Foundation_Lushobjectsmid_Industrial",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Lushobjectsmid.json",
+"name": "Biomes/Test/Foundation_Lushobjectsmid_Big_Biome",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Radioactiveobjectsfull.json",
+"name": "Biomes/Test/Foundation_Radioactiveobjectsfull",
+"words": [
+"radioactive"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveglowbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivevariantbbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiobigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Radioactiveobjectsfull.json",
+"name": "Biomes/Test/Foundation_Radioactiveobjectsfull_Lush",
+"words": [
+"lush",
+"radioactive"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveglowbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivevariantbbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiobigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Radioactiveobjectsfull.json",
+"name": "Biomes/Test/Foundation_Radioactiveobjectsfull_Hot_Coral",
+"words": [
+"coral",
+"hot",
+"radioactive"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveglowbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivevariantbbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiobigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Radioactiveobjectsfull.json",
+"name": "Biomes/Test/Foundation_Radioactiveobjectsfull_Frozen_Dead",
+"words": [
+"dead",
+"frozen",
+"radioactive"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveglowbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivevariantbbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiobigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Radioactiveobjectsfull.json",
+"name": "Biomes/Test/Foundation_Radioactiveobjectsfull_Industrial",
+"words": [
+"radioactive"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveglowbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivevariantbbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiobigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Radioactiveobjectsfull.json",
+"name": "Biomes/Test/Foundation_Radioactiveobjectsfull_Big_Biome",
+"words": [
+"radioactive"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveglowbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivevariantbbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiobigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Scorchedobjectsfull.json",
+"name": "Biomes/Test/Foundation_Scorchedobjectsfull",
+"words": [
+"coral",
+"scorched"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugescorched\\hugescorchbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedshieldtreebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Scorchedobjectsfull.json",
+"name": "Biomes/Test/Foundation_Scorchedobjectsfull_Lush",
+"words": [
+"coral",
+"lush",
+"scorched"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugescorched\\hugescorchbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedshieldtreebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Scorchedobjectsfull.json",
+"name": "Biomes/Test/Foundation_Scorchedobjectsfull_Hot_Coral",
+"words": [
+"coral",
+"hot",
+"scorched"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugescorched\\hugescorchbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedshieldtreebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Scorchedobjectsfull.json",
+"name": "Biomes/Test/Foundation_Scorchedobjectsfull_Frozen_Dead",
+"words": [
+"coral",
+"dead",
+"frozen",
+"scorched"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugescorched\\hugescorchbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedshieldtreebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Scorchedobjectsfull.json",
+"name": "Biomes/Test/Foundation_Scorchedobjectsfull_Industrial",
+"words": [
+"coral",
+"scorched"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugescorched\\hugescorchbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedshieldtreebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Scorchedobjectsfull.json",
+"name": "Biomes/Test/Foundation_Scorchedobjectsfull_Big_Biome",
+"words": [
+"coral",
+"scorched"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugescorched\\hugescorchbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedshieldtreebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Toxicobjectsfull.json",
+"name": "Biomes/Test/Foundation_Toxicobjectsfull",
+"words": [
+"toxic"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugetoxic\\hugetoxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxiceggsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicsporesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxictentaclesbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Toxicobjectsfull.json",
+"name": "Biomes/Test/Foundation_Toxicobjectsfull_Lush",
+"words": [
+"lush",
+"toxic"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugetoxic\\hugetoxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxiceggsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicsporesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxictentaclesbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Toxicobjectsfull.json",
+"name": "Biomes/Test/Foundation_Toxicobjectsfull_Hot_Coral",
+"words": [
+"coral",
+"hot",
+"toxic"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugetoxic\\hugetoxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxiceggsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicsporesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxictentaclesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Toxicobjectsfull.json",
+"name": "Biomes/Test/Foundation_Toxicobjectsfull_Frozen_Dead",
+"words": [
+"dead",
+"frozen",
+"toxic"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugetoxic\\hugetoxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxiceggsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicsporesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxictentaclesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Toxicobjectsfull.json",
+"name": "Biomes/Test/Foundation_Toxicobjectsfull_Industrial",
+"words": [
+"toxic"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugetoxic\\hugetoxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxiceggsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicsporesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxictentaclesbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Toxicobjectsfull.json",
+"name": "Biomes/Test/Foundation_Toxicobjectsfull_Big_Biome",
+"words": [
+"toxic"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugetoxic\\hugetoxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxiceggsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicoceanbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicsporesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxictentaclesbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Underwaterfull.json",
+"name": "Biomes/Test/Foundation_Underwaterfull",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Foundation_Underwaterfull.json",
+"name": "Biomes/Test/Foundation_Underwaterfull_Lush",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Foundation_Underwaterfull.json",
+"name": "Biomes/Test/Foundation_Underwaterfull_Hot_Coral",
+"words": [
+"coral",
+"hot"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Underwaterfull.json",
+"name": "Biomes/Test/Foundation_Underwaterfull_Frozen_Dead",
+"words": [
+"dead",
+"frozen"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Foundation_Underwaterfull.json",
+"name": "Biomes/Test/Foundation_Underwaterfull_Industrial",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Foundation_Underwaterfull.json",
+"name": "Biomes/Test/Foundation_Underwaterfull_Big_Biome",
+"words": [],
+"sub_biomes": []
+},
+{
+"preset": "Origins_Frozenalienobjects.json",
+"name": "Biomes/Test/Origins_Frozenalienobjects",
+"words": [
+"frozen",
+"weird"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\beamstone\\beamsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\bonespire\\bonespirebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\contour\\contourbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\elbubble\\elbubblebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\fractalcube\\fractcubebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hexagon\\hexagonbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\houdiniprops\\houdinipropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hydrogarden\\hydrogardenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\irrishells\\irrishellsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\mstructures\\mstructbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\shards\\shardsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\wirecells\\wirecellsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Frozenalienobjects.json",
+"name": "Biomes/Test/Origins_Frozenalienobjects_Lush",
+"words": [
+"frozen",
+"lush",
+"weird"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\beamstone\\beamsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\bonespire\\bonespirebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\contour\\contourbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\elbubble\\elbubblebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\fractalcube\\fractcubebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hexagon\\hexagonbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\houdiniprops\\houdinipropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hydrogarden\\hydrogardenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\irrishells\\irrishellsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\mstructures\\mstructbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\shards\\shardsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\wirecells\\wirecellsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Frozenalienobjects.json",
+"name": "Biomes/Test/Origins_Frozenalienobjects_Hot_Coral",
+"words": [
+"coral",
+"frozen",
+"hot",
+"weird"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\beamstone\\beamsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\bonespire\\bonespirebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\contour\\contourbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\elbubble\\elbubblebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\fractalcube\\fractcubebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hexagon\\hexagonbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\houdiniprops\\houdinipropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hydrogarden\\hydrogardenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\irrishells\\irrishellsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\mstructures\\mstructbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\shards\\shardsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\wirecells\\wirecellsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Frozenalienobjects.json",
+"name": "Biomes/Test/Origins_Frozenalienobjects_Frozen_Dead",
+"words": [
+"dead",
+"frozen",
+"weird"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\beamstone\\beamsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\bonespire\\bonespirebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\contour\\contourbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\elbubble\\elbubblebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\fractalcube\\fractcubebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hexagon\\hexagonbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\houdiniprops\\houdinipropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hydrogarden\\hydrogardenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\irrishells\\irrishellsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\mstructures\\mstructbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\shards\\shardsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\wirecells\\wirecellsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Frozenalienobjects.json",
+"name": "Biomes/Test/Origins_Frozenalienobjects_Industrial",
+"words": [
+"frozen",
+"weird"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\beamstone\\beamsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\bonespire\\bonespirebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\contour\\contourbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\elbubble\\elbubblebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\fractalcube\\fractcubebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hexagon\\hexagonbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\houdiniprops\\houdinipropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hydrogarden\\hydrogardenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\irrishells\\irrishellsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\mstructures\\mstructbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\shards\\shardsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\wirecells\\wirecellsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Frozenalienobjects.json",
+"name": "Biomes/Test/Origins_Frozenalienobjects_Big_Biome",
+"words": [
+"frozen",
+"weird"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\beamstone\\beamsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\bonespire\\bonespirebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\contour\\contourbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\elbubble\\elbubblebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\fractalcube\\fractcubebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hexagon\\hexagonbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\houdiniprops\\houdinipropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hydrogarden\\hydrogardenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\irrishells\\irrishellsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\mstructures\\mstructbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\shards\\shardsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\wirecells\\wirecellsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Lushbigpropsobjectsfull.json",
+"name": "Biomes/Test/Origins_Lushbigpropsobjectsfull",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Origins_Lushbigpropsobjectsfull.json",
+"name": "Biomes/Test/Origins_Lushbigpropsobjectsfull_Lush",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Origins_Lushbigpropsobjectsfull.json",
+"name": "Biomes/Test/Origins_Lushbigpropsobjectsfull_Hot_Coral",
+"words": [
+"coral",
+"hot",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Origins_Lushbigpropsobjectsfull.json",
+"name": "Biomes/Test/Origins_Lushbigpropsobjectsfull_Frozen_Dead",
+"words": [
+"dead",
+"frozen",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Origins_Lushbigpropsobjectsfull.json",
+"name": "Biomes/Test/Origins_Lushbigpropsobjectsfull_Industrial",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Origins_Lushbigpropsobjectsfull.json",
+"name": "Biomes/Test/Origins_Lushbigpropsobjectsfull_Big_Biome",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Origins_Swampobjectsfull.json",
+"name": "Biomes/Test/Origins_Swampobjectsfull",
+"words": [
+"lush",
+"swamp"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampislandsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Swampobjectsfull.json",
+"name": "Biomes/Test/Origins_Swampobjectsfull_Lush",
+"words": [
+"lush",
+"swamp"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampislandsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Swampobjectsfull.json",
+"name": "Biomes/Test/Origins_Swampobjectsfull_Hot_Coral",
+"words": [
+"coral",
+"hot",
+"lush",
+"swamp"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Origins_Swampobjectsfull.json",
+"name": "Biomes/Test/Origins_Swampobjectsfull_Frozen_Dead",
+"words": [
+"dead",
+"frozen",
+"lush",
+"swamp"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Origins_Swampobjectsfull.json",
+"name": "Biomes/Test/Origins_Swampobjectsfull_Industrial",
+"words": [
+"lush",
+"swamp"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampislandsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Swampobjectsfull.json",
+"name": "Biomes/Test/Origins_Swampobjectsfull_Big_Biome",
+"words": [
+"lush",
+"swamp"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampislandsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Underwatercrystals.json",
+"name": "Biomes/Test/Origins_Underwatercrystals",
+"words": [
+"crystal"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcrystalsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Underwatercrystals.json",
+"name": "Biomes/Test/Origins_Underwatercrystals_Lush",
+"words": [
+"crystal",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcrystalsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Underwatercrystals.json",
+"name": "Biomes/Test/Origins_Underwatercrystals_Hot_Coral",
+"words": [
+"coral",
+"crystal",
+"hot"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcrystalsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Origins_Underwatercrystals.json",
+"name": "Biomes/Test/Origins_Underwatercrystals_Frozen_Dead",
+"words": [
+"crystal",
+"dead",
+"frozen"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcrystalsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Origins_Underwatercrystals.json",
+"name": "Biomes/Test/Origins_Underwatercrystals_Industrial",
+"words": [
+"crystal"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcrystalsbiome.MXML"
+]
+},
+{
+"preset": "Origins_Underwatercrystals.json",
+"name": "Biomes/Test/Origins_Underwatercrystals_Big_Biome",
+"words": [
+"crystal"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcrystalsbiome.MXML"
+]
+},
+{
+"preset": "Pathfinder_Lushobjectsfull.json",
+"name": "Biomes/Test/Pathfinder_Lushobjectsfull",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Pathfinder_Lushobjectsfull.json",
+"name": "Biomes/Test/Pathfinder_Lushobjectsfull_Lush",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Pathfinder_Lushobjectsfull.json",
+"name": "Biomes/Test/Pathfinder_Lushobjectsfull_Hot_Coral",
+"words": [
+"coral",
+"hot",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+]
+},
+{
+"preset": "Pathfinder_Lushobjectsfull.json",
+"name": "Biomes/Test/Pathfinder_Lushobjectsfull_Frozen_Dead",
+"words": [
+"dead",
+"frozen",
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+]
+},
+{
+"preset": "Pathfinder_Lushobjectsfull.json",
+"name": "Biomes/Test/Pathfinder_Lushobjectsfull_Industrial",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+},
+{
+"preset": "Pathfinder_Lushobjectsfull.json",
+"name": "Biomes/Test/Pathfinder_Lushobjectsfull_Big_Biome",
+"words": [
+"lush"
+],
+"sub_biomes": [
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML",
+"_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+]
+}
+]

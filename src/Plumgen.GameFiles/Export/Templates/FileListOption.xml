@@ -1,0 +1,9 @@
+
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="{index}">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="{subType}" />
+          </Property>
+          <Property name="Filename" value="{filename}" />
+          <Property name="Weight" value="{weight}" />
+          <Property name="PurpleSystemWeight" value="{purpleWeight}" />
+        </Property>

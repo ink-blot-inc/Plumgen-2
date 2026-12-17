@@ -1,0 +1,2544 @@
+{
+    "bfn_all_biome_files_weights": [
+        {
+            "Lush": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBIOME.MXML": "1 Standard 0.5"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHHQBIOME.MXML": "1 HighQuality 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROOMABIOME.MXML": "0.35 Variant_A 0.35"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROOMBBIOME.MXML": "0.35 Variant_B 0.35"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROCKYBIOME.MXML": "0.4 Variant_C 0.4"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROCKYWEIRDBIOME.MXML": "0.2 Variant_D 0.2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHHQTENTACLEBIOME.MXML": "0.2 HugeToxic 0.2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBUBBLESBIOME.MXML": "0.15 Bubble 0.25"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHINFESTEDBIOME.MXML": "0.15 Infested 0.05"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBIGPROPSBIOME.MXML": "0.2 HugeLush 0.2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SWAMP/SWAMPBIOME.MXML": "0.8 Swamp 0.05"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/JUNGLE/JUNGLEBIOME.MXML": "1.33 Worlds 2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FLORAL/FLORALBIOME.MXML": "0.35 HugePlant 0.7"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/ROCKY/ROCKBIOME.MXML": "0.25 HydroGarden 0.8"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHRUINSBIOME.MXML": "0.1 Structure 0.7"
+                }
+            ]
+        },
+        {
+            "Toxic": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICBIOME.MXML": "1 Standard 0.5"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICSPORESBIOME.MXML": "0.35 Variant_A 0.35"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICEGGSBIOME.MXML": "0.35 Variant_B 0.35"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICROCKYBIOME.MXML": "0.25 Variant_C 0.25"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICTENTACLESBIOME.MXML": "0.15 Variant_D 0.5"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICINFESTEDBIOME.MXML": "0.15 Infested 0.15"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICBIGPROPSBIOME.MXML": "0.2 HugeToxic 0.2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXIOUSBIOME.MXML": "1.33 Worlds 2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICRUINSBIOME.MXML": "0.05 Structure 0.8"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICOCEANBIOME.MXML": "0 Bubble 1.1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXREMIX/NOXREMIXBIOME.MXML": "0 Remix_A 1.33"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICISLANDSBIOME.MXML": "0 Remix_B 0.3"
+                }
+            ]
+        },
+        {
+            "Scorched": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDBIOME.MXML": "1 Standard 0.5"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDSHIELDTREEBIOME.MXML": "0.3 Variant_A 0.3"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHCORALBIOME.MXML": "0.3 Variant_B 0.3"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHBIGPROPSBIOME.MXML": "0.3 HugeScorch 0.3"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHINFESTEDBIOME.MXML": "0.12 Infested 0.12"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LAVA/LAVABIOME.MXML": "0.5 Lava 0"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTBIOME.MXML": "1.33 Worlds 2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDRUINSBIOME.MXML": "0.05 Structure 0.8"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHOCEANBIOME.MXML": "0 Bubble 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTREMIX/BURNTREMIXBIOME.MXML": "0 Remix_A 1.33"
+                }
+            ]
+        },
+        {
+            "Radioactive": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEBIOME.MXML": "1 Standard 0.5"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEGLOWBIOME.MXML": "0.4 Variant_A 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEVARIANTBBIOME.MXML": "0 Variant_B 0"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOSPIKECRYSTALSBIOME.MXML": "0.7 Variant_C 0.7"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOINFESTEDBIOME.MXML": "0.15 Infested 0.15"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOBIGPROPSBIOME.MXML": "0.2 HugeRock 0.2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADIATEDBIOME.MXML": "1.33 Worlds 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVERUINSBIOME.MXML": "0.05 Structure 0.7"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADREMIX/IRRADREMIXBIOME.MXML": "0 Remix_A 1.33"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEISLANDSBIOME.MXML": "0 Remix_B 0.4"
+                }
+            ]
+        },
+        {
+            "Frozen": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENBIOME.MXML": "1 Standard 0.5"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENHQBIOME.MXML": "1 HighQuality 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENPILLARBIOME.MXML": "0.4 Variant_A 0.4"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENROCKYBIOME.MXML": "0.5 Variant_B 0.5"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENROCKYWEIRDBIOME.MXML": "0.2 Variant_C 0.2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENBIGPROPSBIOME.MXML": "0.15 HugeRock 0.15"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENINFESTEDBIOME.MXML": "0.12 Infested 0.12"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZEROBIOME.MXML": "1.33 Worlds 2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENRUINSBIOME.MXML": "0.05 Structure 0.9"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZREMIX/SUBZREMIXBIOME.MXML": "0 Remix_A 1.1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENISLANDSBIOME.MXML": "0 Remix_B 0.3"
+                }
+            ]
+        },
+        {
+            "Barren": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENBIOME.MXML": "1 Standard 0.5"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENHQBIOME.MXML": "1 HighQuality 0.8"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENHIVESBIOME.MXML": "0.5 Variant_A 0.5"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENROCKYBIOME.MXML": "0.65 Variant_B 0.65"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENROCKYWEIRDBIOME.MXML": "0.2 Variant_C 0.2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENCORALBIOME.MXML": "0.35 Variant_D 0.35"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENINFESTEDBIOME.MXML": "0.12 Infested 0.12"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENBIGPROPSBIOME.MXML": "0.1 HugeRock 0.1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DESOLATE/DESOLATEBIOME.MXML": "1.33 Worlds 2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENPEACOCKBIOME.MXML": "0.3 HydroGarden 0.8"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENRUINSBIOME.MXML": "0.05 Structure 0.8"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOCEANBIOME.MXML": "0 Bubble 0.8"
+                }
+            ]
+        },
+        {
+            "Dead": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADBIOME.MXML": "1 Standard 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADFROZENBIOME.MXML": "0.6 Variant_A 0.6"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADFROZENWEIRDBIOME.MXML": "0.2 Variant_B 0.2"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADBIGPROPSBIOME.MXML": "0.2 HugeRock 0.2"
+                }
+            ]
+        },
+        {
+            "Weird": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/MSTRUCTURES/MSTRUCTBIOME.MXML": "1 Structure 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/BEAMSTONE/BEAMSBIOME.MXML": "1 Beam 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/HEXAGON/HEXAGONBIOME.MXML": "1 Hexagon 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/FRACTALCUBE/FRACTCUBEBIOME.MXML": "1 FractCube 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/ELBUBBLE/ELBUBBLEBIOME.MXML": "1 Bubble 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/SHARDS/SHARDSBIOME.MXML": "1 Shards 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/CONTOUR/CONTOURBIOME.MXML": "1 Contour 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/IRRISHELLS/IRRISHELLSBIOME.MXML": "1 Shell 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/BONESPIRE/BONESPIREBIOME.MXML": "1 BoneSpire 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/WIRECELLS/WIRECELLSBIOME.MXML": "1 WireCell 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/HYDROGARDEN/HYDROGARDENBIOME.MXML": "1 HydroGarden 1"
+                }
+            ]
+        },
+        {
+            "Red": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEUWPLANT/HUGEUVWPLANTBIOME.MXML": "1 HugePlant 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGELUSH/HUGELUSHBIOME.MXML": "1 HugeLush 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGERING/HUGERINGBIOME.MXML": "1 HugeRing 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEROCK/HUGEROCKBIOME.MXML": "1 HugeRock 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGESCORCHED/HUGESCORCHBIOME.MXML": "1 HugeScorch 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGETOXIC/HUGETOXICBIOME.MXML": "1 HugeToxic 1"
+                }
+            ]
+        },
+        {
+            "Green": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEUWPLANT/HUGEUVWPLANTBIOME.MXML": "1 HugePlant 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGELUSH/HUGELUSHBIOME.MXML": "1 HugeLush 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGERING/HUGERINGBIOME.MXML": "1 HugeRing 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEROCK/HUGEROCKBIOME.MXML": "1 HugeRock 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGESCORCHED/HUGESCORCHBIOME.MXML": "1 HugeScorch 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGETOXIC/HUGETOXICBIOME.MXML": "1 HugeToxic 1"
+                }
+            ]
+        },
+        {
+            "Blue": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEUWPLANT/HUGEUVWPLANTBIOME.MXML": "1 HugePlant 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGELUSH/HUGELUSHBIOME.MXML": "1 HugeLush 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGERING/HUGERINGBIOME.MXML": "1 HugeRing 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEROCK/HUGEROCKBIOME.MXML": "1 HugeRock 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGESCORCHED/HUGESCORCHBIOME.MXML": "1 HugeScorch 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGETOXIC/HUGETOXICBIOME.MXML": "1 HugeToxic 1"
+                }
+            ]
+        },
+        {
+            "Test": []
+        },
+        {
+            "Swamp": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SWAMP/SWAMPBIOME.MXML": "1 Standard 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SWAMP/SWAMPISLANDSBIOME.MXML": "0 Remix_B 0.4"
+                }
+            ]
+        },
+        {
+            "Lava": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LAVA/LAVABIOME.MXML": "1 Standard 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LAVA/LAVABIOME.MXML": "0 Remix_B 0.1"
+                }
+            ]
+        },
+        {
+            "Waterworld": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDROCKYBIOME.MXML": "1 Standard 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDCORALBIOME.MXML": "1 Variant_A 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDCRYSTALSBIOME.MXML": "1 Variant_B 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDDEADFROZENBIOME.MXML": "1 Variant_C 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDHOTBIOME.MXML": "1 Variant_D 1"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDFROZENBIOME.MXML": "1 Worlds 1"
+                }
+            ]
+        },
+        {
+            "GasGiant": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/GASGIANTS/GASGIANTSTANDARDBIOME.MXML": "1 Standard 1"
+                }
+            ]
+        },
+        {
+            "All": []
+        }
+    ],
+    "bfn_all_tile_types": {
+        "Cave 1": [
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/CAVE/CAVEBIOMEFULL.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/CAVE/CAVEBIOMEGRASSBUSHES.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/CAVE/CAVEBIOMESPARSETOXIC.MBIN"
+        ],
+        "Underwater 1": [
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERGASBAGS.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERCRYSTALS.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERCUCUMBERLIGHTS.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERCURVECORAL.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERMONOLITHS.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERFULL.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERCREEPY.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERTOWERS.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERFOREST.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERLEAFCORAL.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERFLESHPETALS.MBIN"
+        ],
+        "Mountain 1": [
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/MOUNTAIN/MOUNTAINROCKS.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/MOUNTAIN/MOUNTAINROCKSCRUB.MBIN"
+        ],
+        "Cave2 1": [
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/CAVEFULL.MBIN"
+        ],
+        "Underwater2 1": [
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERVFXOBJECTSFULL.MBIN"
+        ]
+    },
+    "bfn_all_valid_start_planets": [
+        "Toxic",
+        "Scorched",
+        "Radioactive",
+        "Frozen"
+    ],
+    "bfn_valid_purple_moon_biomes_planets": [
+        "Lush",
+        "Toxic",
+        "Scorched",
+        "Radioactive",
+        "Frozen",
+        "Barren",
+        "Dead",
+        "Weird",
+        "Red",
+        "Green",
+        "Blue",
+        "Swamp",
+        "Lava"
+    ],
+    "bfn_valid_giant_planet_biomes": [
+        "Lush",
+        "Toxic",
+        "Scorched",
+        "Radioactive",
+        "Frozen",
+        "Barren",
+        "Dead",
+        "Weird",
+        "Red",
+        "Green",
+        "Blue",
+        "Swamp",
+        "Lava"
+    ],
+    "all_biome_tile_types": [
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENBIGPROPSOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbigpropsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOBJECTSDEAD.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOBJECTSLOW.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOBJECTSMID.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENCORALOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrencoralbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENHIVESOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhivesbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENHQOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenhqbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENINFESTEDOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/RARE/INFESTATION.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barreninfestedbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOCEANOBJECTSA.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOCEANOBJECTSB.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOCEANOBJECTSC.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenoceanbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENPEACOCKOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenpeacockbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENROCKYOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockybiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENROCKYWEIRDOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenrockyweirdbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENRUINSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenruinsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\burnt\\burntbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTREMIX/BURNTREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTREMIX/BURNTREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTREMIX/BURNTREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTREMIX/BURNTREMIXOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\burnt\\burntremix\\burntremixbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADBIGPROPSOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADBIGPROPSOBJECTSVAR1.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADBIGPROPSOBJECTSVAR2.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADBIGPROPSOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbigpropsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/FROZENDEADOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/FROZENDEADWEIRDOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadfrozenweirdbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\dead\\deadwaterbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DESOLATE/DESOLATEVFXOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DESOLATE/DESOLATEOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DESOLATE/DESOLATEOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DESOLATE/DESOLATEOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DESOLATE/DESOLATEOBJECTSFULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\desolate\\desolatebiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FLORAL/FLORALOBJECTSGRASS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Base7 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FLORAL/FLORALVFXOBJECTSFULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\floral\\floralbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENBIGPROPSOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbigpropsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENOBJECTSDEAD.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENOBJECTSLOW.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENOBJECTSMID.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENHQOBJECTSMID.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenhqbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENALIENOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/RARE/INFESTATION.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozeninfestedbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENISLANDSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenislandsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENPILLAROBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenpillarbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENROCKYOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockybiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENROCKYWEIRDOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenrockyweirdbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENRUINSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenruinsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/GASGIANTS/GASGIANTSTANDARDOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\gasgiants\\gasgiantstandardbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGELUSH/HUGELUSHOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGELUSH/HUGELUSHOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGELUSH/HUGELUSHOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGELUSH/HUGELUSHOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugelush\\hugelushbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGERING/HUGERINGOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGERING/HUGERINGOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGERING/HUGERINGOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGERING/HUGERINGOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugering\\hugeringbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEROCK/HUGEROCKOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEROCK/HUGEROCKOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEROCK/HUGEROCKOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEROCK/HUGEROCKOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugerock\\hugerockbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGESCORCHED/HUGESCORCHOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGESCORCHED/HUGESCORCHOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGESCORCHED/HUGESCORCHOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGESCORCHED/HUGESCORCHOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugescorched\\hugescorchbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGETOXIC/HUGETOXICOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGETOXIC/HUGETOXICOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGETOXIC/HUGETOXICOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGETOXIC/HUGETOXICOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugetoxic\\hugetoxicbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEUWPLANT/HUGEUWPLANTOBJECTS.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEUWPLANT/HUGEUWPLANTOBJECTS.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEUWPLANT/HUGEUWPLANTOBJECTS.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEUWPLANT/HUGEUWPLANTOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\hugeprops\\hugeuwplant\\hugeuvwplantbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADIATEDOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADIATEDOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADIATEDOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADIATEDOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\irradiated\\irradiatedbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADREMIX/IRRADREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADREMIX/IRRADREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADREMIX/IRRADREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADREMIX/IRRADREMIXOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\irradiated\\irradremix\\irradremixbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/JUNGLE/JUNGLEOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/JUNGLE/JUNGLEOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/JUNGLE/JUNGLEOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/JUNGLE/JUNGLEOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\jungle\\junglebiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LAVA/LAVAOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LAVA/LAVAOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LAVA/LAVAOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LAVA/LAVAOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lava\\lavabiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LAVA/LAVAISLANDSOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lava\\lavaislandsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBIGPROPSOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbigpropsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHOBJECTSDEAD.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHOBJECTSLOW.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHOBJECTSMID.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBUBBLEOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSINGGLOW.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushbubblesbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHHQOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHHQTENTACLEOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushhqtentaclebiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHINFESTEDOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/RARE/INFESTATION.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base7 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushinfestedbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROCKYOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockybiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROCKYWEIRDOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushrockyweirdbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROOMAOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSINGGLOW.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroomabiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROOMBOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSINGGLOW.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushroombbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHRUINSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushruinsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHULTRAOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/ULTRAEXTERNALOBJECTS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\lush\\lushultrabiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXIOUSOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXIOUSOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXIOUSOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXIOUSOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\noxious\\noxiousbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXREMIX/NOXREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXREMIX/NOXREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXREMIX/NOXREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXREMIX/NOXREMIXOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\noxious\\noxremix\\noxremixbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEOBJECTSDEAD.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEOBJECTSLOW.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEOBJECTSMID.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivebiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEGLOWOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveglowbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEISLANDSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveislandsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVERUINSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactiveruinsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioactivevariantbbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOBIGPROPSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiobigpropsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEALIENOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/RARE/INFESTATION.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radioinfestedbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOSPIKECRYSTALSOBJECTS.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOSPIKEPOTATOOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\radioactive\\radiospikecrystalsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/ROCKY/ROCKOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Base7 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/ROCKY/WATERFALLVFXOBJECTSFULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\rocky\\rockbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHBIGPROPSOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchbigpropsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHCORALOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchcoralbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDOBJECTSDEAD.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDOBJECTSLOW.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDOBJECTSMID.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDRUINSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedruinsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDSHIELDTREEOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchedshieldtreebiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDALIENOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/RARE/INFESTATION.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchinfestedbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHOCEANOBJECTSA.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHOCEANOBJECTSB.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHOCEANOBJECTSC.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\scorched\\scorchoceanbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZEROOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZEROOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZEROOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZEROOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\subzero\\subzerobiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZREMIX/SUBZREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZREMIX/SUBZREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZREMIX/SUBZREMIXOBJECTSFULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZREMIX/SUBZREMIXOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\subzero\\subzremix\\subzremixbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SWAMP/SWAMPOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SWAMP/SWAMPISLANDSOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\swamp\\swampislandsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICBIGPROPSOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbigpropsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICOBJECTSDEAD.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICOBJECTSLOW.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICOBJECTSMID.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICOBJECTSFULL.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICEGGSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxiceggsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICINFESTEDOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Base6 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/RARE/INFESTATION.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicinfestedbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICISLANDSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicislandsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICOCEANOBJECTSA.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICOCEANOBJECTSB.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICOCEANOBJECTSC.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicoceanbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICEGGSMOONOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicrockybiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICRUINSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicruinsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICSPORESOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxicsporesbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICTENTACLESOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/TENTACLEPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/SPOREVENTPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\toxic\\toxictentaclesbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENCORALOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcoralbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOSPIKECRYSTALSOBJECTS.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOSPIKEPOTATOOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldcrystalsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/FROZENDEADWEIRDOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworlddeadfrozenbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENROCKYWEIRDOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldfrozenbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHCORALOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULL.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldhotbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENROCKYWEIRDOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FULLSAFE.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/LEVELONEOBJECTS/FULLSAFE.MBIN"
+            ],
+            "Base4 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base5 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/ROCK/BUILDINGDRESSING.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\waterworld\\waterworldrockybiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/BEAMSTONE/BEAMSOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\beamstone\\beamsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/BONESPIRE/BONESPIREOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\bonespire\\bonespirebiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/CONTOUR/CONTOUROBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\contour\\contourbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/ELBUBBLE/ELBUBBLEOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\elbubble\\elbubblebiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/FRACTALCUBE/FRACTCUBEOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\fractalcube\\fractcubebiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/HEXAGON/HEXAGONOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hexagon\\hexagonbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/HOUDINIPROPS/HOUDINIPROPSOBJECTS.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\houdiniprops\\houdinipropsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/HYDROGARDEN/HYDROGARDENOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\hydrogarden\\hydrogardenbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/IRRISHELLS/IRRISHELLSOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\irrishells\\irrishellsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/MSTRUCTURES/MSTRUCTOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\mstructures\\mstructbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/SHARDS/SHARDSOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\shards\\shardsbiome.MXML"
+        },
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/WIRECELLS/WIRECELLSOBJECTSDEAD.MBIN"
+            ],
+            "Base2 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/FULL.MBIN"
+            ],
+            "Base3 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/DEADPLANETS.MBIN"
+            ],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\weird\\wirecells\\wirecellsbiome.MXML"
+        }
+    ]
+}

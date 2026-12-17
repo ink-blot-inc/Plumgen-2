@@ -1,0 +1,18 @@
+
+    <Property name="CommonExternalObjectLists" value="GcExternalObjectListOptions" _index="{index}">
+      <Property name="Name" value="PLUMGEN_A" />
+      <Property name="ResourceHint" value="" />
+      <Property name="ResourceHintIcon" value="" />
+      <Property name="Probability" value="{weight}" />
+      <Property name="SeasonalProbabilityOverride" value="1" />
+      <Property name="TileType" value="GcTerrainTileType">
+        <Property name="TileType" value="{tileType}" />
+      </Property>
+      <Property name="AllowLimiting" value="False" />
+      <Property name="AddToFilenameHashmapWhenOptional" value="False" />
+      <Property name="ChooseUsingLifeLevel" value="False" />
+      <Property name="Options">
+      </Property>
+      <Property name="Order" value="0" />
+      <Property name="SuppressSpawn" value="False" />
+    </Property>

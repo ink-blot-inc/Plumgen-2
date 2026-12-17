@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <!-- run ui tests in headless mode. -->
+    <PackageReference Include="Avalonia.Headless.XUnit" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Plumgen.App\Plumgen.App.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- test helpers shared across projects. -->
+    <Compile Include="..\Plumgen.GameFiles.Tests\RepoFiles.cs" Link="Helpers\RepoFiles.cs" />
+    <Compile Include="..\Plumgen.GameFiles.Tests\TemporaryFolder.cs" Link="Helpers\TemporaryFolder.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,101 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:build="using:Plumgen.App.BuildBiomes"
+        x:Class="Plumgen.App.Dialogs.GenerationConfigWindow"
+        x:DataType="build:GenerationConfigViewModel"
+        Title="Configure Generated Biomes" Width="940" Height="516" MinWidth="940" MinHeight="450"
+        ShowInTaskbar="False" WindowStartupLocation="CenterOwner">
+    <Grid Margin="20" ColumnDefinitions="274,20,*" RowDefinitions="*,Auto">
+        <Border Classes="panel" Padding="16">
+            <ScrollViewer>
+                <StackPanel Spacing="10">
+                    <TextBlock Classes="heading" Text="BIOME DENSITY" />
+                    <TextBlock Text="Density controls how many props appear in new biomes." TextWrapping="Wrap" />
+                    <ItemsControl ItemsSource="{Binding Densities}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate x:DataType="build:DensityChoice">
+                                <RadioButton Content="{Binding Label}" IsChecked="{Binding IsChecked}" IsVisible="{Binding IsAvailable}" GroupName="Density" />
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <TextBlock Text="{Binding DensityText}" Foreground="{StaticResource InfoBrush}" TextWrapping="Wrap" />
+                    <Button x:Name="SaveCustomButton" Content="Save as Custom Density" Command="{Binding SaveCustomCommand}"
+                            IsVisible="{Binding IsChanged}" />
+                </StackPanel>
+            </ScrollViewer>
+        </Border>
+
+        <DockPanel Grid.Column="2">
+            <CheckBox DockPanel.Dock="Top" x:Name="Customize" Content="Customize individual props" Margin="0,0,0,6" />
+            <Grid RowDefinitions="Auto,Auto,Auto" VerticalAlignment="Center" RowSpacing="16" IsVisible="{Binding !#Customize.IsChecked}">
+                <TextBlock Classes="heading" Text="WHAT TO EXPECT PER BIOME" />
+                <ItemsControl Grid.Row="1" ItemsSource="{Binding Lists}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="build:SlotList">
+                            <Border Padding="0,12" BorderThickness="0,0,0,1" BorderBrush="{StaticResource BorderBrush}">
+                                <Grid ColumnDefinitions="170,*">
+                                    <TextBlock Text="{Binding Name}" FontWeight="SemiBold" />
+                                    <TextBlock Grid.Column="1" Text="{Binding Summary}" />
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <TextBlock Grid.Row="2" Opacity="0.8" TextWrapping="Wrap"
+                           Text="The first prop sets the theme. You can change any prop in the editor after generation." />
+            </Grid>
+            <ScrollViewer IsVisible="{Binding #Customize.IsChecked}">
+                <StackPanel Spacing="8">
+                    <TabControl ItemsSource="{Binding Lists}" Height="260">
+                        <TabControl.ItemTemplate>
+                            <DataTemplate x:DataType="build:SlotList">
+                                <TextBlock Text="{Binding Header}" FontSize="14" />
+                            </DataTemplate>
+                        </TabControl.ItemTemplate>
+                        <TabControl.ContentTemplate>
+                            <DataTemplate x:DataType="build:SlotList">
+                                <DockPanel Margin="0,8,0,0">
+                                    <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" Spacing="12" Margin="0,8,0,0">
+                                        <Button Content="+ Add Prop" Command="{Binding AddCommand}" />
+                                        <TextBlock Text="{Binding Summary}" Foreground="{StaticResource InfoBrush}" VerticalAlignment="Center" />
+                                    </StackPanel>
+                                    <Grid DockPanel.Dock="Top" ColumnDefinitions="65,140,110,104,*" IsVisible="{Binding !IsEmpty}" Opacity="0.7">
+                                        <TextBlock Grid.Column="1" Text="Chance (%)" />
+                                        <TextBlock Grid.Column="2" Text="Match theme" />
+                                        <TextBlock Grid.Column="3" Text="Allow ruins" />
+                                    </Grid>
+                                    <TextBlock DockPanel.Dock="Top" Text="New biomes won’t include props from this list." Opacity="0.7" IsVisible="{Binding IsEmpty}" />
+                                    <ScrollViewer>
+                                        <ItemsControl ItemsSource="{Binding Rows}">
+                                            <ItemsControl.ItemTemplate>
+                                                <DataTemplate x:DataType="build:SlotRow">
+                                                    <Grid ColumnDefinitions="65,140,110,104,*" Margin="0,1">
+                                                        <TextBlock Text="{Binding Label}" VerticalAlignment="Center" />
+                                                        <NumericUpDown Grid.Column="1" Value="{Binding Chance}" Minimum="0" Maximum="100" Increment="5"
+                                                                       FormatString="0" Width="130" HorizontalAlignment="Left" />
+                                                        <CheckBox Grid.Column="2" IsChecked="{Binding Match}" />
+                                                        <CheckBox Grid.Column="3" IsChecked="{Binding Ruins}" />
+                                                        <Button Grid.Column="4" Content="Remove" Command="{Binding RemoveCommand}" Classes="danger" />
+                                                    </Grid>
+                                                </DataTemplate>
+                                            </ItemsControl.ItemTemplate>
+                                        </ItemsControl>
+                                    </ScrollViewer>
+                                </DockPanel>
+                            </DataTemplate>
+                        </TabControl.ContentTemplate>
+                    </TabControl>
+                    <TextBlock Text="{x:Static build:GenerationConfigViewModel.HelpText}" Opacity="0.85" TextWrapping="Wrap" />
+                    <TextBlock Text="{x:Static build:GenerationConfigViewModel.SafetyText}" Opacity="0.85" TextWrapping="Wrap" />
+                </StackPanel>
+            </ScrollViewer>
+        </DockPanel>
+
+        <DockPanel Grid.Row="1" Grid.ColumnSpan="3" Margin="0,16,0,0">
+            <Button DockPanel.Dock="Right" x:Name="CancelButton" Content="Cancel" IsCancel="True" MinWidth="80" HorizontalContentAlignment="Center" />
+            <Button DockPanel.Dock="Right" x:Name="SaveButton" Classes="accent" Content="{Binding SaveText}" IsDefault="True"
+                    MinWidth="90" HorizontalContentAlignment="Center" Margin="0,0,8,0" />
+            <CheckBox Content="Show these settings the first time I generate biomes each session" IsChecked="{Binding ShowAtStart}" />
+        </DockPanel>
+    </Grid>
+</Window>

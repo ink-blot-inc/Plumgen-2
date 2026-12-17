@@ -1,0 +1,1184 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Data>
+  <Property name="BiomeFiles">
+    <Property name="Lush" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Standard" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="0.500000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HighQuality" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHHQBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROOMABIOME.MXML" />
+          <Property name="Weight" value="0.350000" />
+          <Property name="PurpleSystemWeight" value="0.350000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROOMBBIOME.MXML" />
+          <Property name="Weight" value="0.350000" />
+          <Property name="PurpleSystemWeight" value="0.350000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="4">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_C" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROCKYBIOME.MXML" />
+          <Property name="Weight" value="0.400000" />
+          <Property name="PurpleSystemWeight" value="0.400000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="5">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_D" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHROCKYWEIRDBIOME.MXML" />
+          <Property name="Weight" value="0.200000" />
+          <Property name="PurpleSystemWeight" value="0.200000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="6">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeToxic" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHHQTENTACLEBIOME.MXML" />
+          <Property name="Weight" value="0.200000" />
+          <Property name="PurpleSystemWeight" value="0.200000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="7">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Bubble" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBUBBLESBIOME.MXML" />
+          <Property name="Weight" value="0.150000" />
+          <Property name="PurpleSystemWeight" value="0.250000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="8">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Infested" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHINFESTEDBIOME.MXML" />
+          <Property name="Weight" value="0.150000" />
+          <Property name="PurpleSystemWeight" value="0.050000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="9">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeLush" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBIGPROPSBIOME.MXML" />
+          <Property name="Weight" value="0.200000" />
+          <Property name="PurpleSystemWeight" value="0.200000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="10">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Swamp" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SWAMP/SWAMPBIOME.MXML" />
+          <Property name="Weight" value="0.800000" />
+          <Property name="PurpleSystemWeight" value="0.050000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="11">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Worlds" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/JUNGLE/JUNGLEBIOME.MXML" />
+          <Property name="Weight" value="1.330000" />
+          <Property name="PurpleSystemWeight" value="2.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="12">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugePlant" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FLORAL/FLORALBIOME.MXML" />
+          <Property name="Weight" value="0.350000" />
+          <Property name="PurpleSystemWeight" value="0.700000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="13">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HydroGarden" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/ROCKY/ROCKBIOME.MXML" />
+          <Property name="Weight" value="0.250000" />
+          <Property name="PurpleSystemWeight" value="0.800000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="14">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Structure" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHRUINSBIOME.MXML" />
+          <Property name="Weight" value="0.100000" />
+          <Property name="PurpleSystemWeight" value="0.700000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Toxic" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Standard" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="0.500000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICSPORESBIOME.MXML" />
+          <Property name="Weight" value="0.350000" />
+          <Property name="PurpleSystemWeight" value="0.350000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICEGGSBIOME.MXML" />
+          <Property name="Weight" value="0.350000" />
+          <Property name="PurpleSystemWeight" value="0.350000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_C" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICROCKYBIOME.MXML" />
+          <Property name="Weight" value="0.250000" />
+          <Property name="PurpleSystemWeight" value="0.250000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="4">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_D" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICTENTACLESBIOME.MXML" />
+          <Property name="Weight" value="0.150000" />
+          <Property name="PurpleSystemWeight" value="0.500000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="5">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Infested" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICINFESTEDBIOME.MXML" />
+          <Property name="Weight" value="0.150000" />
+          <Property name="PurpleSystemWeight" value="0.150000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="6">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeToxic" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICBIGPROPSBIOME.MXML" />
+          <Property name="Weight" value="0.200000" />
+          <Property name="PurpleSystemWeight" value="0.200000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="7">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Worlds" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXIOUSBIOME.MXML" />
+          <Property name="Weight" value="1.330000" />
+          <Property name="PurpleSystemWeight" value="2.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="8">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Structure" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICRUINSBIOME.MXML" />
+          <Property name="Weight" value="0.050000" />
+          <Property name="PurpleSystemWeight" value="0.800000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="9">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Bubble" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICOCEANBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="1.100000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="10">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Remix_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/NOXIOUS/NOXREMIX/NOXREMIXBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="1.330000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="11">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Remix_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/TOXIC/TOXICISLANDSBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="0.300000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Scorched" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Standard" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="0.500000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDSHIELDTREEBIOME.MXML" />
+          <Property name="Weight" value="0.300000" />
+          <Property name="PurpleSystemWeight" value="0.300000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHCORALBIOME.MXML" />
+          <Property name="Weight" value="0.300000" />
+          <Property name="PurpleSystemWeight" value="0.300000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeScorch" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHBIGPROPSBIOME.MXML" />
+          <Property name="Weight" value="0.300000" />
+          <Property name="PurpleSystemWeight" value="0.300000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="4">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Infested" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHINFESTEDBIOME.MXML" />
+          <Property name="Weight" value="0.120000" />
+          <Property name="PurpleSystemWeight" value="0.120000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="5">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Lava" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LAVA/LAVABIOME.MXML" />
+          <Property name="Weight" value="0.500000" />
+          <Property name="PurpleSystemWeight" value="0.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="6">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Worlds" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTBIOME.MXML" />
+          <Property name="Weight" value="1.330000" />
+          <Property name="PurpleSystemWeight" value="2.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="7">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Structure" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHEDRUINSBIOME.MXML" />
+          <Property name="Weight" value="0.050000" />
+          <Property name="PurpleSystemWeight" value="0.800000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="8">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Bubble" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SCORCHED/SCORCHOCEANBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="9">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Remix_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BURNT/BURNTREMIX/BURNTREMIXBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="1.330000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Radioactive" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Standard" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="0.500000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEGLOWBIOME.MXML" />
+          <Property name="Weight" value="0.400000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEVARIANTBBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="0.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_C" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOSPIKECRYSTALSBIOME.MXML" />
+          <Property name="Weight" value="0.700000" />
+          <Property name="PurpleSystemWeight" value="0.700000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="4">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Infested" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOINFESTEDBIOME.MXML" />
+          <Property name="Weight" value="0.150000" />
+          <Property name="PurpleSystemWeight" value="0.150000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="5">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeRock" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOBIGPROPSBIOME.MXML" />
+          <Property name="Weight" value="0.200000" />
+          <Property name="PurpleSystemWeight" value="0.200000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="6">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Worlds" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADIATEDBIOME.MXML" />
+          <Property name="Weight" value="1.330000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="7">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Structure" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVERUINSBIOME.MXML" />
+          <Property name="Weight" value="0.050000" />
+          <Property name="PurpleSystemWeight" value="0.700000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="8">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Remix_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/IRRADIATED/IRRADREMIX/IRRADREMIXBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="1.330000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="9">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Remix_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/RADIOACTIVE/RADIOACTIVEISLANDSBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="0.400000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Frozen" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Standard" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="0.500000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HighQuality" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENHQBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENPILLARBIOME.MXML" />
+          <Property name="Weight" value="0.400000" />
+          <Property name="PurpleSystemWeight" value="0.400000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENROCKYBIOME.MXML" />
+          <Property name="Weight" value="0.500000" />
+          <Property name="PurpleSystemWeight" value="0.500000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="4">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_C" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENROCKYWEIRDBIOME.MXML" />
+          <Property name="Weight" value="0.200000" />
+          <Property name="PurpleSystemWeight" value="0.200000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="5">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeRock" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENBIGPROPSBIOME.MXML" />
+          <Property name="Weight" value="0.150000" />
+          <Property name="PurpleSystemWeight" value="0.150000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="6">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Infested" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENINFESTEDBIOME.MXML" />
+          <Property name="Weight" value="0.120000" />
+          <Property name="PurpleSystemWeight" value="0.120000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="7">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Worlds" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZEROBIOME.MXML" />
+          <Property name="Weight" value="1.330000" />
+          <Property name="PurpleSystemWeight" value="2.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="8">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Structure" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENRUINSBIOME.MXML" />
+          <Property name="Weight" value="0.050000" />
+          <Property name="PurpleSystemWeight" value="0.900000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="9">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Remix_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SUBZERO/SUBZREMIX/SUBZREMIXBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="1.100000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="10">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Remix_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/FROZEN/FROZENISLANDSBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="0.300000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Barren" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Standard" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="0.500000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HighQuality" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENHQBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="0.800000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENHIVESBIOME.MXML" />
+          <Property name="Weight" value="0.500000" />
+          <Property name="PurpleSystemWeight" value="0.500000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENROCKYBIOME.MXML" />
+          <Property name="Weight" value="0.650000" />
+          <Property name="PurpleSystemWeight" value="0.650000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="4">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_C" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENROCKYWEIRDBIOME.MXML" />
+          <Property name="Weight" value="0.200000" />
+          <Property name="PurpleSystemWeight" value="0.200000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="5">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_D" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENCORALBIOME.MXML" />
+          <Property name="Weight" value="0.350000" />
+          <Property name="PurpleSystemWeight" value="0.350000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="6">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Infested" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENINFESTEDBIOME.MXML" />
+          <Property name="Weight" value="0.120000" />
+          <Property name="PurpleSystemWeight" value="0.120000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="7">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeRock" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENBIGPROPSBIOME.MXML" />
+          <Property name="Weight" value="0.100000" />
+          <Property name="PurpleSystemWeight" value="0.100000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="8">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Worlds" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DESOLATE/DESOLATEBIOME.MXML" />
+          <Property name="Weight" value="1.330000" />
+          <Property name="PurpleSystemWeight" value="2.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="9">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HydroGarden" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENPEACOCKBIOME.MXML" />
+          <Property name="Weight" value="0.300000" />
+          <Property name="PurpleSystemWeight" value="0.800000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="10">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Structure" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENRUINSBIOME.MXML" />
+          <Property name="Weight" value="0.050000" />
+          <Property name="PurpleSystemWeight" value="0.800000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="11">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Bubble" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENOCEANBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="0.800000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Dead" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Standard" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADFROZENBIOME.MXML" />
+          <Property name="Weight" value="0.600000" />
+          <Property name="PurpleSystemWeight" value="0.600000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADFROZENWEIRDBIOME.MXML" />
+          <Property name="Weight" value="0.200000" />
+          <Property name="PurpleSystemWeight" value="0.200000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeRock" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/DEAD/DEADBIGPROPSBIOME.MXML" />
+          <Property name="Weight" value="0.200000" />
+          <Property name="PurpleSystemWeight" value="0.200000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Weird" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Structure" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/MSTRUCTURES/MSTRUCTBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Beam" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/BEAMSTONE/BEAMSBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Hexagon" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/HEXAGON/HEXAGONBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="FractCube" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/FRACTALCUBE/FRACTCUBEBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="4">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Bubble" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/ELBUBBLE/ELBUBBLEBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="5">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Shards" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/SHARDS/SHARDSBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="6">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Contour" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/CONTOUR/CONTOURBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="7">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Shell" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/IRRISHELLS/IRRISHELLSBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="8">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="BoneSpire" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/BONESPIRE/BONESPIREBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="9">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="WireCell" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/WIRECELLS/WIRECELLSBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="10">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HydroGarden" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/HYDROGARDEN/HYDROGARDENBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Red" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugePlant" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEUWPLANT/HUGEUVWPLANTBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeLush" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGELUSH/HUGELUSHBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeRing" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGERING/HUGERINGBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeRock" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEROCK/HUGEROCKBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="4">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeScorch" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGESCORCHED/HUGESCORCHBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="5">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeToxic" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGETOXIC/HUGETOXICBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Green" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugePlant" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEUWPLANT/HUGEUVWPLANTBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeLush" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGELUSH/HUGELUSHBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeRing" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGERING/HUGERINGBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeRock" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEROCK/HUGEROCKBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="4">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeScorch" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGESCORCHED/HUGESCORCHBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="5">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeToxic" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGETOXIC/HUGETOXICBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Blue" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugePlant" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEUWPLANT/HUGEUVWPLANTBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeLush" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGELUSH/HUGELUSHBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeRing" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGERING/HUGERINGBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeRock" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGEROCK/HUGEROCKBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="4">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeScorch" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGESCORCHED/HUGESCORCHBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="5">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="HugeToxic" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/HUGEPROPS/HUGETOXIC/HUGETOXICBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Test" value="GcBiomeFileListOptions">
+      <Property name="FileOptions" />
+    </Property>
+    <Property name="Swamp" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Standard" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SWAMP/SWAMPBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Remix_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/SWAMP/SWAMPISLANDSBIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="0.400000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Lava" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Standard" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LAVA/LAVABIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Remix_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LAVA/LAVABIOME.MXML" />
+          <Property name="Weight" value="0.000000" />
+          <Property name="PurpleSystemWeight" value="0.100000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Waterworld" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Standard" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDROCKYBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="1">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_A" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDCORALBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="2">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_B" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDCRYSTALSBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="3">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_C" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDDEADFROZENBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="4">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Variant_D" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDHOTBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="5">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Worlds" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WATERWORLD/WATERWORLDFROZENBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="GasGiant" value="GcBiomeFileListOptions">
+      <Property name="FileOptions">
+        <Property name="FileOptions" value="GcBiomeFileListOption" _index="0">
+          <Property name="SubType" value="GcBiomeSubType">
+            <Property name="BiomeSubType" value="Standard" />
+          </Property>
+          <Property name="Filename" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/GASGIANTS/GASGIANTSTANDARDBIOME.MXML" />
+          <Property name="Weight" value="1.000000" />
+          <Property name="PurpleSystemWeight" value="1.000000" />
+        </Property>
+      </Property>
+    </Property>
+    <Property name="All" value="GcBiomeFileListOptions">
+      <Property name="FileOptions" />
+    </Property>
+  </Property>
+  <Property name="ValidStartPlanetBiome">
+    <Property name="ValidStartPlanetBiome" value="GcBiomeType" _index="0">
+      <Property name="Biome" value="Toxic" />
+    </Property>
+    <Property name="ValidStartPlanetBiome" value="GcBiomeType" _index="1">
+      <Property name="Biome" value="Scorched" />
+    </Property>
+    <Property name="ValidStartPlanetBiome" value="GcBiomeType" _index="2">
+      <Property name="Biome" value="Radioactive" />
+    </Property>
+    <Property name="ValidStartPlanetBiome" value="GcBiomeType" _index="3">
+      <Property name="Biome" value="Frozen" />
+    </Property>
+  </Property>
+  <Property name="ValidPurpleMoonBiome">
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="0">
+      <Property name="Biome" value="Lush" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="1">
+      <Property name="Biome" value="Toxic" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="2">
+      <Property name="Biome" value="Scorched" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="3">
+      <Property name="Biome" value="Radioactive" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="4">
+      <Property name="Biome" value="Frozen" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="5">
+      <Property name="Biome" value="Barren" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="6">
+      <Property name="Biome" value="Dead" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="7">
+      <Property name="Biome" value="Weird" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="8">
+      <Property name="Biome" value="Red" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="9">
+      <Property name="Biome" value="Green" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="10">
+      <Property name="Biome" value="Blue" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="11">
+      <Property name="Biome" value="Swamp" />
+    </Property>
+    <Property name="ValidPurpleMoonBiome" value="GcBiomeType" _index="12">
+      <Property name="Biome" value="Lava" />
+    </Property>
+  </Property>
+  <Property name="ValidGiantPlanetBiome">
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="0">
+      <Property name="Biome" value="Lush" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="1">
+      <Property name="Biome" value="Toxic" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="2">
+      <Property name="Biome" value="Scorched" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="3">
+      <Property name="Biome" value="Radioactive" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="4">
+      <Property name="Biome" value="Frozen" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="5">
+      <Property name="Biome" value="Barren" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="6">
+      <Property name="Biome" value="Dead" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="7">
+      <Property name="Biome" value="Weird" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="8">
+      <Property name="Biome" value="Red" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="9">
+      <Property name="Biome" value="Green" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="10">
+      <Property name="Biome" value="Blue" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="11">
+      <Property name="Biome" value="Swamp" />
+    </Property>
+    <Property name="ValidGiantPlanetBiome" value="GcBiomeType" _index="12">
+      <Property name="Biome" value="Lava" />
+    </Property>
+  </Property>
+  <Property name="CommonExternalObjectLists">
+    <Property name="CommonExternalObjectLists" value="GcExternalObjectListOptions" _index="0">
+      <Property name="Name" value="UNDERGROUND" />
+      <Property name="ResourceHint" value="" />
+      <Property name="ResourceHintIcon" value="" />
+      <Property name="Probability" value="1.000000" />
+      <Property name="SeasonalProbabilityOverride" value="1.000000" />
+      <Property name="TileType" value="GcTerrainTileType">
+        <Property name="TileType" value="Cave" />
+      </Property>
+      <Property name="AllowLimiting" value="true" />
+      <Property name="AddToFilenameHashmapWhenOptional" value="false" />
+      <Property name="ChooseUsingLifeLevel" value="false" />
+      <Property name="Options">
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/CAVE/CAVEBIOMEFULL.MBIN" _index="0" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/CAVE/CAVEBIOMEGRASSBUSHES.MBIN" _index="1" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/CAVE/CAVEBIOMESPARSETOXIC.MBIN" _index="2" />
+      </Property>
+      <Property name="Order" value="0" />
+      <Property name="SuppressSpawn" value="false" />
+    </Property>
+    <Property name="CommonExternalObjectLists" value="GcExternalObjectListOptions" _index="1">
+      <Property name="Name" value="UNDERWATER" />
+      <Property name="ResourceHint" value="" />
+      <Property name="ResourceHintIcon" value="" />
+      <Property name="Probability" value="1.000000" />
+      <Property name="SeasonalProbabilityOverride" value="1.000000" />
+      <Property name="TileType" value="GcTerrainTileType">
+        <Property name="TileType" value="Underwater" />
+      </Property>
+      <Property name="AllowLimiting" value="true" />
+      <Property name="AddToFilenameHashmapWhenOptional" value="false" />
+      <Property name="ChooseUsingLifeLevel" value="false" />
+      <Property name="Options">
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERGASBAGS.MBIN" _index="0" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERCRYSTALS.MBIN" _index="1" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERCUCUMBERLIGHTS.MBIN" _index="2" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERCURVECORAL.MBIN" _index="3" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERMONOLITHS.MBIN" _index="4" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERFULL.MBIN" _index="5" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERCREEPY.MBIN" _index="6" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERTOWERS.MBIN" _index="7" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERFOREST.MBIN" _index="8" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERLEAFCORAL.MBIN" _index="9" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERFLESHPETALS.MBIN" _index="10" />
+      </Property>
+      <Property name="Order" value="0" />
+      <Property name="SuppressSpawn" value="false" />
+    </Property>
+    <Property name="CommonExternalObjectLists" value="GcExternalObjectListOptions" _index="2">
+      <Property name="Name" value="MOUNTAIN" />
+      <Property name="ResourceHint" value="" />
+      <Property name="ResourceHintIcon" value="" />
+      <Property name="Probability" value="1.000000" />
+      <Property name="SeasonalProbabilityOverride" value="1.000000" />
+      <Property name="TileType" value="GcTerrainTileType">
+        <Property name="TileType" value="Mountain" />
+      </Property>
+      <Property name="AllowLimiting" value="true" />
+      <Property name="AddToFilenameHashmapWhenOptional" value="false" />
+      <Property name="ChooseUsingLifeLevel" value="false" />
+      <Property name="Options">
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/MOUNTAIN/MOUNTAINROCKS.MBIN" _index="0" />
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/MOUNTAIN/MOUNTAINROCKSCRUB.MBIN" _index="1" />
+      </Property>
+      <Property name="Order" value="0" />
+      <Property name="SuppressSpawn" value="false" />
+    </Property>
+    <Property name="CommonExternalObjectLists" value="GcExternalObjectListOptions" _index="3">
+      <Property name="Name" value="CRYSTALSCAVE" />
+      <Property name="ResourceHint" value="" />
+      <Property name="ResourceHintIcon" value="" />
+      <Property name="Probability" value="1.000000" />
+      <Property name="SeasonalProbabilityOverride" value="1.000000" />
+      <Property name="TileType" value="GcTerrainTileType">
+        <Property name="TileType" value="Cave" />
+      </Property>
+      <Property name="AllowLimiting" value="false" />
+      <Property name="AddToFilenameHashmapWhenOptional" value="false" />
+      <Property name="ChooseUsingLifeLevel" value="false" />
+      <Property name="Options">
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/CRYSTALS/CAVEFULL.MBIN" _index="0" />
+      </Property>
+      <Property name="Order" value="0" />
+      <Property name="SuppressSpawn" value="false" />
+    </Property>
+    <Property name="CommonExternalObjectLists" value="GcExternalObjectListOptions" _index="4">
+      <Property name="Name" value="UNDERWATERVFX" />
+      <Property name="ResourceHint" value="" />
+      <Property name="ResourceHintIcon" value="" />
+      <Property name="Probability" value="1.000000" />
+      <Property name="SeasonalProbabilityOverride" value="1.000000" />
+      <Property name="TileType" value="GcTerrainTileType">
+        <Property name="TileType" value="Underwater" />
+      </Property>
+      <Property name="AllowLimiting" value="true" />
+      <Property name="AddToFilenameHashmapWhenOptional" value="false" />
+      <Property name="ChooseUsingLifeLevel" value="false" />
+      <Property name="Options">
+        <Property name="Options" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/UNDERWATER/UNDERWATERVFXOBJECTSFULL.MBIN" _index="0" />
+      </Property>
+      <Property name="Order" value="20240802" />
+      <Property name="SuppressSpawn" value="false" />
+    </Property>
+  </Property>
+</Data>

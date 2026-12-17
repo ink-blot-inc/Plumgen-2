@@ -1,0 +1,85 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:shell="using:Plumgen.App.Shell"
+        xmlns:build="using:Plumgen.App.BuildBiomes"
+        xmlns:planets="using:Plumgen.App.PlaceOnPlanets"
+        xmlns:export="using:Plumgen.App.Export"
+        x:Class="Plumgen.App.Shell.MainWindow"
+        x:DataType="shell:MainWindowViewModel"
+        Title="{Binding Title}"
+        Icon="/Assets/plumgen.ico"
+        Width="1670" Height="845" MinWidth="1200" MinHeight="700"
+        WindowStartupLocation="CenterScreen">
+
+    <!-- compile bindings against each view's declared data type to catch invalid paths at build time. -->
+
+    <!-- handle shortcuts at window scope. text boxes get the first chance to undo pending text edits. -->
+    <Window.KeyBindings>
+        <KeyBinding Gesture="Ctrl+Z" Command="{Binding UndoCommand}" />
+        <KeyBinding Gesture="Ctrl+Y" Command="{Binding RedoCommand}" />
+        <KeyBinding Gesture="Ctrl+Shift+Z" Command="{Binding RedoCommand}" />
+        <KeyBinding Gesture="Ctrl+I" Command="{Binding ImportCommand}" />
+        <KeyBinding Gesture="Ctrl+D" Command="{Binding DuplicateBiomeCommand}" />
+        <KeyBinding Gesture="F2" Command="{Binding RenameBiomeCommand}" />
+        <KeyBinding Gesture="Ctrl+F" Command="{Binding SearchCommand}" />
+        <KeyBinding Gesture="Ctrl+B" Command="{Binding BulkEditCommand}" />
+        <KeyBinding Gesture="Ctrl+A" Command="{Binding SelectAllCommand}" />
+        <KeyBinding Gesture="F1" Command="{Binding QuickStartCommand}" />
+    </Window.KeyBindings>
+
+    <DockPanel>
+        <!-- shared action status and errors. -->
+        <Border DockPanel.Dock="Bottom" Padding="12,6" Background="{StaticResource PanelBrush}"
+                BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,1,0,0">
+            <DockPanel>
+                <Button DockPanel.Dock="Right" x:Name="AboutButton" Classes="link" Padding="12,0,0,0" Content="Folders &amp; About"
+                        Command="{Binding AboutCommand}" />
+                <Button DockPanel.Dock="Right" x:Name="QuickStartButton" Classes="link" Padding="12,0,0,0" Content="Quick Start (F1)"
+                        Command="{Binding QuickStartCommand}" />
+                <TextBlock x:Name="StatusText" Classes="status"
+                           Classes.error="{Binding Status.IsError}"
+                           Text="{Binding Status.Message}" ToolTip.Tip="{Binding Status.Message}" TextTrimming="CharacterEllipsis" />
+            </DockPanel>
+        </Border>
+
+        <Panel>
+            <!-- limit the landscape to the end of the navigation strip outside the start screen. -->
+            <Canvas x:Name="Horizon" HorizontalAlignment="Right" VerticalAlignment="Top"
+                    Width="500" Height="46" Margin="0,6,24,0" IsHitTestVisible="False" ClipToBounds="True">
+                <Canvas.IsVisible>
+                    <MultiBinding Converter="{x:Static BoolConverters.Or}">
+                        <Binding Path="BuildBiomes.Biomes.HasBiomes" />
+                        <Binding Path="!#BuildStep.IsSelected" />
+                    </MultiBinding>
+                </Canvas.IsVisible>
+                <Path StrokeThickness="1.2"
+                      Data="M0,43 L60,42 91,38 106,39 153,25 166,29 180,24 190,25 225,37 246,33 267,36 306,18 317,22 324,21 365,39 392,33 402,35 436,25 471,40 500,41">
+                    <Path.Stroke>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,0%">
+                            <GradientStop Offset="0" Color="#0062CBD2" />
+                            <GradientStop Offset="0.36" Color="#4862CBD2" />
+                            <GradientStop Offset="0.82" Color="#4862CBD2" />
+                            <GradientStop Offset="1" Color="#0062CBD2" />
+                        </LinearGradientBrush>
+                    </Path.Stroke>
+                </Path>
+                <Path Stroke="{StaticResource AccentBrush}" StrokeThickness="1.1" Opacity="0.32"
+                      Data="M283,28.5 A24,24 0 0 1 331,24" />
+                <Ellipse Canvas.Left="254" Canvas.Top="10" Width="5" Height="5" Fill="{StaticResource InfoBrush}" Opacity="0.38" />
+            </Canvas>
+
+            <!-- each editor step has its own view and view model. -->
+            <TabControl x:Name="Steps" Classes="steps" Margin="8,4,8,0" SelectedIndex="{Binding SelectedStepIndex}">
+                <TabItem x:Name="BuildStep" Header="1  Build Biomes">
+                    <build:BuildBiomesView DataContext="{Binding BuildBiomes}" />
+                </TabItem>
+                <TabItem Header="2  Spawner" IsEnabled="{Binding !BuildBiomes.IsImporting}">
+                    <planets:PlaceOnPlanetsView DataContext="{Binding PlaceOnPlanets}" />
+                </TabItem>
+                <TabItem Header="3  Export Mod" IsEnabled="{Binding !BuildBiomes.IsImporting}">
+                    <export:ExportView DataContext="{Binding Export}" />
+                </TabItem>
+            </TabControl>
+        </Panel>
+    </DockPanel>
+</Window>

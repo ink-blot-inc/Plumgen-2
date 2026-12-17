@@ -1,0 +1,3 @@
+<!-- biomes, planet settings, generation and validation. this project has no ui or file dependencies. -->
+<Project Sdk="Microsoft.NET.Sdk">
+</Project>

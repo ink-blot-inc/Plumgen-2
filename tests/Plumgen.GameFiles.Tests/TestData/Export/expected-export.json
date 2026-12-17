@@ -1,0 +1,40 @@
+[
+ {
+  "seed": 1,
+  "presets": true,
+  "files": {
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/ATLASRISES_LUSHOBJECTSFULL.MXML": "1aceb14cd0f76e07",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/FOUNDATION_BARRENOBJECTSFULL.MXML": "462c36c4f8cc80b9",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/FOUNDATION_CAVEBIOMEFULL.MXML": "57e90e297218b3b3",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/FOUNDATION_FROZENOBJECTSFULL.MXML": "c1e473cf194f96af",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/FOUNDATION_LUSHOBJECTSDEAD.MXML": "aec504aa9bbcb01c",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/FOUNDATION_LUSHOBJECTSFULL.MXML": "1b61323a695e51cb",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/FOUNDATION_LUSHOBJECTSLOW.MXML": "71f41520b299a1a6",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/FOUNDATION_LUSHOBJECTSMID.MXML": "9b7ba44f5f02e65b",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/FOUNDATION_RADIOACTIVEOBJECTSFULL.MXML": "e3a03359f4ef23d4",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/FOUNDATION_SCORCHEDOBJECTSFULL.MXML": "88f51d921b9c7e8f",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/FOUNDATION_TOXICOBJECTSFULL.MXML": "9ddfcb4ec15007f2",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/FOUNDATION_UNDERWATERFULL.MXML": "fda36a7b91259cf5",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/ORIGINS_FROZENALIENOBJECTS.MXML": "da070fc92269606e",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/ORIGINS_LUSHBIGPROPSOBJECTSFULL.MXML": "82eecdacc2c50c6d",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/ORIGINS_SWAMPOBJECTSFULL.MXML": "36e4764c5f3002ce",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/ORIGINS_UNDERWATERCRYSTALS.MXML": "fe54bc39610c488f",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/PATHFINDER_LUSHOBJECTSFULL.MXML": "628bbba9ae9f5500",
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/SPECIAL_CASES_LUSH.MXML": "677661618423fc86"
+  }
+ },
+ {
+  "seed": 2,
+  "presets": false,
+  "files": {
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/SPECIAL_CASES_LUSH.MXML": "0fef8c9ed899475b"
+  }
+ },
+ {
+  "seed": 3,
+  "presets": false,
+  "files": {
+   "Biomes/metadata/simulation/solarsystem/BIOMES/EXPORT_TEST/SPECIAL_CASES_LUSH.MXML": "8b4d0cbbcff09c39"
+  }
+ }
+]

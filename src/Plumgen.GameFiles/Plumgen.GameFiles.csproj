@@ -1,0 +1,22 @@
+<!-- game data import, export, conversion and workspace storage. depends on the core library. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Plumgen.Core\Plumgen.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="ZstdSharp.Port" />
+    <Content Include="../../third_party/libMBIN/libMBIN-v7.15.2-pre1-source.zip" Link="Compiler/libMBIN-v7.15.2-pre1-source.zip" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../third_party/libMBIN/libMBIN.dll" Link="Compiler/libMBIN.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- embedded model dimensions and reference biome statistics for the preview. -->
+    <EmbeddedResource Include="GameData\model_sizes.json" LogicalName="model_sizes.json" />
+    <EmbeddedResource Include="GameData\vanilla_biome_stats.json" LogicalName="vanilla_biome_stats.json" />
+    <EmbeddedResource Include="GameData\default_bfn_and_biomes.json" LogicalName="default_bfn_and_biomes.json" />
+    <EmbeddedResource Include="Export\Templates\*.xml" LogicalName="ExportTemplates.%(Filename).xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- expose internal file format helpers to tests. -->
+    <InternalsVisibleTo Include="Plumgen.GameFiles.Tests" />
+  </ItemGroup>
+</Project>

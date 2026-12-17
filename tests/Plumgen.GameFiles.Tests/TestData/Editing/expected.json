@@ -1,0 +1,1068 @@
+{
+ "nudge": [
+  {
+   "text": "0",
+   "up": "1",
+   "down": "-1"
+  },
+  {
+   "text": "5",
+   "up": "6",
+   "down": "4"
+  },
+  {
+   "text": "-3",
+   "up": "-2",
+   "down": "-4"
+  },
+  {
+   "text": "007",
+   "up": "8",
+   "down": "6"
+  },
+  {
+   "text": "128",
+   "up": "129",
+   "down": "127"
+  },
+  {
+   "text": "-128",
+   "up": "-127",
+   "down": "-129"
+  },
+  {
+   "text": "0.5",
+   "up": "0.6",
+   "down": "0.4"
+  },
+  {
+   "text": "0.25",
+   "up": "0.26",
+   "down": "0.24"
+  },
+  {
+   "text": "1.5",
+   "up": "1.6",
+   "down": "1.4"
+  },
+  {
+   "text": "1.9",
+   "up": "2.0",
+   "down": "1.8"
+  },
+  {
+   "text": "2.0",
+   "up": "2.1",
+   "down": "1.9"
+  },
+  {
+   "text": "2.9",
+   "up": "3.0",
+   "down": "2.8"
+  },
+  {
+   "text": "0.99",
+   "up": "1.0",
+   "down": "0.98"
+  },
+  {
+   "text": "0.1",
+   "up": "0.2",
+   "down": "0.0"
+  },
+  {
+   "text": "0.05",
+   "up": "0.06",
+   "down": "0.04"
+  },
+  {
+   "text": "-0.1",
+   "up": "0.0",
+   "down": "-0.2"
+  },
+  {
+   "text": "0.001",
+   "up": "0.002",
+   "down": "0.0"
+  },
+  {
+   "text": "0.0",
+   "up": "0.1",
+   "down": "-0.1"
+  },
+  {
+   "text": "10.10",
+   "up": "10.2",
+   "down": "10.0"
+  },
+  {
+   "text": "3.14159",
+   "up": "3.1416",
+   "down": "3.14158"
+  },
+  {
+   "text": "0.3",
+   "up": "0.4",
+   "down": "0.2"
+  },
+  {
+   "text": "1.",
+   "up": "1.1",
+   "down": "0.9"
+  },
+  {
+   "text": ".5",
+   "up": "0.6",
+   "down": "0.4"
+  },
+  {
+   "text": "-.5",
+   "up": "-0.4",
+   "down": "-0.6"
+  },
+  {
+   "text": "99.99",
+   "up": "100.0",
+   "down": "99.98"
+  },
+  {
+   "text": "TRUE",
+   "up": "TRUE",
+   "down": "FALSE"
+  },
+  {
+   "text": "FALSE",
+   "up": "TRUE",
+   "down": "FALSE"
+  },
+  {
+   "text": "true",
+   "up": "TRUE",
+   "down": "FALSE"
+  },
+  {
+   "text": "False",
+   "up": "TRUE",
+   "down": "FALSE"
+  },
+  {
+   "text": "abc",
+   "up": null,
+   "down": null
+  },
+  {
+   "text": "",
+   "up": null,
+   "down": null
+  },
+  {
+   "text": "Instanced",
+   "up": null,
+   "down": null
+  }
+ ],
+ "chains": [
+  {
+   "start": "1.5",
+   "up": [
+    "1.6",
+    "1.7",
+    "1.8",
+    "1.9",
+    "2.0",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7"
+   ],
+   "down": [
+    "1.4",
+    "1.3",
+    "1.2",
+    "1.1",
+    "1.0",
+    "0.9",
+    "0.8",
+    "0.7",
+    "0.6",
+    "0.5",
+    "0.4",
+    "0.3"
+   ]
+  },
+  {
+   "start": "0.95",
+   "up": [
+    "0.96",
+    "0.97",
+    "0.98",
+    "0.99",
+    "1.0",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "1.7"
+   ],
+   "down": [
+    "0.94",
+    "0.93",
+    "0.92",
+    "0.91",
+    "0.9",
+    "0.8",
+    "0.7",
+    "0.6",
+    "0.5",
+    "0.4",
+    "0.3",
+    "0.2"
+   ]
+  },
+  {
+   "start": "0.3",
+   "up": [
+    "0.4",
+    "0.5",
+    "0.6",
+    "0.7",
+    "0.8",
+    "0.9",
+    "1.0",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5"
+   ],
+   "down": [
+    "0.2",
+    "0.1",
+    "0.0",
+    "-0.1",
+    "-0.2",
+    "-0.3",
+    "-0.4",
+    "-0.5",
+    "-0.6",
+    "-0.7",
+    "-0.8",
+    "-0.9"
+   ]
+  },
+  {
+   "start": "0.1",
+   "up": [
+    "0.2",
+    "0.3",
+    "0.4",
+    "0.5",
+    "0.6",
+    "0.7",
+    "0.8",
+    "0.9",
+    "1.0",
+    "1.1",
+    "1.2",
+    "1.3"
+   ],
+   "down": [
+    "0.0",
+    "-0.1",
+    "-0.2",
+    "-0.3",
+    "-0.4",
+    "-0.5",
+    "-0.6",
+    "-0.7",
+    "-0.8",
+    "-0.9",
+    "-1.0",
+    "-1.1"
+   ]
+  },
+  {
+   "start": "1.95",
+   "up": [
+    "1.96",
+    "1.97",
+    "1.98",
+    "1.99",
+    "2.0",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7"
+   ],
+   "down": [
+    "1.94",
+    "1.93",
+    "1.92",
+    "1.91",
+    "1.9",
+    "1.8",
+    "1.7",
+    "1.6",
+    "1.5",
+    "1.4",
+    "1.3",
+    "1.2"
+   ]
+  },
+  {
+   "start": "0.25",
+   "up": [
+    "0.26",
+    "0.27",
+    "0.28",
+    "0.29",
+    "0.3",
+    "0.4",
+    "0.5",
+    "0.6",
+    "0.7",
+    "0.8",
+    "0.9",
+    "1.0"
+   ],
+   "down": [
+    "0.24",
+    "0.23",
+    "0.22",
+    "0.21",
+    "0.2",
+    "0.1",
+    "0.0",
+    "-0.1",
+    "-0.2",
+    "-0.3",
+    "-0.4",
+    "-0.5"
+   ]
+  },
+  {
+   "start": "2",
+   "up": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "down": [
+    "1",
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "-8",
+    "-9",
+    "-10"
+   ]
+  },
+  {
+   "start": "-0.2",
+   "up": [
+    "-0.1",
+    "0.0",
+    "0.1",
+    "0.2",
+    "0.3",
+    "0.4",
+    "0.5",
+    "0.6",
+    "0.7",
+    "0.8",
+    "0.9",
+    "1.0"
+   ],
+   "down": [
+    "-0.3",
+    "-0.4",
+    "-0.5",
+    "-0.6",
+    "-0.7",
+    "-0.8",
+    "-0.9",
+    "-1.0",
+    "-1.1",
+    "-1.2",
+    "-1.3",
+    "-1.4"
+   ]
+  }
+ ],
+ "save": [
+  {
+   "text": "45",
+   "attribute": "MinHeight",
+   "result": {
+    "stored": "45",
+    "box": "45"
+   }
+  },
+  {
+   "text": "-128",
+   "attribute": "MinHeight",
+   "result": {
+    "stored": "-128",
+    "box": "-128"
+   }
+  },
+  {
+   "text": "0",
+   "attribute": "MinHeight",
+   "result": {
+    "stored": "0",
+    "box": "0"
+   }
+  },
+  {
+   "text": "007",
+   "attribute": "MinHeight",
+   "result": {
+    "stored": "7",
+    "box": "7"
+   }
+  },
+  {
+   "text": "0.5",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "2.0",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "1.",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": ".5",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "10.10",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "1e5",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "4*2",
+   "attribute": "MinHeight",
+   "result": {
+    "stored": "8",
+    "box": "8"
+   }
+  },
+  {
+   "text": "0.2*3",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "0.5*4",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "2*0.5",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "3*",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "*3",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "1.2.3*2",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "-4*2",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "TRUE",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "FALSE",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "Single",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "Instanced",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "abc",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "1,5",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "5%",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "-",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": ".",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "0.000123",
+   "attribute": "MinHeight",
+   "result": null
+  },
+  {
+   "text": "45",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "45",
+    "box": "45"
+   }
+  },
+  {
+   "text": "-128",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "-128",
+    "box": "-128"
+   }
+  },
+  {
+   "text": "0",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "0",
+    "box": "0"
+   }
+  },
+  {
+   "text": "007",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "7",
+    "box": "7"
+   }
+  },
+  {
+   "text": "0.5",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "0.5",
+    "box": "0.5"
+   }
+  },
+  {
+   "text": "2.0",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "2.0",
+    "box": "2.0"
+   }
+  },
+  {
+   "text": "1.",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "1.0",
+    "box": "1.0"
+   }
+  },
+  {
+   "text": ".5",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "0.5",
+    "box": "0.5"
+   }
+  },
+  {
+   "text": "10.10",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "10.1",
+    "box": "10.1"
+   }
+  },
+  {
+   "text": "1e5",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "100000.0",
+    "box": "100000.0"
+   }
+  },
+  {
+   "text": "4*2",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "8",
+    "box": "8"
+   }
+  },
+  {
+   "text": "0.2*3",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "0.6000000000000001",
+    "box": "0.6000000000000001"
+   }
+  },
+  {
+   "text": "0.5*4",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "2.0",
+    "box": "2.0"
+   }
+  },
+  {
+   "text": "2*0.5",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "1.0",
+    "box": "1.0"
+   }
+  },
+  {
+   "text": "3*",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "*3",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "1.2.3*2",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "-4*2",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "TRUE",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "FALSE",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "Single",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "Instanced",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "abc",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "1,5",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "5%",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "-",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": ".",
+   "attribute": "MaxScale",
+   "result": null
+  },
+  {
+   "text": "0.000123",
+   "attribute": "MaxScale",
+   "result": {
+    "stored": "0.000123",
+    "box": "0.000123"
+   }
+  },
+  {
+   "text": "45",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "-128",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "0",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "007",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "0.5",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "2.0",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "1.",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": ".5",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "10.10",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "1e5",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "4*2",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "0.2*3",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "0.5*4",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "2*0.5",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "3*",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "*3",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "1.2.3*2",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "-4*2",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "TRUE",
+   "attribute": "DestroyedByPlayerShip",
+   "result": {
+    "stored": "TRUE",
+    "box": "TRUE"
+   }
+  },
+  {
+   "text": "FALSE",
+   "attribute": "DestroyedByPlayerShip",
+   "result": {
+    "stored": "FALSE",
+    "box": "FALSE"
+   }
+  },
+  {
+   "text": "Single",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "Instanced",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "abc",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "1,5",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "5%",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "-",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": ".",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "0.000123",
+   "attribute": "DestroyedByPlayerShip",
+   "result": null
+  },
+  {
+   "text": "45",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "-128",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "0",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "007",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "0.5",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "2.0",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "1.",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": ".5",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "10.10",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "1e5",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "4*2",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "0.2*3",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "0.5*4",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "2*0.5",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "3*",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "*3",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "1.2.3*2",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "-4*2",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "TRUE",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "FALSE",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "Single",
+   "attribute": "Type",
+   "result": {
+    "stored": "Single",
+    "box": "Single"
+   }
+  },
+  {
+   "text": "Instanced",
+   "attribute": "Type",
+   "result": {
+    "stored": "Instanced",
+    "box": "Instanced"
+   }
+  },
+  {
+   "text": "abc",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "1,5",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "5%",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "-",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": ".",
+   "attribute": "Type",
+   "result": null
+  },
+  {
+   "text": "0.000123",
+   "attribute": "Type",
+   "result": null
+  }
+ ]
+}

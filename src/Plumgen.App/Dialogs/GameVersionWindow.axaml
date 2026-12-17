@@ -1,0 +1,20 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Plumgen.App.Dialogs.GameVersionWindow"
+        Title="Which game version made these files?" SizeToContent="WidthAndHeight" CanResize="False"
+        ShowInTaskbar="False" WindowStartupLocation="CenterOwner">
+    <!-- source game version for biome import and template creation. -->
+    <StackPanel Margin="20" Spacing="8" MaxWidth="520">
+        <TextBlock Text="Which No Man's Sky version were these biome files made for?" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" />
+        <TextBlock Opacity="0.75" TextWrapping="Wrap" Margin="0,0,0,8"
+                   Text="This tells PLUMGEN how to read prop settings. PLUMGEN checks the format of each MBIN automatically.&#10;&#10;For files extracted from the current game, choose Worlds Part 2 or later." />
+        <!-- show the newest format first. -->
+        <Button x:Name="WorldsPart2Button" Classes="accent" Content="Worlds Part 2 or later  (Feb 2025 – today)" IsDefault="True"
+                HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Padding="8,8" Margin="40,0" />
+        <Button x:Name="NextButton" Content="NEXT to Worlds Part 1  (Jul 2018 – Jan 2025)"
+                HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Padding="8,8" Margin="40,0" />
+        <Button x:Name="BeforeNextButton" Content="Atlas Rises or earlier  (before Jul 2018)"
+                HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Padding="8,8" Margin="40,0" />
+        <Button x:Name="CancelButton" Content="Cancel" IsCancel="True" MinWidth="80" HorizontalAlignment="Center" Margin="0,8,0,0" />
+    </StackPanel>
+</Window>

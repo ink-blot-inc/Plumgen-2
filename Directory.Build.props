@@ -1,0 +1,32 @@
+<!-- shared build settings inherited by all projects. -->
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+
+    <!-- enable nullable reference checks. -->
+    <Nullable>enable</Nullable>
+    <!-- import common namespaces across projects. -->
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- treat compiler warnings as build errors. -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <!-- enforce editorconfig rules during builds. -->
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+
+    <!-- shared release version shown in the window title. -->
+    <Version>2.0</Version>
+    <Product>PLUMGEN</Product>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+    <Company>Ink Blot Inc</Company>
+    <Copyright>Copyright (c) Ink Blot Inc. GPL-3.0-only.</Copyright>
+  </PropertyGroup>
+
+  <!-- check production projects for native aot compatibility. -->
+  <PropertyGroup Condition="'$(IsTestProject)' != 'true'">
+    <IsAotCompatible>true</IsAotCompatible>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,18 @@
+
+    <Property name="Objects" value="GcEnvironmentSpawnData">
+        <Property name="Creatures" />
+        <Property name="DistantObjects">
+        </Property>
+        <Property name="Landmarks">
+        </Property>
+        <Property name="Objects">
+        </Property>
+        <Property name="DetailObjects">
+        </Property>
+        <Property name="SelectableObjects">
+          <Property name="SelectableObjects" value="GcSelectableObjectSpawnList" _index="0">
+            <Property name="Name" value=""/>
+            <Property name="Objects"/>
+          </Property>
+        </Property>
+    </Property>

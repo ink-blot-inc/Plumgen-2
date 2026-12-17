@@ -1,0 +1,7 @@
+<Data>
+  <Property name="BiomeFiles" />
+  <Property name="ValidStartPlanetBiome" />
+  <Property name="ValidPurpleMoonBiome" />
+  <Property name="ValidGiantPlanetBiome" />
+  <Property name="CommonExternalObjectLists" />
+</Data>

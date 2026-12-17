@@ -1,0 +1,26 @@
+PLUMGEN 2.0 for No Man's Sky
+
+Extract the entire ZIP into a folder and open PLUMGEN.exe.
+Keep the App folder beside it. It contains the runtime, starter files and licenses.
+Generate a biome, load presets, or copy mod folders or .pak files into Imports.
+Choose Import BIOMES folder. PLUMGEN finds nested BIOMES folders for you.
+For custom layouts, select the folders that contain the biome files.
+Try Auto-Place in Spawner. Check for unplaced biomes and empty tile rows.
+Select biomes and choose Fill empty rows to use them in all remaining gaps.
+Press F1 for the guide.
+
+PLUMGEN includes libMBIN and .NET. The first export each session checks GitHub
+for libMBIN updates. To opt out, clear the checkbox in step 3. Check now still works.
+Downloads need your approval, including older libraries for importing mods.
+Select your game's GAMEDATA/PCBANKS folder when asked. PLUMGEN reads the files locally.
+Copy the folders inside Ready to Install to GAMEDATA/MODS. Keep Source Files for editing.
+
+Folders & About opens your workspace, vanilla biomes and models. By default your
+projects live in Documents/PLUMGEN. For portable storage create an empty portable.txt
+beside PLUMGEN.exe before the first launch. Keep the Workspace folder when updating.
+
+Get new versions manually from Nexus Mods. Close PLUMGEN and extract the new version
+to a fresh folder. For portable storage, move Workspace and portable.txt there too.
+
+GPL-3.0-only. See App/LICENSE and App/THIRD-PARTY-NOTICES.txt.
+For the source and build instructions, see PLUMGEN-2.0-source.zip alongside the Windows download.

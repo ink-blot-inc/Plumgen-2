@@ -1,0 +1,21 @@
+bin/
+obj/
+artifacts/
+TestResults/
+.vs/
+*.user
+*.log
+*.pdb
+*.exe
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.dmp
+*.download
+_Extracted Vanilla Game Files/
+portable.txt
+Workspace/
+user_settings*.json

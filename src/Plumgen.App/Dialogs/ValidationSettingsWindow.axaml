@@ -1,0 +1,58 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:build="using:Plumgen.App.BuildBiomes"
+        x:Class="Plumgen.App.Dialogs.ValidationSettingsWindow"
+        x:DataType="build:ValidationSettingsViewModel"
+        Title="Validate All Biomes: Advanced Settings" Width="1060" MinWidth="920" Height="630" MinHeight="460"
+        ShowInTaskbar="False" WindowStartupLocation="CenterOwner">
+    <Window.Styles>
+        <Style Selector="TextBlock.danger">
+            <Setter Property="Foreground" Value="{StaticResource ErrorBrush}" />
+        </Style>
+    </Window.Styles>
+    <Grid Margin="20,14" RowDefinitions="Auto,Auto,*,Auto,Auto" RowSpacing="6">
+        <TextBlock Text="Only selected fixes run. Each swap has its own chance per eligible prop. “Otherwise” applies only if the previous swap didn’t happen." TextWrapping="Wrap" />
+        <TextBlock Grid.Row="1" Classes="danger" TextWrapping="Wrap"
+                   Text="Raising values in red can cause crashes. Two warning symbols mean higher risk. The density target is 70% of the usual density for that placement." />
+        <ScrollViewer Grid.Row="2" HorizontalScrollBarVisibility="Auto" Margin="0,8,0,0">
+            <ItemsControl ItemsSource="{Binding Columns}">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <StackPanel Orientation="Horizontal" Spacing="30" />
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate x:DataType="x:Object">
+                        <ItemsControl ItemsSource="{Binding}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate x:DataType="build:SettingSection">
+                                    <StackPanel Margin="0,0,0,8">
+                                        <TextBlock Text="{Binding Heading}" FontWeight="SemiBold" Foreground="{StaticResource InfoBrush}" Margin="0,0,0,2" />
+                                        <ItemsControl ItemsSource="{Binding Rows}">
+                                            <ItemsControl.ItemTemplate>
+                                                <DataTemplate x:DataType="build:SettingRow">
+                                                    <Grid ColumnDefinitions="259,70,21,Auto" Margin="12,1,0,1">
+                                                        <TextBlock Text="{Binding Label}" Classes.danger="{Binding IsDangerous}" VerticalAlignment="Center" TextWrapping="Wrap" />
+                                                        <TextBox Grid.Column="1" Text="{Binding Text}" MinHeight="26" Padding="6,2" />
+                                                        <TextBlock Grid.Column="2" Text="%" IsVisible="{Binding Parameter.Percentage}" VerticalAlignment="Center" Margin="4,0,0,0" />
+                                                        <TextBlock Grid.Column="3" Text="{Binding DefaultText}" Opacity="0.6" VerticalAlignment="Center" Margin="8,0,0,0" />
+                                                    </Grid>
+                                                </DataTemplate>
+                                            </ItemsControl.ItemTemplate>
+                                        </ItemsControl>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+        <TextBlock Grid.Row="3" x:Name="ErrorText" Classes="danger" Text="{Binding ErrorText}" TextWrapping="Wrap" />
+        <DockPanel Grid.Row="4">
+            <Button DockPanel.Dock="Right" x:Name="CancelButton" Content="Cancel" IsCancel="True" />
+            <Button DockPanel.Dock="Right" x:Name="SaveButton" Content="Save" Classes="accent" Margin="0,0,8,0" />
+            <Button x:Name="ResetButton" Content="Reset to Defaults" Command="{Binding ResetToDefaultsCommand}" HorizontalAlignment="Left" />
+        </DockPanel>
+    </Grid>
+</Window>

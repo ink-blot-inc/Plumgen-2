@@ -1,0 +1,111 @@
+
+              <Property name="Samplers" value="TkProceduralTextureChosenOptionSampler" _index="0">
+                <Property name="Options">
+                  <Property name="Options" value="TkProceduralTextureChosenOption" _index="0">
+                    <Property name="Layer" value="OVERLAY"/>
+                    <Property name="Group" value="BARKO"/>
+                    <Property name="Palette" value="TkPaletteTexture">
+                      <Property name="Palette" value="{palette}"/>
+                      <Property name="ColourAlt" value="Primary"/>
+                      <Property name="Index" value="-1"/>
+                    </Property>
+                    <Property name="OverrideColour" value="true"/>
+                    <Property name="Colour" value="Colour">
+                      <Property name="R" value="0.247000"/>
+                      <Property name="G" value="0.207000"/>
+                      <Property name="B" value="0.182000"/>
+                      <Property name="A" value="1.000000"/>
+                    </Property>
+                    <Property name="OptionName" value="GRASS"/>
+                  </Property>
+                  <Property name="Options" value="TkProceduralTextureChosenOption" _index="1">
+                    <Property name="Layer" value="BASE"/>
+                    <Property name="Group" value="BARK"/>
+                    <Property name="Palette" value="TkPaletteTexture">
+                      <Property name="Palette" value="Wood"/>
+                      <Property name="ColourAlt" value="Primary"/>
+                      <Property name="Index" value="-1"/>
+                    </Property>
+                    <Property name="OverrideColour" value="true"/>
+                    <Property name="Colour" value="Colour">
+                      <Property name="R" value="{r1}"/>
+                      <Property name="G" value="{g1}"/>
+                      <Property name="B" value="{b1}"/>
+                      <Property name="A" value="1.000000"/>
+                    </Property>
+                    <Property name="OptionName" value="{option_name1}"/>
+                  </Property>
+                  <Property name="Options" value="TkProceduralTextureChosenOption" _index="2">
+                    <Property name="Layer" value="BASE"/>
+                    <Property name="Group" value=""/>
+                    <Property name="Palette" value="TkPaletteTexture">
+                      <Property name="Palette" value="Plant"/>
+                      <Property name="ColourAlt" value="Primary"/>
+                      <Property name="Index" value="-1"/>
+                    </Property>
+                    <Property name="OverrideColour" value="false"/>
+                    <Property name="Colour" value="Colour">
+                      <Property name="R" value="{r2}"/>
+                      <Property name="G" value="{g2}"/>
+                      <Property name="B" value="{b2}"/>
+                      <Property name="A" value="1.000000"/>
+                    </Property>
+                    <Property name="OptionName" value="{option_name2}"/>
+                  </Property>
+                  <Property name="Options" value="TkProceduralTextureChosenOption" _index="3">
+                    <Property name="Layer" value="BASE"/>
+                    <Property name="Group" value="LEAF"/>
+                    <Property name="Palette" value="TkPaletteTexture">
+                      <Property name="Palette" value="Leaf"/>
+                      <Property name="ColourAlt" value="Primary"/>
+                      <Property name="Index" value="-1"/>
+                    </Property>
+                    <Property name="OverrideColour" value="true"/>
+                    <Property name="Colour" value="Colour">
+                      <Property name="R" value="{r3}"/>
+                      <Property name="G" value="{g3}"/>
+                      <Property name="B" value="{b3}"/>
+                      <Property name="A" value="1.000000"/>
+                    </Property>
+                    <Property name="OptionName" value="{option_name3}"/>
+                  </Property>
+                </Property>
+              </Property>
+              <Property name="Samplers" value="TkProceduralTextureChosenOptionSampler" _index="1">
+                <Property name="Options">
+                  <Property name="Options" value="TkProceduralTextureChosenOption" _index="0">
+                    <Property name="Layer" value="COLOUR"/>
+                    <Property name="Group" value="BARKC"/>
+                    <Property name="Palette" value="TkPaletteTexture">
+                      <Property name="Palette" value="Plant"/>
+                      <Property name="ColourAlt" value="Primary"/>
+                      <Property name="Index" value="-1"/>
+                    </Property>
+                    <Property name="OverrideColour" value="false"/>
+                    <Property name="Colour" value="Colour">
+                      <Property name="R" value="0.164000"/>
+                      <Property name="G" value="0.509000"/>
+                      <Property name="B" value="0.630000"/>
+                      <Property name="A" value="1.000000"/>
+                    </Property>
+                    <Property name="OptionName" value=""/>
+                  </Property>
+                  <Property name="Options" value="TkProceduralTextureChosenOption" _index="1">
+                    <Property name="Layer" value="BASE"/>
+                    <Property name="Group" value="BARKB"/>
+                    <Property name="Palette" value="TkPaletteTexture">
+                      <Property name="Palette" value="Grass"/>
+                      <Property name="ColourAlt" value="Primary"/>
+                      <Property name="Index" value="-1"/>
+                    </Property>
+                    <Property name="OverrideColour" value="false"/>
+                    <Property name="Colour" value="Colour">
+                      <Property name="R" value="0.542000"/>
+                      <Property name="G" value="0.670000"/>
+                      <Property name="B" value="0.333000"/>
+                      <Property name="A" value="1.000000"/>
+                    </Property>
+                    <Property name="OptionName" value="1"/>
+                  </Property>
+                </Property>
+              </Property>

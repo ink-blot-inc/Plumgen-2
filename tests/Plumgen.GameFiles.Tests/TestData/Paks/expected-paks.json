@@ -1,0 +1,72 @@
+[
+ {
+  "pak": "models.pak",
+  "options": {
+   "filters": [
+    "*largetree1.scene*",
+    "*walker.scene*",
+    "*noise*"
+   ]
+  },
+  "listed": 8,
+  "count": 5,
+  "files": {
+   "models/common/robots/walker.scene.mbin": "a52debfbf6f166fc",
+   "models/planets/biomes/noise.dds": "24fcca1d8d58b343",
+   "models/planets/biomes/rainforest/largeplant/largetree1.scene.mbin": "602e9f6a4459f599",
+   "models/planets/biomes/rainforest/largeplant/largetree1.scene.mbin.backup": "b9292ecf895a1b57",
+   "models/planets/biomes/rainforest/largeplant/mediumlargetree1.scene.mbin": "390dedfcb62c1be6"
+  }
+ },
+ {
+  "pak": "models.pak",
+  "options": {
+   "filters": [
+    "models/space/spacestation/modularparts/accs/podtower_acc.scene.mbin",
+    "*fir01.scene*"
+   ]
+  },
+  "listed": 8,
+  "count": 2,
+  "files": {
+   "models/planets/biomes/alpine/largeplant/largefir01.scene.mbin": "6e40bbbbed3530e5",
+   "models/space/spacestation/modularparts/accs/podtower_acc.scene.mbin": "31ed9335688ebd5e"
+  }
+ },
+ {
+  "pak": "metadata.pak",
+  "options": {
+   "directories": [
+    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/"
+   ]
+  },
+  "listed": 2602,
+  "count": 2601,
+  "all": "8c69b1a98e07d7bb"
+ },
+ {
+  "pak": "metadata.pak",
+  "options": {
+   "file_list": [
+    "metadata/simulation/other/elsewhere.mbin",
+    "not/in/pak.mbin"
+   ]
+  },
+  "listed": 2602,
+  "count": 1,
+  "files": {
+   "metadata/simulation/other/elsewhere.mbin": "401b549b1d9d4b71"
+  }
+ },
+ {
+  "pak": "plain.pak",
+  "options": {},
+  "listed": 3,
+  "count": 3,
+  "files": {
+   "a/b/c.mbin": "51e6f617a1091f7d",
+   "a/d.txt": "e3b0c44298fc1c14",
+   "e.bin": "f740957dffd28a2f"
+  }
+ }
+]

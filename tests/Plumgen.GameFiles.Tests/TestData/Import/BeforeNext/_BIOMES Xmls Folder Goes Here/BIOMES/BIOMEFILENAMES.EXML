@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hand-made test file: biomefilenames before NEXT (plain file lists, no weights, no purple/giant lists). -->
+<Data template="GcBiomeFileList">
+  <Property name="BiomeFiles" value="GcBiomeFileList.xml">
+    <Property name="Lush">
+      <Property value="NMSString0x80.xml">
+        <Property name="Value" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBIOME.MBIN" />
+      </Property>
+      <Property value="NMSString0x80.xml">
+        <Property name="Value" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBIGPROPSBIOME.MBIN" />
+      </Property>
+    </Property>
+    <Property name="Barren">
+      <Property value="NMSString0x80.xml">
+        <Property name="Value" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/BARREN/BARRENBIOME.MBIN" />
+      </Property>
+    </Property>
+  </Property>
+  <Property name="CommonExternalObjectLists">
+    <Property value="GcExternalObjectListOptions.xml">
+      <Property name="TileType" value="GcTerrainTileType.xml">
+        <Property name="TileType" value="Cave" />
+      </Property>
+      <Property name="Probability" value="1" />
+      <Property name="Options">
+        <Property value="VariableSizeString.xml">
+          <Property name="Value" value="METADATA/SIMULATION/SOLARSYSTEM/BIOMES/CAVE/CAVEBIOMEFULL.MBIN" />
+        </Property>
+      </Property>
+    </Property>
+  </Property>
+  <Property name="ValidStartPlanetBiome">
+    <Property value="GcBiomeType.xml">
+      <Property name="Biome" value="Lush" />
+    </Property>
+    <Property value="GcBiomeType.xml">
+      <Property name="Biome" value="Barren" />
+    </Property>
+  </Property>
+</Data>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hand-made test file in the format from before the NEXT update (2018): old attribute names, ".xml" types. -->
+<Data template="GcExternalObjectList">
+  <Property name="Objects" value="GcEnvironmentSpawnData.xml">
+    <Property name="DistantObjects" />
+    <Property name="Landmarks">
+      <Property value="GcObjectSpawnData.xml">
+        <Property name="Resource" value="GcResourceElement.xml">
+          <Property name="Filename" value="MODELS/PLANETS/BIOMES/LUSH/HQTREES/HQTREE.SCENE.MBIN" />
+        </Property>
+        <Property name="Placement" value="FOREST" />
+        <Property name="RestrictionsMinHeight" value="-1" />
+        <Property name="RestrictionsMaxHeight" value="128" />
+        <Property name="RestrictionsMinAngle" value="0" />
+        <Property name="RestrictionsMaxAngle" value="30" />
+        <Property name="PositioningMinScale" value="0.800000" />
+        <Property name="PositioningMaxScale" value="1.600000" />
+        <Property name="PositioningMinScaleY" value="1" />
+        <Property name="PositioningMaxScaleY" value="1" />
+        <Property name="PositioningPatchEdgeScaling" value="0" />
+        <Property name="PositioningMaxXZRotation" value="5" />
+        <Property name="DestroyedByPlayerVehicle" value="False" />
+        <Property name="ObjectCreaturesCanEat" value="false" />
+        <Property name="PlacementCoverage" value="0.3" />
+        <Property name="PlacementFlatDensity" value="0.01" />
+        <Property name="PlacementSlopeDensity" value="0.01" />
+        <Property name="PlacementSlopeMultiplier" value="1" />
+      </Property>
+    </Property>
+    <Property name="Objects">
+      <Property value="GcObjectSpawnData.xml">
+        <Property name="Type" value="Single" />
+        <Property name="Resource" value="GcResourceElement.xml">
+          <Property name="Filename" value="MODELS/PLANETS/BIOMES/COMMON/ROCKS/MEDIUMBOULDER.SCENE.MBIN" />
+        </Property>
+        <Property name="Placement" value="ROCKCLUMP" />
+        <Property name="RestrictionsMinHeight" value="0" />
+        <Property name="RestrictionsMaxHeight" value="64" />
+        <Property name="RestrictionsMinAngle" value="0" />
+        <Property name="RestrictionsMaxAngle" value="60" />
+        <Property name="PositioningMinScale" value="1" />
+        <Property name="PositioningMaxScale" value="2" />
+        <Property name="PositioningMinScaleY" value="1" />
+        <Property name="PositioningMaxScaleY" value="1" />
+        <Property name="PositioningPatchEdgeScaling" value="0" />
+        <Property name="PositioningMaxXZRotation" value="10" />
+        <Property name="PlacementCoverage" value="0.1" />
+        <Property name="PlacementCoverage" value="0.2" />
+        <Property name="PlacementCoverage" value="0.4" />
+        <Property name="PlacementFlatDensity" value="0.02" />
+        <Property name="PlacementSlopeDensity" value="0.02" />
+        <Property name="PlacementSlopeMultiplier" value="1" />
+      </Property>
+    </Property>
+    <Property name="DetailObjects">
+      <Property value="GcObjectSpawnData.xml">
+        <Property name="Resource" value="GcResourceElement.xml">
+          <Property name="Filename" value="MODELS/PLANETS/BIOMES/COMMON/GRASS/NEWCROSSGRASS.SCENE.MBIN" />
+        </Property>
+        <Property name="Placement" value="GRASS" />
+        <Property name="RestrictionsMinHeight" value="-1" />
+        <Property name="RestrictionsMaxHeight" value="128" />
+        <Property name="RestrictionsMinAngle" value="0" />
+        <Property name="RestrictionsMaxAngle" value="40" />
+        <Property name="PositioningMinScale" value="0.5" />
+        <Property name="PositioningMaxScale" value="1" />
+        <Property name="PositioningMinScaleY" value="0.8" />
+        <Property name="PositioningMaxScaleY" value="1.2" />
+        <Property name="PositioningPatchEdgeScaling" value="0.5" />
+        <Property name="PositioningMaxXZRotation" value="0" />
+        <Property name="DestroyedByPlayerVehicle" value="True" />
+        <Property name="ObjectCreaturesCanEat" value="True" />
+        <Property name="PlacementCoverage" value="0.5" />
+        <Property name="PlacementFlatDensity" value="0.1" />
+        <Property name="PlacementFlatDensity" value="0.2" />
+        <Property name="PlacementFlatDensity" value="0.3" />
+        <Property name="PlacementFlatDensity" value="0.4" />
+        <Property name="PlacementSlopeDensity" value="0.3" />
+        <Property name="PlacementSlopeMultiplier" value="1" />
+      </Property>
+    </Property>
+  </Property>
+</Data>

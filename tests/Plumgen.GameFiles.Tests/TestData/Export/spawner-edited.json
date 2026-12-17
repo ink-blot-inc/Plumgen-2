@@ -1,0 +1,74 @@
+{
+    "bfn_all_biome_files_weights": [
+        {
+            "Lush": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHBIOME.MXML": "1 Standard 0.5"
+                },
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/LUSH/LUSHHQBIOME.MXML": "0.25 HighQuality 2"
+                }
+            ]
+        },
+        {
+            "Toxic": []
+        },
+        {
+            "Weird": [
+                {
+                    "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/WEIRD/BEAMSTONE/BEAMSBIOME.MXML": "1.33 Variant_A 0"
+                }
+            ]
+        }
+    ],
+    "bfn_all_tile_types": {
+        "Cave 1": [
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/CAVE/CAVEBIOMEFULL.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/MY_MOD/CAVE_THING.MBIN"
+        ],
+        "Cave2 0.5": [],
+        "Underwater3 2": [
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/MY_MOD/FISH.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/DEEPWATER/DEEPWATERFULL.MBIN"
+        ],
+        "Underwater4 1": [
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/DEEPWATER/DEEPWATERFULL.MBIN",
+            "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN"
+        ]
+    },
+    "bfn_all_valid_start_planets": [],
+    "bfn_valid_purple_moon_biomes_planets": [
+        "Lush"
+    ],
+    "bfn_valid_giant_planet_biomes": [
+        "Lush",
+        "Weird"
+    ],
+    "all_biome_tile_types": [
+        {
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/MY_MOD/BIOME 3.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/MY_MOD/BIOME_4.MBIN"
+            ],
+            "Base2 0.25": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/DEEPWATER/DEEPWATERFULL.MBIN"
+            ],
+            "Mountain 1": [],
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\barren\\barrenbiome.MXML"
+        },
+        {
+            "Filename": "_BIOMES Xmls Folder Goes Here/BIOMES/lush/lushbiome.MXML",
+            "Base 1": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/PLANT/FLYTRAPPLANT.MBIN",
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/OBJECTS/DEEPWATER/DEEPWATERFULL.MBIN"
+            ],
+            "Base7 3": [
+                "METADATA/SIMULATION/SOLARSYSTEM/BIOMES/MY_MOD/A B C.MBIN"
+            ]
+        },
+        {
+            "Filename": "_BIOMES Xmls Folder Goes Here\\BIOMES\\frozen\\frozenbiome.EXML"
+        }
+    ]
+}
