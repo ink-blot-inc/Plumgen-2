@@ -66,6 +66,13 @@ Dependency versions live in [Directory.Packages.props](../Directory.Packages.pro
 
 4. Extract that archive into a separate directory and run the build again. Verify the notices, keep private settings and game files out of the distribution, and publish the corresponding source alongside the Windows ZIP with checksums for both. Follow the [GPL-3.0-only terms](../LICENSE).
 
+## Create a draft release
+
+1. Check the version in [Directory.Build.props](../Directory.Build.props) on `main`. The [Create Release workflow](../.github/workflows/release.yml) uses that number for the downloads and tag, for example `v2.0`. An existing draft, release or tag for the same version stops the run.
+2. In GitHub, open **Actions → Create Release → Run workflow**. Select **main** and click **Run workflow** once. One Linux job runs the tests and builds the self-contained Windows x64 app.
+3. Follow the link in the run summary or open **Releases**. The draft contains the portable Windows ZIP, source ZIP from the same commit and SHA-256 checksums for both. Download and test the portable ZIP on Windows before publishing. Extract it to a writable folder so PLUMGEN can create files in `Workspace`.
+4. Edit the release notes and click **Publish release** when ready. GitHub uses the repository’s visibility. For Nexus Mods, upload the portable ZIP and matching source separately so users can get both even if the repository is private.
+
 ## GitHub checks
 
 [Build and test](../.github/workflows/build.yml) runs one Linux job for pull requests to `main` that change code, tests, build inputs or the workflow. Drafts wait until they’re ready for review. Documentation changes under `docs/` and direct pushes to `main` skip the automated run. A new run cancels the previous one for the same pull request.

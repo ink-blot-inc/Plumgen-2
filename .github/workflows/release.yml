@@ -1,0 +1,80 @@
+name: Create Release
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: create-release
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    defaults:
+      run:
+        shell: bash
+    env:
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+      DOTNET_NOLOGO: "true"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+          check-latest: false
+          skip-lts-prepass: true
+
+      - name: Check the release version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(dotnet msbuild build.proj -nologo -getProperty:Version)
+          if [[ ! "$version" =~ ^[0-9]+([.][0-9]+){1,3}$ ]]; then
+            echo "::error::Expected a numeric version such as 2.0 in Directory.Build.props."
+            exit 1
+          fi
+          releases=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[].tag_name')
+          tags=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/v$version" --jq '.[].ref')
+          if grep -Fxq "v$version" <<< "$releases" || grep -Fxq "refs/tags/v$version" <<< "$tags"; then
+            echo "::error::A draft, release or tag already exists for v$version. Review it in Releases before retrying."
+            exit 1
+          fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - name: Test and build the portable Windows app
+        run: dotnet msbuild build.proj -p:PortableTest=true
+
+      - name: Package matching source and verify both ZIPs
+        run: |
+          base="PLUMGEN-$VERSION"
+          git archive --format=zip --prefix="$base/" -o "artifacts/$base-source.zip" "$GITHUB_SHA"
+          cd artifacts
+          sha256sum -c "$base-portable-test-win-x64.zip.sha256"
+          mv "$base-portable-test-win-x64.zip" "$base-portable-win-x64.zip"
+          unzip -tq "$base-portable-win-x64.zip"
+          unzip -tq "$base-source.zip"
+          unzip -Z1 "$base-portable-win-x64.zip" portable.txt
+          unzip -Z1 "$base-portable-win-x64.zip" Workspace/Imports/
+          unzip -p "$base-portable-win-x64.zip" App/THIRD-PARTY-NOTICES.txt | cmp - ../THIRD-PARTY-NOTICES.txt
+          sha256sum "$base-portable-win-x64.zip" "$base-source.zip" > "$base-SHA256SUMS.txt"
+
+      - name: Create the unpublished draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          base="PLUMGEN-$VERSION"
+          url=$(gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" \
+            --draft --target "$GITHUB_SHA" --title "PLUMGEN $VERSION" \
+            --notes "Extract **$base-portable-win-x64.zip** to a writable folder and run **PLUMGEN.exe**. The app stores your work in the Workspace folder beside it. The source ZIP and SHA-256 checksums are included below." \
+            "artifacts/$base-portable-win-x64.zip" "artifacts/$base-source.zip" "artifacts/$base-SHA256SUMS.txt")
+          echo "[Review the PLUMGEN $VERSION draft]($url)" >> "$GITHUB_STEP_SUMMARY"

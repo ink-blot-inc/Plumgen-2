@@ -548,8 +548,8 @@ https://github.com/python/cpython/blob/v3.13.0/Modules/_randommodule.c
 
 
 ============================================================================
-Avalonia 12.1.4 • MIT
-https://github.com/AvaloniaUI/Avalonia/blob/2d79ba55fae1b1e71c69f93a668080c9029e6a31/licence.md
+Avalonia 12.2.2 • MIT
+https://github.com/AvaloniaUI/Avalonia/blob/544998eebf83ef4682b3201b40118a5554f9a69d/licence.md
 ============================================================================
 
 Copyright 2013-2026 © The AvaloniaUI Project
@@ -622,8 +622,8 @@ Copyright 2013-2026 © The AvaloniaUI Project
 
 
 ============================================================================
-MicroCom.Runtime 0.11.6 • MIT
-https://github.com/kekekeks/MicroCom/tree/76785efcafd91b5902fd19dd11145f6dd655b7b4
+MicroCom.Runtime 0.11.7 • MIT
+https://github.com/kekekeks/MicroCom/blob/cd2fa3c89525fbe7b46bd13f9ec8c77bd829e815/LICENSE
 ============================================================================
 
 MIT License
@@ -678,8 +678,8 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ============================================================================
-ZstdSharp.Port 0.8.8 • MIT
-https://github.com/oleg-st/ZstdSharp/tree/2cd0c019693bc786a5fe5c3be94e107b24e7267e
+ZstdSharp.Port 0.9.1 • MIT
+https://github.com/oleg-st/ZstdSharp/blob/a241a74ab821c7d28fca8a04ec8e3aa0d397bad5/LICENSE
 ============================================================================
 
 Copyright Oleg Stepanischev 2026
@@ -708,8 +708,8 @@ SOFTWARE.
 
 
 ============================================================================
-Zstandard 1.5.7 • BSD
-https://github.com/facebook/zstd/blob/v1.5.7/LICENSE
+Zstandard 1.6.0 • BSD
+https://github.com/meta/zstd/blob/v1.6.0/LICENSE
 ============================================================================
 
 BSD License
