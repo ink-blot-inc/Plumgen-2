@@ -66,4 +66,10 @@ Dependency versions live in [Directory.Packages.props](../Directory.Packages.pro
 
 4. Extract that archive into a separate directory and run the build again. Verify the notices, keep private settings and game files out of the distribution, and publish the corresponding source alongside the Windows ZIP with checksums for both. Follow the [GPL-3.0-only terms](../LICENSE).
 
-The included [GitHub Actions workflow](../.github/workflows) runs only when started manually. Local builds do not require Actions.
+## GitHub checks
+
+[Build and test](../.github/workflows/build.yml) runs one Linux job for pull requests to `main` that change code, tests, build inputs or the workflow. Drafts wait until they’re ready for review. Documentation changes under `docs/` and direct pushes to `main` skip the automated run. A new run cancels the previous one for the same pull request.
+
+To check a branch manually, open **Actions → Build and test → Run workflow**. Leave the Windows option off for Linux tests. Select it to test and build the Windows ZIP on a Windows runner. The workflow discards the ZIP after the check. Build locally to keep a copy.
+
+[Dependabot](../.github/dependabot.yml) checks NuGet packages and GitHub Actions monthly. It groups minor and patch updates into one open version pull request per ecosystem. Review major upgrades and the bundled libMBIN separately. To refresh a stale update, comment `@dependabot rebase` on its pull request. GitHub manages vulnerability alerts and security updates separately in the repository settings.
