@@ -1,8 +1,8 @@
 # PLUMGEN 2
 
-An intuitive program years in the making from the creator of Lasagna mods. Create and edit biomes, import, modify, export, save presets, and much more. Free and open source.
+A free and open-source biome builder app for No Man's Sky. Fine-tune planet generation in creative and unique ways via. an intuitive interface. No programming or scripting knowledge needed. Supports beginner and power users.
 
-PLUMGEN 2 is a free and open-source biome editor for [science-based, 100% dragon mmo]. Fine-tune planet generation in creative and unique ways via. an intuitive interface. No programming or scripting knowledge needed. Supports beginner and power users.
+Plumgen 2 is an intuitive program years in the making from the creator of Lasagna mods. Create and edit biomes, import, modify, export, save presets, and much more. Free and open source.
 
 [Install](#install) · [Coming from PLUMGEN 1](#coming-from-plumgen-1) · [Make a mod](#make-a-mod) · [Find your files](#find-your-files) · [Advanced guide](docs/advanced.md) · [Build from source](docs/building.md)
 
