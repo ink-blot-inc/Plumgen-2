@@ -13,8 +13,11 @@ https://github.com/user-attachments/assets/0c7e6760-e372-453c-aac7-a5fdf6eab446
 ![Build Biomes with a cedar selected. MaxScale is set to 2 and the map highlights the trees in pink.](docs/biome-editor.png)
 
 Virustotal links - No security vendors flagged this file as malicious! See for yourself:
+
 PLUMGEN-2.0-portable-win-x64.zip - [VirusTotal link](https://www.virustotal.com/gui/file/6183ba332d8d1a0b8d38f705c24a4ad908f59d3c229a78c7b80b7c829c9bb1a7)
+
 PLUMGEN-2.0-source.zip - [VirusTotal link](https://www.virustotal.com/gui/file/cd55e3af9845f6e6c5364c502ee686a03cbf24ebf04fcc00decbc11fde750dee)
+
 Github - [release](https://github.com/ink-blot-inc/Plumgen-2/releases/tag/v2.0)
 
 ## Install
