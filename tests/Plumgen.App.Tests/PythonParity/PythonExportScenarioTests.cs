@@ -54,7 +54,7 @@ public sealed class PythonExportScenarioTests
         app.Export.BiomesName = "Export Test";
         app.Export.SpawnerName = "Export Test Spawner";
         app.Export.UpdatedModels = true;
-        app.Export.CustomHqTrees = false;
+        Assert.False(app.Export.CustomHqTrees);
         // match the reference seed for randomized far-grass colours.
         app.BuildBiomes.Random.Seed(12345);
         // continue offline and leave the export folder closed.
@@ -82,6 +82,8 @@ public sealed class PythonExportScenarioTests
             Assert.All(binaries, file => Assert.True(new FileInfo(file).Length > 32));
         }
         Dictionary<string, string> exported = Hashes(root, realCompiler);
+        // only the credits file is new. compare every game and source file with the reference export.
+        Assert.True(exported.Remove("Credits.txt"));
         Assert.Equal(expected.Keys.Order(StringComparer.Ordinal), exported.Keys.Order(StringComparer.Ordinal));
         Assert.All(expected, file => Assert.True(file.Value == exported[file.Key], $"{file.Key} differs from the Python app's"));
         // both folders must reach the compiler in one call.

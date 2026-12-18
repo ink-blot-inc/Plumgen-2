@@ -141,7 +141,21 @@ public sealed partial class ExportViewModel : ViewModelBase
 
     /// <summary>'export custom hq trees': the 'custommodels' folder (made from the game's files).</summary>
     [ObservableProperty]
-    public partial bool CustomHqTrees { get; set; }
+    public partial bool CustomHqTrees { get; private set; }
+
+    [RelayCommand]
+    private async Task ToggleCustomHqTreesAsync()
+    {
+        if (CustomHqTrees)
+        {
+            CustomHqTrees = false;
+            return;
+        }
+
+        Answer answer = await _dialogs.AskAsync(new Question("Custom HQ tree permissions",
+            ExportCredits.TreePrompt, ["I Agree", "No Way!"], RequiresConsent: true));
+        CustomHqTrees = answer.Button == 0;
+    }
 
     // while exporting, and after
 

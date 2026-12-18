@@ -24,7 +24,11 @@ public sealed partial class QuestionWindow : Window
         for (int i = 0; i < question.Buttons.Count; i++)
         {
             int position = i; // each button needs its own copy: the loop variable keeps changing
-            var button = new Button { Content = question.Buttons[i], IsDefault = i == 0, MinWidth = 80 };
+            var button = new Button { Content = question.Buttons[i], IsDefault = !question.RequiresConsent && i == 0, MinWidth = 80 };
+            if (question.RequiresConsent)
+            {
+                button.Classes.Add(i == 0 ? "create" : "danger");
+            }
             button.Click += (_, _) => Close(new Answer(position, Option.IsChecked == true));
             Buttons.Children.Add(button);
         }
@@ -39,7 +43,7 @@ public sealed partial class QuestionWindow : Window
         Opened += (_, _) =>
         {
             Activate();
-            Buttons.Children[0].Focus();
+            Buttons.Children[question.RequiresConsent ? 1 : 0].Focus();
         };
     }
 }

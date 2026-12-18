@@ -101,6 +101,19 @@ public sealed class ModExportTests : IDisposable
 
         Assert.True(result.Compiled);
         string biome = BiomeObjectsExport.FileOf("Biomes/My Mod/Biome 1");
+        string creditsFile = Assert.Single(Directory.GetFiles(folders.Root, "Credits.txt", SearchOption.AllDirectories));
+        Assert.Equal(Path.Combine(folders.Root, "Credits.txt"), creditsFile);
+        string credits = File.ReadAllText(creditsFile);
+        Assert.Contains($"made with PLUMGEN {AppInfo.Version}", credits, StringComparison.Ordinal);
+        Assert.Contains("PLUMGEN by ink-blot-inc", credits, StringComparison.Ordinal);
+        Assert.Contains("MBINCompiler by monkeyman192", credits, StringComparison.Ordinal);
+        Assert.Contains("https://www.nexusmods.com/nomanssky/mods/4901", credits, StringComparison.Ordinal);
+        Assert.Contains("https://github.com/ink-blot-inc/Plumgen-2", credits, StringComparison.Ordinal);
+        Assert.Contains("mod folder or .pak file", credits, StringComparison.Ordinal);
+        Assert.Contains("Import BIOMES folder", credits, StringComparison.Ordinal);
+        Assert.DoesNotContain("permission", credits, StringComparison.OrdinalIgnoreCase);
+        Assert.DoesNotContain("HGPAKtool", credits, StringComparison.Ordinal);
+        Assert.DoesNotContain(folder.Path, credits, StringComparison.OrdinalIgnoreCase);
         string spawner = SpawnerExport.BiomeFileNamesFile;
         Assert.True(File.Exists(Path.Combine(folders.MxmlBiomes, biome)));
         Assert.True(File.Exists(Path.Combine(folders.MxmlSpawner, spawner)));
@@ -172,6 +185,7 @@ public sealed class ModExportTests : IDisposable
         Assert.Contains(result.Problems, problem => problem.StartsWith("MBINCompiler wasn't found", StringComparison.Ordinal));
         Assert.True(File.Exists(Path.Combine(folders.MxmlSpawner, SpawnerExport.BiomeFileNamesFile)));
         Assert.False(Directory.Exists(folders.Mods));
+        Assert.True(File.Exists(Path.Combine(folders.Root, "Credits.txt")));
     }
 
     [Fact]
@@ -222,6 +236,12 @@ public sealed class ModExportTests : IDisposable
 
         Assert.True(File.Exists(Path.Combine(folders.ModBiomes, "CUSTOMMODELS/TREES_PRISM/models/planets/biomes/hqlush/hqtrees/hqtreeref.scene.MBIN")));
         Assert.True(File.Exists(Path.Combine(folders.Root, "HQ trees report.txt")));
+        string credits = File.ReadAllText(Path.Combine(folders.Root, "Credits.txt"));
+        Assert.Contains("HGPAKtool by monkeyman192", credits, StringComparison.Ordinal);
+        Assert.Contains("Donation Points are allowed", credits, StringComparison.Ordinal);
+        Assert.Contains("Forks and parallel versions", credits, StringComparison.Ordinal);
+        Assert.Contains("README", credits, StringComparison.Ordinal);
+        Assert.EndsWith(ExportCredits.ForMod(false), credits, StringComparison.Ordinal);
         Assert.False(Directory.Exists(Path.Combine(folders.Root, "_HQ trees temp")));
         Assert.All(result.Problems, problem => Assert.StartsWith("Custom HQ trees: ", problem, StringComparison.Ordinal)); // the test files' own warnings
     }

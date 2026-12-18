@@ -145,6 +145,8 @@ public sealed class ModExport
             progress?.Report(new ExportProgress(step, new WorkProgress(0, 0, "")));
             await steps[i].Run(new ForwardingProgress(step, progress)).ConfigureAwait(false);
         }
+        await File.WriteAllTextAsync(Path.Combine(folders.Root, "Credits.txt"),
+            ExportCredits.ForMod(options.CustomHqTrees), cancellation).ConfigureAwait(false);
         Log.Info($"Exported '{options.BiomesName}' and '{options.SpawnerName}' to {folders.Root} ({problems.Count} problems)");
         return new ModExportResult(folders, compiled, problems);
     }

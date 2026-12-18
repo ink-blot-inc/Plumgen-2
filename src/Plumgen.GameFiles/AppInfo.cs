@@ -1,9 +1,9 @@
 using System.Reflection;
 
-namespace Plumgen.App;
+namespace Plumgen.GameFiles;
 
 /// <summary>version information for the running build.</summary>
-internal static class AppInfo
+public static class AppInfo
 {
     /// <summary>application version from <c>Directory.Build.props</c>.</summary>
     public static string Version { get; } = ReadVersion();

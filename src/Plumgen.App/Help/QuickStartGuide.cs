@@ -28,7 +28,7 @@ public static class QuickStartGuide
             "Review the checklist and enter the folder names. Use the same name for both parts to combine them. Click Export Mod. " +
             "On your first export, choose the game’s GAMEDATA/PCBANKS folder. PLUMGEN includes libMBIN. You can turn off update checks in step 3.\n\n" +
             "Each export has its own dated folder under Exports. Open Ready to Install and copy the folders inside it to GAMEDATA/MODS. " +
-            "Back up any mod with the same name first.\n\n" +
+            "Back up any mod with the same name first. The dated folder also contains Credits.txt with sharing details and import instructions.\n\n" +
             "You’ll find editable copies in Source Files. To resume editing, copy the BIOMES folder from there into Imports."),
         new("Words you’ll see",
             "A biome is a collection of props. Each prop has a model and attributes that control its size, density and placement.\n\n" +

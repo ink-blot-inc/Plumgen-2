@@ -96,6 +96,8 @@ GAMEDATA/
 
 **Ready to Install** contains the MBIN and EXML files for the game. Keep the editable MXMLs in **Source Files** if you want to [edit the mod again](docs/advanced.md#edit-an-existing-mod).
 
+Each dated export includes `Credits.txt` with the PLUMGEN version, credits and instructions for reopening the mod. If you select **Export custom HQ trees**, review the sharing terms before choosing **I Agree**. The file includes those terms for reference.
+
 ## Find your files
 
 **Folders & About** opens the folders on your PC. Each export has its own dated folder.

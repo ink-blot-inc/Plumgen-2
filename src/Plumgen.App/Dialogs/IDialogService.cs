@@ -3,9 +3,10 @@ using Plumgen.Core.Biomes;
 namespace Plumgen.App.Dialogs;
 
 /// <summary>modal prompt with a choice of buttons and an optional checkbox.</summary>
-/// <param name="Buttons">the answers, e.g. ["yes", "no"]. the first one is the default (enter).</param>
+/// <param name="Buttons">the answers, e.g. ["yes", "no"]. the first is the default unless explicit consent is required.</param>
 /// <param name="CheckBoxText">an optional checkbox below the message, e.g. "don't ask again".</param>
-public sealed record Question(string Title, string Message, IReadOnlyList<string> Buttons, string? CheckBoxText = null);
+/// <param name="RequiresConsent">show agree and decline actions and focus decline when opening.</param>
+public sealed record Question(string Title, string Message, IReadOnlyList<string> Buttons, string? CheckBoxText = null, bool RequiresConsent = false);
 
 /// <summary>describes the pending edit so the user can choose which biomes and prop categories to change.</summary>
 /// <param name="AttributeName">e.g. "<c>MaxScale</c>".</param>

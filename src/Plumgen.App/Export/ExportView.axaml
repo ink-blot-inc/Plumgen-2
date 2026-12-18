@@ -117,7 +117,9 @@
                         <TextBlock Classes="title" Text="MODELS" />
                         <CheckBox x:Name="UpdatedModelsBox" Content="Export updated models" IsChecked="{Binding UpdatedModels}" />
                         <TextBlock Classes="hint" Margin="28,0,0,8" Text="Includes collision fixes for older trees, buildings and other props." />
-                        <CheckBox x:Name="CustomHqTreesBox" Content="Export custom HQ trees" IsChecked="{Binding CustomHqTrees}" />
+                        <local:CustomTreeCheckBox x:Name="CustomHqTreesBox" Content="Export custom HQ trees"
+                                                  IsChecked="{Binding CustomHqTrees, Mode=OneWay}"
+                                                  Command="{Binding ToggleCustomHqTreesCommand}" />
                         <TextBlock Classes="hint" Margin="28,0,0,0" Text="Builds colorful and leafless tree variants from your game files." />
                     </StackPanel>
                 </Border>

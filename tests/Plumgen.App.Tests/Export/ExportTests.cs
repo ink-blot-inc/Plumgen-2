@@ -514,7 +514,9 @@ public sealed class ExportTests : IDisposable
         Assert.Equal(1, shown); // step 3 shows the progress
         foreach (string mod in new[] { "BIOMES", "BIOMES2" })
         {
-            string mods = Path.Combine(_folders.ExportedMods, $"New Mod 2026-10-27 231500 {mod}", "Ready to Install");
+            string root = Path.Combine(_folders.ExportedMods, $"New Mod 2026-10-27 231500 {mod}");
+            Assert.True(File.Exists(Path.Combine(root, "Credits.txt")));
+            string mods = Path.Combine(root, "Ready to Install");
             Assert.True(File.Exists(Path.Combine(mods, $"Planets_{mod} by Me", "metadata/simulation/solarsystem/BIOMES/BARREN/BARRENOBJECTSFULL.MBIN")), mod);
             Assert.True(File.Exists(Path.Combine(mods, $"Spawner_{mod} by Me", "metadata/simulation/solarsystem/BIOMES/biomefilenames.EXML")), mod);
         }
