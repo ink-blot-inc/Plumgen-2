@@ -159,7 +159,7 @@
                             <TextBlock Classes="panelTitle" Margin="0" VerticalAlignment="Center" Text="Sub-Biome Tile Types" Tag="help:planettypes" Background="Transparent" />
                         </DockPanel>
                         <DockPanel Grid.Row="1">
-                            <TextBlock DockPanel.Dock="Top" Classes="listTitle" Text="1. Planet type" />
+                            <TextBlock DockPanel.Dock="Top" Classes="listTitle" Text="I · Planet type" />
                             <ListBox x:Name="SubBiomeList" Classes="boxed hscroll" ItemsSource="{Binding SubBiomes}" SelectedItem="{Binding SelectedSubBiome}" Tag="help:subbiomes">
                                 <ListBox.ItemTemplate>
                                     <DataTemplate x:DataType="local:SubBiomeChoice">
@@ -171,7 +171,7 @@
                         <Border Grid.Row="1" Grid.Column="1" Classes="divider" />
                         <DockPanel Grid.Row="1" Grid.Column="2">
                             <TextBlock DockPanel.Dock="Top" Classes="listTitle"
-                                       Text="{Binding SelectedSubBiome.ShortName, StringFormat='2. Tile type row in {0}', FallbackValue='2. Tile type row (choose a planet first)', TargetNullValue='2. Tile type row (choose a planet first)'}"
+                                       Text="{Binding SelectedSubBiome.ShortName, StringFormat='II · Tile type row in {0}', FallbackValue='II · Tile type row (choose a planet first)', TargetNullValue='II · Tile type row (choose a planet first)'}"
                                        ToolTip.Tip="{Binding SelectedSubBiome.DisplayPath}" />
                             <ListBox x:Name="TileTypeList" Classes="boxed" ItemsSource="{Binding TileTypes}" SelectedItem="{Binding SelectedTileType}" Tag="help:tiletypes">
                                 <ListBox.ItemTemplate>
@@ -190,7 +190,7 @@
                         <Border Grid.Row="1" Grid.Column="3" Classes="divider" />
                         <DockPanel Grid.Row="1" Grid.Column="4">
                             <TextBlock DockPanel.Dock="Top" Classes="listTitle"
-                                       Text="{Binding SelectedTileType.Label, StringFormat='3. Biomes in {0}', FallbackValue='3. Biomes in row', TargetNullValue='3. Biomes in row'}" />
+                                       Text="{Binding SelectedTileType.Label, StringFormat='III · Biomes in {0}', FallbackValue='III · Biomes in row', TargetNullValue='III · Biomes in row'}" />
                             <ListBox x:Name="TileTypeFileList" Classes="boxed hscroll" ItemsSource="{Binding TileTypeFiles}" SelectionMode="Multiple,Toggle"
                                      Selection="{Binding TileFileSelection}" Tag="help:tiletypefiles">
                                 <ListBox.KeyBindings>

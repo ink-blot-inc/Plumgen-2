@@ -128,7 +128,7 @@ public class GenerationTests : IDisposable
         Assert.NotEmpty(biome.Landmarks);
         Assert.All(biome.Landmarks.Concat(biome.Objects), prop => Assert.Contains(prop.ModelPath, new[] { Cactus, Hive }));
         Assert.Same(biome, tab.Biomes.SelectedBiome);
-        Assert.Equal($"Created '{biome.Name}'. Click a prop in panel 2 to edit it.", _status.Message);
+        Assert.Equal($"Created '{biome.Name}'. Click a prop in panel II to edit it.", _status.Message);
 
         // the settings are in the settings file
         GenerationConfig saved = GenerationConfigSetting.Read(UserSettings.Load(_settingsFile));

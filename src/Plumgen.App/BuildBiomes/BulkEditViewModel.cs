@@ -22,7 +22,7 @@ public sealed partial class BulkEditViewModel(Project project, StatusBarViewMode
         if (selectedBiome() is not { } biome || editor.Prop is not { } prop || editor.Category is not { } category ||
             editor.SelectedAttribute is not { } row)
         {
-            status.ShowError("First select a prop (panel 2) and an attribute (panel 3), and type the new value (or e.g. 1*2 to double every value).");
+            status.ShowError("Select a prop in panel II and an attribute in panel III, then enter a value in panel IV.");
             return;
         }
         if (!TryReadChange(row.Attribute, prop, out BulkChange? change, out string? error))

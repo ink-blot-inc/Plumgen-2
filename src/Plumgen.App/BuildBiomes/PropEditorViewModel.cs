@@ -54,7 +54,7 @@ public sealed partial class PropEditorViewModel : ViewModelBase
     /// <summary>whether the value accepts text input. filename and placement use pickers.</summary>
     public bool CanType => SelectedAttribute?.Attribute.IsTyped == true;
 
-    public string Description => SelectedAttribute?.Attribute.Description ?? "Select an attribute in panel 3 to see what it does and change it.";
+    public string Description => SelectedAttribute?.Attribute.Description ?? "Select an attribute in panel III to see what it does and change it.";
 
     public string KindHint => SelectedAttribute is null ? "" : $"Value: {SelectedAttribute.Attribute.KindHint}";
 

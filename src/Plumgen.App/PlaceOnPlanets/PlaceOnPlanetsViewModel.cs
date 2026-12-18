@@ -348,7 +348,7 @@ public sealed partial class PlaceOnPlanetsViewModel : ViewModelBase
         var selected = TileFileSelection.SelectedIndexes.ToHashSet();
         if (selected.Count == 0)
         {
-            _status.ShowError("Select one or more biomes in list 3 first.");
+            _status.ShowError("Select one or more biomes in list III first.");
             return;
         }
         int index = 0;

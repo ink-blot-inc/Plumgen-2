@@ -91,7 +91,7 @@ For tighter control, choose a planet type and a tile row, then use **Add →**. 
 
 Check **Allow duplicates** under **Your Biomes** to add a biome to the same row more than once. For example, to favor Forest over Lava, add Forest twice and Lava once. The setting applies to both **Add →** buttons, **Auto-Place** and **Add ALL Biomes**. Uncheck it to skip duplicates again. Existing entries stay in place.
 
-In **3. Biomes**, click entries to select or deselect them. Press **Delete** or click **Del ✕** to remove the selected placements together. The biomes stay in the project. Press **Ctrl+Z** to undo.
+In list **III** (for example, **III · Biomes in Base 1**), click entries to select or deselect them. Press **Delete** or click **Del ✕** to remove the selected placements together. The biomes stay in the project. Press **Ctrl+Z** to undo.
 
 **Fill empty rows** applies the current selection to *all* empty planet rows. For a forest that should appear only on frozen planets, leave it out of that selection and use another biome to fill the remaining gaps.
 

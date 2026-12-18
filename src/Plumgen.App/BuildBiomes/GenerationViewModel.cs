@@ -117,7 +117,7 @@ public sealed partial class GenerationViewModel : ViewModelBase
         _generator.BlendMode = false;
         _history.Done(count == 1 ? "New biome" : $"New {count} biomes", before);
         _showBiome(last!); // keep the new biome visible under the current filter.
-        _status.Show(count == 1 ? $"Created '{last!.Name}'. Click a prop in panel 2 to edit it." : $"Created {count} new biomes.");
+        _status.Show(count == 1 ? $"Created '{last!.Name}'. Click a prop in panel II to edit it." : $"Created {count} new biomes.");
     }
 
     // shows generation settings on first use unless disabled. returns false on cancellation.

@@ -5,7 +5,6 @@
              x:DataType="local:BuildBiomesViewModel">
 
     <UserControl.Styles>
-        <!-- a numbered panel: "1  biomes", ... -->
         <Style Selector="Border.panel">
             <Setter Property="Padding" Value="8" />
         </Style>
@@ -143,8 +142,7 @@
 
         <local:StartView />
 
-        <!-- row 0: the import group (above panel 1) and the biome template group (above panel 5); panels 2-4 use the
-             whole height -->
+        <!-- the middle columns span both rows. imports and templates sit above the outer columns. -->
         <Grid x:Name="EditorGrid" RowDefinitions="Auto,*" IsVisible="{Binding Biomes.HasBiomes}">
             <!-- reserve enough width for the buttons in the first two panels. -->
             <Grid.ColumnDefinitions>
@@ -158,7 +156,7 @@
                 <ColumnDefinition Width="8" />
                 <ColumnDefinition Width="2.6*" />
             </Grid.ColumnDefinitions>
-            <!-- importing, above panel 1 -->
+            <!-- imports -->
             <Border Grid.Row="0" Grid.Column="0" Classes="group" Margin="0,0,0,8">
                 <StackPanel Spacing="6">
                     <WrapPanel ItemSpacing="8" LineSpacing="6">
@@ -176,10 +174,10 @@
                 </StackPanel>
             </Border>
 
-            <!-- 1 biomes: search, rename, the list, duplicate/delete -->
+            <!-- biomes: search, rename, the list, duplicate/delete -->
             <Border Grid.Row="1" Grid.Column="0" Classes="panel">
                 <DockPanel>
-                    <TextBlock DockPanel.Dock="Top" Classes="panelTitle" Text="1  Biomes" />
+                    <TextBlock DockPanel.Dock="Top" Classes="panelTitle" Text="I · Biomes" />
                     <TextBox DockPanel.Dock="Top" x:Name="SearchBox" Text="{Binding Biomes.SearchText}" PlaceholderText="Search props, e.g. volcano"
                              ToolTip.Tip="Search model paths across all biomes (Ctrl+F). Press Enter for the next match." Margin="0,0,0,6">
                         <TextBox.KeyBindings>
@@ -240,10 +238,10 @@
                 </DockPanel>
             </Border>
 
-            <!-- 2 props: the 4 lists -->
+            <!-- props: the 4 lists -->
             <Border Grid.Column="2" Grid.RowSpan="2" Classes="panel">
                 <DockPanel>
-                    <TextBlock DockPanel.Dock="Top" Classes="panelTitle" Text="2  Props" />
+                    <TextBlock DockPanel.Dock="Top" Classes="panelTitle" Text="II · Props" />
                     <UniformGrid DockPanel.Dock="Bottom" Columns="2" Margin="0,6,0,0">
                         <Button x:Name="DuplicatePropButton" Content="Duplicate Prop" Command="{Binding DuplicatePropCommand}"
                                 HorizontalAlignment="Stretch" Margin="0,0,2,0" ToolTip.Tip="A copy of the selected prop, at the end of its list" />
@@ -291,12 +289,12 @@
                 </DockPanel>
             </Border>
 
-            <!-- 3 attributes -->
+            <!-- attributes -->
             <Border Grid.Column="4" Grid.RowSpan="2" Classes="panel">
                 <DockPanel>
-                    <TextBlock DockPanel.Dock="Top" Classes="panelTitle" Text="3  Attributes" />
+                    <TextBlock DockPanel.Dock="Top" Classes="panelTitle" Text="III · Attributes" />
                     <Panel>
-                        <TextBlock Classes="hint" Text="Select a prop in panel 2 to see its attributes." IsVisible="{Binding !Editor.HasProp}" />
+                        <TextBlock Classes="hint" Text="Select a prop in panel II to see its attributes." IsVisible="{Binding !Editor.HasProp}" />
                         <ListBox x:Name="AttributeList" Classes="hscroll" Grid.IsSharedSizeScope="True" ItemsSource="{Binding Editor.Attributes}"
                                  SelectedItem="{Binding Editor.SelectedAttribute}" IsVisible="{Binding Editor.HasProp}">
                             <ListBox.ItemTemplate>
@@ -318,11 +316,11 @@
                 </DockPanel>
             </Border>
 
-            <!-- 4 edit value, bulk edit, and the placement list -->
+            <!-- edit value, bulk edit, and the placement list -->
             <Border Grid.Column="6" Grid.RowSpan="2" Classes="panel">
                 <Grid RowDefinitions="Auto,Auto,*">
                     <StackPanel Spacing="8" DataContext="{Binding Editor}" x:DataType="local:PropEditorViewModel">
-                        <TextBlock Classes="panelTitle" Text="4  Edit Value" />
+                        <TextBlock Classes="panelTitle" Text="IV · Edit Value" />
                         <TextBlock Text="{Binding EditingWhat}" FontWeight="SemiBold" TextWrapping="Wrap" />
                         <Grid ColumnDefinitions="*,Auto,Auto,Auto">
                             <TextBox x:Name="ValueBox" MinWidth="0" Text="{Binding EditText}" IsEnabled="{Binding CanType}">
@@ -458,7 +456,7 @@
                         <Grid RowDefinitions="Auto,*,Auto,Auto,Auto,*,Auto" DataContext="{Binding Editor}" x:DataType="local:PropEditorViewModel">
                             <TextBlock Classes="panelTitle" Text="{Binding Models.Title}" />
                             <Panel Grid.Row="1">
-                                <TextBlock Classes="hint" Text="Select a prop in panel 2 to pick its model." IsVisible="{Binding !Models.HasProp}" />
+                                <TextBlock Classes="hint" Text="Select a prop in panel II to pick its model." IsVisible="{Binding !Models.HasProp}" />
                                 <ListBox x:Name="ModelList" Classes="hscroll" ItemsSource="{Binding Models.Models}" SelectedItem="{Binding Models.SelectedModel}"
                                          DoubleTapped="ModelList_DoubleTapped">
                                     <ListBox.ItemTemplate>

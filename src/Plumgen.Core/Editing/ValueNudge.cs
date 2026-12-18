@@ -18,7 +18,7 @@ public static class ValueNudge
         string trimmed = text.Trim();
         if (trimmed.Length == 0)
         {
-            return NudgeResult.Message("Select an attribute in panel 3 first, then use ▲/▼ to change its value.");
+            return NudgeResult.Message("Select an attribute in panel III first, then use ▲/▼ to change its value.");
         }
         if (long.TryParse(trimmed, NumberStyles.AllowLeadingSign, CultureInfo.InvariantCulture, out long whole))
         {

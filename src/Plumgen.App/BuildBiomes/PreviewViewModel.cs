@@ -148,7 +148,7 @@ public sealed partial class PreviewViewModel : ViewModelBase
         Highlight = highlight;
         if (biome is null)
         {
-            BiomeText = "Select a biome in panel 1 to preview it.";
+            BiomeText = "Select a biome in panel I to preview it.";
             Map = Detail = null;
             Heights = [];
             Gap = null;

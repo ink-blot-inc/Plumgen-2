@@ -15,7 +15,7 @@ public static class QuickStartGuide
             "To edit a mod, copy its folder or .pak file into Imports and choose Import BIOMES folder. " +
             "PLUMGEN selects nested BIOMES folders for you. For a custom layout, check the folders with biome files. " +
             "Use Choose folders to import just part of a mod.\n\n" +
-            "Work from left to right. Select a biome, then a prop and an attribute. Type a value in panel 4 and press Enter. " +
+            "Work from left to right. Select a biome, then a prop and an attribute. Type a value in panel IV and press Enter. " +
             "The Preview tab on the right shows your changes. Double-click a model in Models & Suggested to use it.\n\n" +
             "Choose Next to open Spawner. Clear Validate all biomes to skip optional fixes. Crash fixes always run."),
         new("Step 2: Place on planets",
