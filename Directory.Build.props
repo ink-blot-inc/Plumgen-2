@@ -16,7 +16,7 @@
     <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
 
     <!-- shared release version shown in the window title. -->
-    <Version>2.0</Version>
+    <Version>2.0b</Version>
     <Product>PLUMGEN</Product>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
     <Deterministic>true</Deterministic>
