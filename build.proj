@@ -19,7 +19,7 @@
     <!-- discard the flat-layout host and the symbols shipped by native dependencies. -->
     <Delete Files="$(Stage)/App/PLUMGEN.exe;$(Stage)/App/libSkiaSharp.pdb;$(Stage)/App/libHarfBuzzSharp.pdb" />
     <ItemGroup>
-      <Unexpected Include="$(Stage)/*.dll;$(Stage)/**/*.pdb;$(Stage)/**/*.py;$(Stage)/**/*.log;$(Stage)/**/user_settings.json;$(Stage)/**/*.MXML;$(Stage)/**/*.pak;$(Stage)/**/MBINCompiler*.exe;$(Stage)/**/Velopack*" />
+      <Unexpected Include="$(Stage)/*.dll;$(Stage)/**/*.pdb;$(Stage)/**/*.py;$(Stage)/**/*.log;$(Stage)/**/user_settings.json;$(Stage)/**/*.MXML;$(Stage)/**/*.pak;$(Stage)/**/MBINCompiler*.exe;$(Stage)/**/Velopack*;$(Stage)/**/*.zip;$(Stage)/**/*.7z;$(Stage)/**/*.rar;$(Stage)/**/*.jar;$(Stage)/**/*.nupkg;$(Stage)/**/*.tar;$(Stage)/**/*.gz" />
       <Required Include="PLUMGEN.exe;Getting Started.txt;App/Compiler/libMBIN.dll;App/PLUMGEN.dll;App/PLUMGEN.runtimeconfig.json;App/PLUMGEN.deps.json;App/coreclr.dll;App/hostfxr.dll;App/hostpolicy.dll;App/LICENSE;App/THIRD-PARTY-NOTICES.txt;App/Content/_Biome Templates/_Vanilla+Pre NMS.csv;App/Content/_Presets/Foundation_Cavebiomefull.json" />
     </ItemGroup>
     <Error Condition="Exists('$(Stage)/App/PLUMGEN.exe')" Text="A second PLUMGEN.exe was left in App." />

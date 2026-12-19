@@ -9,10 +9,11 @@ libMBIN v7.15.2-pre1 • GNU Lesser General Public License v3
 Copyright © 2017, libMBIN contributors
 https://github.com/monkeyman192/MBINCompiler/tree/v7.15.2-pre1
 
-PLUMGEN uses the unmodified .NET 10 library from this release. The matching
-source is in Compiler/libMBIN-v7.15.2-pre1-source.zip beside the DLL in App,
-and in third_party/libMBIN in the PLUMGEN source distribution. See
-docs/building.md for rebuilding and relinking. The GPL v3 text is in LICENSE.
+PLUMGEN uses the unmodified .NET 10 library from this release, shipped as
+libMBIN.dll in App/Compiler. The matching source is available at the link
+above, and in third_party/libMBIN in the PLUMGEN source distribution
+(https://github.com/ink-blot-inc/Plumgen-2). See docs/building.md for
+rebuilding and relinking. The GPL v3 text is in LICENSE.
 For optional downloads see https://github.com/monkeyman192/MBINCompiler/releases
 
 GNU Lesser General Public License
