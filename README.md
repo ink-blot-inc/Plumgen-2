@@ -57,7 +57,7 @@ Press **F1** to open the Quick Start guide. **PLUMGEN doesn't autosave.** Choose
 
 - **Start fresh.** Choose **Generate a new biome** and try **Medium Density**. To make a batch, choose **Generate several…**.
 - **Start from a preset.** Choose **Load presets** to open a bundled biome or one you've saved.
-- **[Edit an existing mod](docs/advanced.md#edit-an-existing-mod).** Click **Open Imports folder** and copy a mod folder PC `.pak` file into it. Back in PLUMGEN, choose **Import BIOMES folder**. Select the folders containing biome files (typically the BIOMES folder).
+- **[Edit an existing mod](docs/advanced.md#edit-an-existing-mod).** Click **Open Imports folder** and copy entire mod folder/s or even a `.pak` file into it. Back in PLUMGEN, choose **Import BIOMES folder**. Select the folders containing biome files (typically the BIOMES folder).
 
 To make trees smaller, select a tree under **Landmarks** and choose **MaxScale**. Enter a lower value, keeping it at or above **MinScale**, then press **Enter**. Use the pink circles in **Preview** to compare the size and spacing of the selected trees. Press **Ctrl+Z** to undo.
 
